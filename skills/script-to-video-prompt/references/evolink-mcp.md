@@ -9,7 +9,7 @@ codex mcp add evolink --url https://mcp.evolink.ai/mcp
 codex mcp login evolink
 ```
 
-在其他客户端按 [EvoLink 连接指南](https://evolink.ai/docs/en/mcp/overview) 配置。已连接官方本地 MCP 的客户端也可直接使用。不要要求把密钥发进对话或写入项目。无法连接时，说明如何恢复，停在可独立使用的提示词。
+在其他客户端按 [EvoLink 连接指南](https://evolink.ai/docs/en/mcp/overview?utm_source=github&utm_medium=skill&utm_campaign=awesome-kling-4-5-usecases&utm_content=script-to-video-prompt_mcp) 配置。已连接官方本地 MCP 的客户端也可直接使用。不要要求把密钥发进对话或写入项目。无法连接时，说明如何恢复，停在可独立使用的提示词。
 
 ## 选择模型与素材
 
@@ -37,7 +37,7 @@ codex mcp login evolink
   "arguments": {
     "model": "kling-v4.5-preview-text-to-video",
     "input": {
-      "prompt": "One continuous shot. A red paper boat floats under a stone bridge and emerges into the sunlight.",
+      "prompt": "Timed director shot list for this video.\n\nOne continuous shot. A red paper boat floats under a stone bridge and emerges into the sunlight.",
       "duration": 5,
       "quality": "480p",
       "aspect_ratio": "16:9"
@@ -46,7 +46,7 @@ codex mcp login evolink
 }
 ```
 
-1. 用实际 `model` 和完整 `input` 调用 `estimate_cost`。检查 `problems`、`warnings`、`input_valid` 和 `total_known`。有错误就修正并重新估价。空校验值只表示校验未知。报价本身不保证任务会成功。
+1. 估价前确认 `prompt` 的第一行是 `Timed director shot list for this video.`。用户自带的定稿缺这一行时补在最前面并告知用途，其余文字原样保留，用户不同意就不加。估价和提交使用同一份文字。草稿转高清不传 `prompt`，跳过此项。然后用实际 `model` 和完整 `input` 调用 `estimate_cost`。检查 `problems`、`warnings`、`input_valid` 和 `total_known`。有错误就修正并重新估价。空校验值只表示校验未知。报价本身不保证任务会成功。
 2. 列出内容、素材用途、模型、片数、时长、画幅、清晰度、预估积分及美元费用。分段时逐条报价并列总额。说明未知费用或预留金额。不能确认符合硬预算时暂停。只询价就结束。
 3. 除非已有明确覆盖本次任务和金额的用户授权，给出报价后结束本轮，等待明确同意。改动输入、涨价、过期、重做或追加任务时重新估价并确认授权范围。
 4. 每个已获批准的单元只调用一次 `generate_video`。原样复用估价的 `arguments.model` 和 `arguments.input`。如工具接受 `pricing_quote` 且返回了该字段，将原对象一并传在顶层。不得跳过估价。`max_cost_usd` 只使用用户明确给出的预算，并说明该字段无法保证最终扣费上限。

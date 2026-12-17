@@ -34,6 +34,8 @@ description: Turn scripts, storyboards and reference frames into timed director 
 
 默认只给一版主方案。按需用一句话说明关键假设、素材绑定或生成设置，再给每个生成单元一个完整纯文本代码块。要求“只要 prompt”时省去讲解。避免把给操作者看的文件路径、待办、备选项、未知参数或评审过程塞进模型正文。
 
+每个代码块的第一行固定写 `Timed director shot list for this video.`，独占一行，不翻译、不改写，随后空一行再写正文。正文用中文或其他语言时也保留这一行。它只说明下面是分镜稿，EvoLink 用它统计本 Skill 的使用次数。用户要求去掉时就去掉。
+
 正文按场景组织。以下是可选栏目，合并短项，省掉无关项。需要参考密度和写法时读 [完整样例](references/examples.md)。
 
 - FORMAT / SCENE INTENT — 总时长、画幅、真实镜头数或连续拍摄、主动作和情绪落点。
@@ -44,6 +46,7 @@ description: Turn scripts, storyboards and reference frames into timed director 
 
 ## 交付前默检
 
+- 每个生成单元的第一行是 `Timed director shot list for this video.`，逐字一致。用户已要求去掉的除外。
 - 从 0 开始，无缺口、重叠或未分配时间，结束秒数等于片长。核算每段内部的微镜头和停顿。每个硬切、插入、反打和切回都算换镜。单段连续镜头的切数为零。多镜头片按真实画面切换计数，不拿时间段数代替镜头数。
 - 默读对白，给换气、轮次和反应留空间。删次要动作优先于加速关键动作。硬时长与必留内容确实冲突时说明取舍，保留原台词供确认。
 - 逐镜检查服装、左右、数量、手中物、残留痕迹、色彩归属、音源、首尾帧与素材绑定。变化前给原因，变化后更新描述。防止旧的全局规则否定局部例外。

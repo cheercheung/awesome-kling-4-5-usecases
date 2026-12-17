@@ -7,6 +7,8 @@
 用户剧本为《未被选择的动作》。少女在雨后奔跑，能看见自己下一步的多种可能。她放弃保持鞋子干净的路线，主动踩进水里。15 秒，无对白。用向前出现的草稿区分预见和拖影。
 
 ```text
+Timed director shot list for this video.
+
 FORMAT
 15 seconds, 16:9, four shots with three hard cuts. Hand-drawn 2D animation. A runner sees two ways around a puddle and invents a third.
 
@@ -31,6 +33,8 @@ Dry graphite strokes just before each prediction. Two quiet eraser strokes, a br
 操作说明示例：将 platform-start.png 放在首帧槽。lin-turnaround.png 只参考造型，hall.jpg 只参考场地，两者都已写入正文，无需作为生成输入。这里的文件名与内容均为示例。
 
 ```text
+Timed director shot list for this video.
+
 FORMAT
 10 seconds, 16:9. One continuous live-action shot. Begin exactly on the supplied opening frame. Natural station sound, no score or subtitles.
 
