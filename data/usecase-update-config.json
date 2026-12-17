@@ -49,6 +49,7 @@
     "show_quick_start": true,
     "show_promotion": false,
     "banner_policy": "shared-r2",
+    "case_preview_link": "https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-usecases&utm_content=case_preview",
     "banner_link": "https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=banner&utm_campaign=awesome-kling-4-5-usecases&utm_content=readme_banner",
     "banner_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png"
   }

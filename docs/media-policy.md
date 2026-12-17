@@ -1,6 +1,6 @@
 # Media and attribution
 
-A moving thumbnail opens the local case page. Select the poster or the link beside it for the complete MP4. Some pages contain multiple videos or additional reference images. The public collection retains the original video files and stills, including the sound present in the source.
+Select a GIF to open the Kling 4.5 model page on EvoLink. Select **Use Case** below the GIF to read the notes in your language, then select the poster or video link to watch the complete MP4. Some pages contain multiple videos or additional reference images. The public collection retains the original video files and stills, including the sound present in the source.
 
 Short looping GIFs and JPEG posters are excerpts from the corresponding videos. They help readers locate a scene. The shared cover is an illustration made for the collection. The image above the gallery links to the Kling 4.5 Preview overview.
 

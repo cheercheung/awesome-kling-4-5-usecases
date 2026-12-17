@@ -200,7 +200,10 @@ def check_gallery(cases, layout, config, locale):
     action = MODEL_URL + f"?utm_source=github&utm_medium=badge&utm_campaign={SLUG}&utm_content=model_try#playground"
     expect(config["presentation"]["banner_link"] == landing and banner.startswith(MEDIA + "cover-") and
            f'<a href="{html.escape(landing)}"><img src="{banner}"' in first and f"]({action})" in first and
-           text.count("https://evolink.ai/") == 2, f"{rel} incorrect cover or destination")
+           text.count("https://evolink.ai/") == len(cases) + 2, f"{rel} incorrect cover or destination")
+    preview = MODEL_URL + f"?utm_source=github&utm_medium=readme&utm_campaign={SLUG}&utm_content=case_preview"
+    expect(config["presentation"].get("case_preview_link") == preview, "Incorrect case preview destination")
+    preview_href = html.escape(preview)
     creators = {c["author_url"]: c["author_handle"] for c in cases}
     credit = ", ".join(f"[@{name}]({url})" for url, name in creators.items())
     expect(credit in text.partition('<a id="acknowledge"></a>')[2] and text.count(credit) == 1,
@@ -225,10 +228,13 @@ def check_gallery(cases, layout, config, locale):
             path = detail(c, locale)
             case_id = f'case-{c["public_number"]}'
             urls = re.findall(r'href="([^"]+)"', cell)
-            expect(urls == [path, c["source_url"], c["author_url"], path] and
+            expect(urls == [preview_href, c["source_url"], c["author_url"], path] and
                    f'<a id="{case_id}"></a>' in cell and f'<b>{title}</b>' in cell and
                    f'<sub>@{c["author_handle"]}</sub>' in cell, f"{rel} {case_id} credit, title or link differs")
-            image = f'<a href="{path}"><img src="{c["gallery_preview_url"]}" alt="{title}" width="100%"></a>'
+            expect(re.search(rf'<a href="{re.escape(path)}"><div><sub>[^<]+</sub></div></a>', cell),
+                   f"{rel} {case_id} missing case detail link")
+            image = (f'<a href="{preview_href}"><img src="{c["gallery_preview_url"]}" '
+                     f'alt="{title}" width="100%"></a>')
             expect(image in cell and cell.count("<img ") == 1, f"{rel} {case_id} wrong GIF or target")
 
 
