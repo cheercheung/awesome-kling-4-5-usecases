@@ -33,7 +33,7 @@
 [瀏覽出處索引](data/use-cases.md) · [下載 CSV 檔](data/use-cases.csv)
 
 <a id="install-skill"></a>
-## 🎬 用 Kling 4.5 把劇本拍成影片
+## 🎬 Kling 4.5 劇本轉影片
 
 [`script-to-video-prompt`](skills/script-to-video-prompt/SKILL.md) 能將劇本寫成標有時間的分鏡。只寫提示詞無需連接 MCP。要製作影片時，Skill 會透過 EvoLink MCP 先估價，等你確認後再送出。
 

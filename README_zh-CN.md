@@ -33,7 +33,7 @@
 [浏览来源索引](data/use-cases.md) · [下载 CSV](data/use-cases.csv)
 
 <a id="install-skill"></a>
-## 🎬 用 Kling 4.5 把剧本拍成视频
+## 🎬 Kling 4.5 剧本转视频
 
 [`script-to-video-prompt`](skills/script-to-video-prompt/SKILL.md) 能把剧本写成带时间轴的分镜。只写提示词无需连接 MCP。要生成视频时，Skill 会通过 EvoLink MCP 先报价，等你确认后再提交。
 
