@@ -1,1643 +1,229 @@
 <div align="center">
 
-# Kling 4 Use Cases
+# Kling 4.5 活用事例集
 
-<a href="https://evolink.ai/kling-4?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/images/en.png" alt="Kling 4 活用ケース" width="760"></a>
+<a href="https://evolink.ai/kling-4-5-preview?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png" alt="Kling 4.5 活用事例集 · 海沿いを走る列車の上に現れるクジラ" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![ブラウザで開く](https://img.shields.io/badge/%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E9%96%8B%E3%81%8F-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-## 🍌 はじめに
+## 🎥 はじめに
 
-**公開動画、作者の制作手順、公開された Prompt を通じて Kling 4 / 4.0 を調べる資料集です。** 映像制作者、クリエイティブ開発者、モデル評価者が具体的な観察・試験対象を選べるようにまとめています。各ケースは元投稿と投稿アカウントにリンクします。
+**242のアカウントが投稿したKling 4.5 Previewの活用事例306件を紹介します。** GIFを選ぶと、動画の全編と見どころが開きます。タイトルから元の投稿へ、ユーザー名から投稿者のアカウントへ移動できます。
 
-## 📊 概要
+## 📊 事例集の概要
 
-**93ケース・14ケースに15組の公開 Prompt・8分類。**
+- 絵コンテのアニメーション化からカメラワーク、会話シーンまで、8つのカテゴリーに319本の動画を収録しています。
+- モデルを比較した24件のうち、8件では共通の入力条件があったと投稿者が述べています。残る16件は、入力条件をそろえたかどうか不明です。
+- 制作者の指示を原文で5件掲載しています。動画生成に直接使ったプロンプトが1件、カメラの指示が1件、制作手順に関する指示が3件です。
 
+> [!NOTE]
+> 動画で確認できるのは完成した映像です。ほかのツールの使用や編集の有無、テスト条件の違いは各事例の解説をご覧ください。
+
+<a id="quick-start"></a>
+## ⚡ クイックスタート
+
+1. [雲に浮かぶ町の上にクジラが現れる瞬間を見る](usecases/ja/201-a-whale-above-a-town-in-the-clouds.md) · 家々の屋根を目安に、アニメーションと漫画でクジラの大きさを見比べます。
+2. [ラーメン屋台のプロンプトを読む](usecases/ja/046-a-cat-serves-ramen-in-the-rain.md) · 猫がラーメンを出す動きが、文章からどう映像になったかを追います。
+3. [2つの解像度で線の表現を見比べる](usecases/ja/273-rough-lines-at-two-resolutions.md) · 1080pで出力した映像と、480pの試作をTopazで拡大した映像で、髪や耳の周りの線を見比べます。
+
+[出典一覧を見る](data/use-cases.md) · [CSVをダウンロード](data/use-cases.csv)
+
+<a id="menu"></a>
 ## 📑 目次
 
-| 分類 | 件数 |
-|---|---|
-| [🛠️ 制作手順と参照資料](#category-workflow) | 5 |
-| [📦 広告と商品物語](#category-ads) | 6 |
-| [🎬 人物と物語](#category-story) | 23 |
-| [⚔️ 動作と身体接触](#category-action) | 17 |
-| [🎮 ゲームと乗り物のコンセプト](#category-game) | 11 |
-| [🎨 アニメと様式化した人物](#category-animation) | 13 |
-| [🌍 世界と生物](#category-world) | 11 |
-| [🔬 比較と評価](#category-evaluation) | 7 |
+- [🛠️ 制作手順と参照資料](#category-workflow) (32)
+- [📦 広告と商品物語](#category-ads) (13)
+- [🎬 人物と物語](#category-story) (46)
+- [⚔️ 動作と身体接触](#category-action) (52)
+- [🎮 ゲームと乗り物のコンセプト](#category-game) (4)
+- [🎨 アニメと様式化した人物](#category-animation) (88)
+- [🌍 世界と生物](#category-world) (36)
+- [🔬 比較と評価](#category-evaluation) (35)
+- [関連リポジトリ](#related-repositories)
+- [クイックスタート](#quick-start)
+- [謝辞](#acknowledge)
 
 <a id="category-workflow"></a>
+
 ## 🛠️ 制作手順と参照資料
 
-<a id="case-1"></a>
-### ケース 1: [SF映像の人物と環境の参照シート](https://x.com/_lexers/status/2111014728160235719) (投稿者 [@_lexers](https://x.com/_lexers))
-
-**人物表と環境表が長い映像指示とどう併記されるか確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/video-c7f71e602146.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/poster-c7f71e602146.jpg" alt="SF映像の人物と環境の参照シート" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-2"></a>
-### ケース 2: [エージェントの絵コンテからアニメ映像へ](https://x.com/z933TfmXkaISSVc/status/2111002792102158714) (投稿者 [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc))
-
-**脚本、絵コンテ、Prompt をつなぐ作者の手順を短編アニメの計画に生かす**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/video-a0d7f303f6cf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/poster-a0d7f303f6cf.jpg" alt="エージェントの絵コンテからアニメ映像へ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-3"></a>
-### ケース 3: [壮大な幻想場面と参照シート](https://x.com/dylannknox/status/2110984061569421429) (投稿者 [@dylannknox](https://x.com/dylannknox))
-
-**人物表、環境表、長い場面指示の対応を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/video-225fcfcd6ec2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/poster-225fcfcd6ec2.jpg" alt="壮大な幻想場面と参照シート" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-4"></a>
-### ケース 4: [動画タスクを追うスマートフォンのチャット](https://x.com/agi_aibusi/status/2110941943006118201) (投稿者 [@agi_aibusi](https://x.com/agi_aibusi))
-
-**スマートフォンのチャットで動画タスクを作成・追跡する手順を参考にする**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/video-fbf3abad9feb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/poster-fbf3abad9feb.jpg" alt="動画タスクを追うスマートフォンのチャット" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-88"></a>
-### ケース 88: [Remotionの動く絵コンテからスケートボード映像へ](https://x.com/Naonekozamurai/status/2111645944651633120) (投稿者 [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**Remotionの動く絵コンテと生成されたスケートボード映像を比べ、カメラと動きの誘導を読み解く**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/video-1aa8c4dd2bf1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/poster-1aa8c4dd2bf1.jpg" alt="Remotionの動く絵コンテからスケートボード映像へ" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-1"></a><a href="usecases/ja/001-a-masked-fight-above-its-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fad3d2bba1f8fbab0b37.gif" alt="漫画のコマの上で戦う仮面の戦士" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132317680632009024"><div><b>漫画のコマの上で戦う仮面の戦士</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/ja/001-a-masked-fight-above-its-manga-panels.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-2"></a><a href="usecases/ja/002-two-spiral-films-and-a-storyboard.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0b91da6ae5b8e565a120.gif" alt="らせんを描く2本の映像と絵コンテ" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132209683473784872"><div><b>らせんを描く2本の映像と絵コンテ</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/ja/002-two-spiral-films-and-a-storyboard.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-3"></a><a href="usecases/ja/003-a-dancer-fights-her-reflection.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6a3c2148b1591922164d.gif" alt="鏡の中の自分と戦うダンサー" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132277503318462803"><div><b>鏡の中の自分と戦うダンサー</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/ja/003-a-dancer-fights-her-reflection.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-4"></a><a href="usecases/ja/004-following-a-red-cape-across-a-field.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d29d0f3fbcdae386e634.gif" alt="野原を駆ける赤いマントを追って" width="100%"></a><br><a href="https://x.com/akuai33/status/2132287774858555826"><div><b>野原を駆ける赤いマントを追って</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/ja/004-following-a-red-cape-across-a-field.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-5"></a><a href="usecases/ja/005-a-store-window-shatters-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2838b6b3c6359af87e96.gif" alt="雨の中で砕け散るショーウィンドウ" width="100%"></a><br><a href="https://x.com/neviannn/status/2132558285769150746"><div><b>雨の中で砕け散るショーウィンドウ</b></div></a><a href="https://x.com/neviannn"><div><sub>@neviannn</sub></div></a><a href="usecases/ja/005-a-store-window-shatters-in-the-rain.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-6"></a><a href="usecases/ja/006-water-magic-meets-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c1b58dde8b6bcbcb04c.gif" alt="水と光の魔法がぶつかる瞬間" width="100%"></a><br><a href="https://x.com/axultan/status/2132538020817711615"><div><b>水と光の魔法がぶつかる瞬間</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/ja/006-water-magic-meets-light.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-7"></a><a href="usecases/ja/007-three-cues-for-animating-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4bfdd3136c24110a4d8.gif" alt="漫画を動かす3つの指示" width="100%"></a><br><a href="https://x.com/sulfursz/status/2132538983020409120"><div><b>漫画を動かす3つの指示</b></div></a><a href="https://x.com/sulfursz"><div><sub>@sulfursz</sub></div></a><a href="usecases/ja/007-three-cues-for-animating-manga.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-8"></a><a href="usecases/ja/008-aerial-action-planned-with-gemini.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba1a7b9ec0c00427d6e7.gif" alt="Geminiで構想を練った空中アクション" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132279412309848560"><div><b>Geminiで構想を練った空中アクション</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/ja/008-aerial-action-planned-with-gemini.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-9"></a><a href="usecases/ja/009-optical-camouflage-from-text.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3b707d78b18f216fa9b1.gif" alt="テキストだけで描く光学迷彩" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132265824295756112"><div><b>テキストだけで描く光学迷彩</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/ja/009-optical-camouflage-from-text.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-10"></a><a href="usecases/ja/010-a-tree-through-the-seasons.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fb7a107d083f9bfd4bc1.gif" alt="季節をめぐる一本の木" width="100%"></a><br><a href="https://x.com/TapNow_AI/status/2132502138848780772"><div><b>季節をめぐる一本の木</b></div></a><a href="https://x.com/TapNow_AI"><div><sub>@TapNow_AI</sub></div></a><a href="usecases/ja/010-a-tree-through-the-seasons.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-11"></a><a href="usecases/ja/011-a-dancer-in-yellow-crosses-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2398aae7f934ad9039ab.gif" alt="雪原を横切る黄色い衣装のダンサー" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132512632410431659"><div><b>雪原を横切る黄色い衣装のダンサー</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/ja/011-a-dancer-in-yellow-crosses-the-snow.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-12"></a><a href="usecases/ja/012-a-forest-encounter-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/be40fd38f19e3cbe8dac.gif" alt="1枚の絵から始まる森の出会い" width="100%"></a><br><a href="https://x.com/anglina0514/status/2132398739734356076"><div><b>1枚の絵から始まる森の出会い</b></div></a><a href="https://x.com/anglina0514"><div><sub>@anglina0514</sub></div></a><a href="usecases/ja/012-a-forest-encounter-from-one-picture.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-13"></a><a href="usecases/ja/013-choosing-a-draft-in-magnific.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ddb552e174f43da4265.gif" alt="Magnificで試作を選ぶ" width="100%"></a><br><a href="https://x.com/magnific/status/2132491816297705787"><div><b>Magnificで試作を選ぶ</b></div></a><a href="https://x.com/magnific"><div><sub>@magnific</sub></div></a><a href="usecases/ja/013-choosing-a-draft-in-magnific.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-14"></a><a href="usecases/ja/014-a-forest-chase-with-niji.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c814f4ed172ef72c126b.gif" alt="Nijiで描く森の追跡劇" width="100%"></a><br><a href="https://x.com/roco_kn_roco/status/2132427881653408047"><div><b>Nijiで描く森の追跡劇</b></div></a><a href="https://x.com/roco_kn_roco"><div><sub>@roco_kn_roco</sub></div></a><a href="usecases/ja/014-a-forest-chase-with-niji.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-15"></a><a href="usecases/ja/015-a-rusted-robot-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4e1883393d003c621385.gif" alt="1枚の絵から動き出すさびたロボット" width="100%"></a><br><a href="https://x.com/0xOrionVega/status/2132512990993797475"><div><b>1枚の絵から動き出すさびたロボット</b></div></a><a href="https://x.com/0xOrionVega"><div><sub>@0xOrionVega</sub></div></a><a href="usecases/ja/015-a-rusted-robot-from-one-picture.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-16"></a><a href="usecases/ja/016-fitting-a-longer-script-into-thirty-seconds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8d4658b3291e52430ce8.gif" alt="長めの台本を30秒に収める" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132474192562094302"><div><b>長めの台本を30秒に収める</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/ja/016-fitting-a-longer-script-into-thirty-seconds.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-17"></a><a href="usecases/ja/017-joining-two-takes-from-one-image.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d5b0072ca599dc335bd5.gif" alt="同じ画像から作った2テイクをつなぐ" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132492359388811564"><div><b>同じ画像から作った2テイクをつなぐ</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/ja/017-joining-two-takes-from-one-image.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-18"></a><a href="usecases/ja/018-a-line-up-becomes-a-concert.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5e1b42be310edbd36718.gif" alt="集合写真からライブの舞台へ" width="100%"></a><br><a href="https://x.com/ai_nove/status/2132534393541697935"><div><b>集合写真からライブの舞台へ</b></div></a><a href="https://x.com/ai_nove"><div><sub>@ai_nove</sub></div></a><a href="usecases/ja/018-a-line-up-becomes-a-concert.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-19"></a><a href="usecases/ja/019-nineteen-cuts-in-a-rainy-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/904b8b697e93c026584a.gif" alt="雨の路地を刻む19カット" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132407828711198944"><div><b>雨の路地を刻む19カット</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/ja/019-nineteen-cuts-in-a-rainy-alley.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-20"></a><a href="usecases/ja/020-from-a-vertical-manga-page-to-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/afb6b4f18534dcb3a44b.gif" alt="縦長の漫画から生まれた決闘" width="100%"></a><br><a href="https://x.com/liambraus/status/2132549749832376572"><div><b>縦長の漫画から生まれた決闘</b></div></a><a href="https://x.com/liambraus"><div><sub>@liambraus</sub></div></a><a href="usecases/ja/020-from-a-vertical-manga-page-to-a-duel.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-21"></a><a href="usecases/ja/021-two-stories-share-one-screen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc4a4bbbbb7e5b4cbfe7.gif" alt="1つの画面で進む2つの物語" width="100%"></a><br><a href="https://x.com/ICO_AIvideo/status/2132500078338416964"><div><b>1つの画面で進む2つの物語</b></div></a><a href="https://x.com/ICO_AIvideo"><div><sub>@ICO_AIvideo</sub></div></a><a href="usecases/ja/021-two-stories-share-one-screen.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-22"></a><a href="usecases/ja/022-five-camera-studies-from-one-post.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6ff11476d2abe7bfe362.gif" alt="1つの投稿で見る5つのカメラワーク" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132495663686623509"><div><b>1つの投稿で見る5つのカメラワーク</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/ja/022-five-camera-studies-from-one-post.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-23"></a><a href="usecases/ja/023-a-cast-between-two-keyframes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f6c17b7f8e13c82d601e.gif" alt="2枚のキーフレームをつなぐ登場人物たち" width="100%"></a><br><a href="https://x.com/ai_animer/status/2132337785923346558"><div><b>2枚のキーフレームをつなぐ登場人物たち</b></div></a><a href="https://x.com/ai_animer"><div><sub>@ai_animer</sub></div></a><a href="usecases/ja/023-a-cast-between-two-keyframes.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-24"></a><a href="usecases/ja/024-a-dark-portal-opens-above-the-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2ff96b79d48e2b95a8fe.gif" alt="氷上に開く暗いゲート" width="100%"></a><br><a href="https://x.com/Feeblemindx/status/2132604783869751787"><div><b>氷上に開く暗いゲート</b></div></a><a href="https://x.com/Feeblemindx"><div><sub>@Feeblemindx</sub></div></a><a href="usecases/ja/024-a-dark-portal-opens-above-the-ice.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-25"></a><a href="usecases/ja/025-high-speed-with-a-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/db3a1aadb1f9e3da5b1b.gif" alt="音楽とともに一気に加速" width="100%"></a><br><a href="https://x.com/yzr_koba/status/2132611600582611400"><div><b>音楽とともに一気に加速</b></div></a><a href="https://x.com/yzr_koba"><div><sub>@yzr_koba</sub></div></a><a href="usecases/ja/025-high-speed-with-a-score.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-26"></a><a href="usecases/ja/026-a-phone-diary-in-twenty-eight-cuts.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/08c2146137b0ee79d525.gif" alt="28カットでつづるスマホ日記" width="100%"></a><br><a href="https://x.com/kraqvoid/status/2132370002468544934"><div><b>28カットでつづるスマホ日記</b></div></a><a href="https://x.com/kraqvoid"><div><sub>@kraqvoid</sub></div></a><a href="usecases/ja/026-a-phone-diary-in-twenty-eight-cuts.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-27"></a><a href="usecases/ja/027-retiming-a-fight-by-dropping-frames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0a4126e88eb5f5cf5350.gif" alt="コマを抜いて格闘のテンポを調整" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2132604046116630758"><div><b>コマを抜いて格闘のテンポを調整</b></div></a><a href="https://x.com/MiraMusic_AI"><div><sub>@MiraMusic_AI</sub></div></a><a href="usecases/ja/027-retiming-a-fight-by-dropping-frames.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-28"></a><a href="usecases/ja/028-a-mech-dives-from-towers-into-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8519802d1f4c9e6ade7a.gif" alt="高層タワーの間から海へ飛び込むメカ" width="100%"></a><br><a href="https://x.com/poruru_ai/status/2132518498081657014"><div><b>高層タワーの間から海へ飛び込むメカ</b></div></a><a href="https://x.com/poruru_ai"><div><sub>@poruru_ai</sub></div></a><a href="usecases/ja/028-a-mech-dives-from-towers-into-the-sea.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-29"></a><a href="usecases/ja/029-adding-sound-with-seed-audio.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2805d25cab2b79dffb31.gif" alt="Seed Audioで音を加える" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132447785152917518"><div><b>Seed Audioで音を加える</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/ja/029-adding-sound-with-seed-audio.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-30"></a><a href="usecases/ja/030-music-for-a-noh-stage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a36a286143a442f8096.gif" alt="能舞台に流れる音楽" width="100%"></a><br><a href="https://x.com/liliacyber/status/2132587603056804345"><div><b>能舞台に流れる音楽</b></div></a><a href="https://x.com/liliacyber"><div><sub>@liliacyber</sub></div></a><a href="usecases/ja/030-music-for-a-noh-stage.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-31"></a><a href="usecases/ja/031-a-profile-picture-enters-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/14351c98c2e56e179316.gif" alt="プロフィール画像の主人公が追跡劇へ" width="100%"></a><br><a href="https://x.com/starmexxx/status/2132573230858719489"><div><b>プロフィール画像の主人公が追跡劇へ</b></div></a><a href="https://x.com/starmexxx"><div><sub>@starmexxx</sub></div></a><a href="usecases/ja/031-a-profile-picture-enters-a-chase.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-32"></a><a href="usecases/ja/032-an-underwater-twist-from-one-korean-instruction.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0ed197b4c82f319ed56.gif" alt="韓国語の指示1つから生まれた水中のどんでん返し" width="100%"></a><br><a href="https://x.com/hmmmmmm1458/status/2132552222168990097"><div><b>韓国語の指示1つから生まれた水中のどんでん返し</b></div></a><a href="https://x.com/hmmmmmm1458"><div><sub>@hmmmmmm1458</sub></div></a><a href="usecases/ja/032-an-underwater-twist-from-one-korean-instruction.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-ads"></a>
+
 ## 📦 広告と商品物語
 
-<a id="case-5"></a>
-### ケース 5: [森林道路を走る起亜SUVの広告](https://x.com/Diplomeme/status/2110947179057811727) (投稿者 [@Diplomeme](https://x.com/Diplomeme))
-
-**公開された15カットの指示で30秒広告の車両連続性を計画する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/video-cf1e54b34518.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/poster-cf1e54b34518.jpg" alt="森林道路を走る起亜SUVの広告" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/Diplomeme/status/2110947179057811727)
-
-```
-High-octane, hyper-realistic automotive commercial for the Kia Seltos, shot with the visual intensity of a Christopher Nolan-style cinematic production using actual 70mm IMAX cameras. Fast-paced multi-shot editing with quick, cinematic cuts timed at exactly one shot every 2 seconds across a complete 30-second timeline. The champagne-gold Kia Seltos, matching the exact vehicle design in the provided reference images, charges through a dense forest road surrounded by towering trees and dappled sunlight. High-contrast Nolan-esque color grading with deep shadows, cold teals, warm champagne-gold reflections, and bright highlights. Sunlight pierces through the forest canopy, reflecting across the sculpted bodywork, signature vertical LED daytime running lights, black front grille, muscular wheel arches, and distinctive rear light bar. Rapid sequence of intense cuts:•Shot 1 (0-2s): Ground-level cinematic establishing shot of an empty winding forest road, towering trees casting deep shadows as sunlight breaks through the canopy. The distant engine note of the approaching Kia Seltos builds tension.•Shot 2 (2-4s): Low eye-level tracking shot of the champagne-gold Kia Seltos emerging between the trees, accelerating along the forest road and revealing its bold front grille, distinctive vertical LED lighting signature, and commanding SUV stance.•Shot 3 (4-6s): Tight, detailed close-up of the front fascia, Kia emblem, illuminated LED daytime running lights, glossy black grille elements, and champagne-gold paint reflecting the passing forest.•Shot 4 (6-8s): Dramatic low-angle tracking shot moving alongside the front wheel as the alloy spokes spin rapidly, tires maintain realistic contact with the asphalt, and the SUV’s sculpted bodywork catches streaks of sunlight.•Shot 5 (8-10s): Fast lateral tracking shot revealing the complete side profile, muscular wheel arches, black lower-body cladding, door contours, windows, roofline, and metallic champagne-gold finish as the Kia Seltos sweeps through the forest.•Shot 6 (10-12s): Low-angle handheld-style camera whip-pan from the road surface to the SUV’s front three-quarter profile as it exits a sweeping bend, with realistic suspension movement, controlled body roll, and natural background motion blur.•Shot 7 (12-14s): Extreme close-up of sunlight traveling across the sculpted hood, Kia emblem, sharp body creases, and vertical LED lights, emphasizing precise automotive design and premium paint reflections.•Shot 8 (14-16s): Rear three-quarter tracking shot following the Kia Seltos through the forest, showcasing the distinctive rear light bar, angular vertical taillights, rear spoiler, sculpted tailgate, and authentic model badging.•Shot 9 (16-18s): Dynamic wheel-height tracking shot as the SUV drives across alternating patches of sunlight and shadow, capturing realistic tire rotation, subtle road texture, reflections along the lower doors, and the movement of the suspension over natural road undulations.•Shot 10 (18-20s): High-angle wide shot of the Kia Seltos commanding a sweeping forest road, surrounded by towering trees and atmospheric shafts of sunlight, with the winding asphalt leading the eye toward the moving SUV.•Shot 11 (20-22s): Fast front-facing tracking shot of the Kia Seltos approaching the camera along a straight section of forest road, its LED lights illuminated and grille dominating the frame as the camera smoothly retreats ahead of the vehicle.•Shot 12 (22-24s): Rapid cinematic transition into a close rear tracking angle as the SUV accelerates away through the trees, the rear lighting signature glowing against the darker forest and the road markings sweeping beneath the frame.•Shot 13 (24-26s): Dramatic low-angle front three-quarter hero shot as the Kia Seltos exits the forest bend and enters a naturally illuminated clearing, revealing its full stance, champagne-gold bodywork, alloy wheels, and signature front lighting.•Shot 14 (26-28s): Controlled cinematic orbit around the stationary Kia Seltos at a scenic forest-road pull-off, transitioning from the front three-quarter view toward the side and rear profile while the surrounding trees and golden sunlight create a premium automotive campaign atmosphere.•Shot 15 (28-30s): Hard cut to black with a final sweep of light revealing the KIA emblem followed by the SELTOS model name and the campaign tagline: “OWN EVERY TURN.” End with a powerful, clean, premium automotive advertising finish.Raw automotive documentary-style camera textures, organic lens flares, lifelike vehicle physics, authentic wheel rotation and tire contact, realistic suspension movement, natural road reflections, physically accurate metallic paint reflections, cinematic motion blur, subtle engine vibration, and an immersive forest-road atmosphere. Preserve the exact Kia Seltos identity, champagne-gold exterior color, front grille design, LED lighting signatures, alloy wheels, body proportions, side profile, and rear design from the provided reference images throughout every shot. Maintain consistent vehicle geometry, wheel design, lighting signatures, paint color, and branding across all 15 shots. No vehicle redesign, no morphing, no inconsistent body panels, no incorrect logos, no artificial CGI appearance, no impossible driving maneuvers, no exaggerated visual effects, and no abrupt changes in road geography. Ultra-detailed, 4K resolution, premium global automotive advertising quality.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-6"></a>
-### ケース 6: [複数人物によるスキンケアUGC広告](https://x.com/ErnestoSOFTWARE/status/2110917624167108665) (投稿者 [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE))
-
-**複数人物を使った UGC 商品動画の形式を参考にする**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/video-4ca47c0af310.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/poster-4ca47c0af310.jpg" alt="複数人物によるスキンケアUGC広告" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-7"></a>
-### ケース 7: [小さなドラゴンがデザートをキャラメリゼ](https://x.com/magnific/status/2111200639707668507) (投稿者 [@magnific](https://x.com/magnific))
-
-**一つの具体的な調理動作を通じて、人物主導の商品物語を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/video-6f401168b0fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/poster-6f401168b0fb.jpg" alt="小さなドラゴンがデザートをキャラメリゼ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-8"></a>
-### ケース 8: [オレンジジュースの紙パックの広告映像](https://x.com/leilamakes/status/2111108005567582329) (投稿者 [@leilamakes](https://x.com/leilamakes))
-
-**単一商品を中心に包装の見え方、果物のモチーフ、場面転換を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/video-af7aa6745461.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/poster-af7aa6745461.jpg" alt="オレンジジュースの紙パックの広告映像" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-85"></a>
-### ケース 85: [ハプニングのタイミングを指定したブランチ自撮り](https://x.com/minchoi/status/2111471573395755295) (投稿者 [@minchoi](https://x.com/minchoi))
-
-**料理の到着、スマホのずれ、姉妹のつまみ食いを軸に、自然なブランチの場面を組み立てる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/video-04a5ea378b49.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/poster-04a5ea378b49.jpg" alt="ハプニングのタイミングを指定したブランチ自撮り" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/minchoi/status/2111471573395755295)
-
-```
-Raw vertical 9:16 video recorded on a phone's front camera (not on screen), one continuous 30-second take with no cuts. It looks like an ordinary unedited phone clip, not a film: slightly soft image, a little digital noise and compression, deep focus with the café behind her as sharp as her face, auto-exposure brightening and dimming as people pass the sunny window behind her, no colour grading. The phone sits close and a little low, looking slightly up at her; around 9 s a waiter's arm bumps the table, the phone slides and tilts, and she catches it and props it back up. Sadie, a young woman in her early 20s with long honey-blonde waves, light natural makeup, small gold hoop earrings and a cropped cream knit top, sits at a small marble table by a big sunny window in a busy brunch café. Her sister sits across from her, out of frame except for her arm and a hand with a silver ring. Behind Sadie: other tables of people talking, a counter with a glass pastry case, plants, staff moving about, chalkboards too far away to read. Around 9 s a waiter sets down two plates, a lemon ricotta pancakes and a plate of eggs on toast, plus two iced coffees in plain glasses. Around 15 s she turns the pancake plate toward the camera; around 20 s she cuts a bite, eats it and closes her eyes; around 26 s her sister's hand reaches in with a fork and steals a piece of pancake, and Sadie swats at it, laughing. [Sadie: casual young woman's voice, warm and a bit giggly, recorded on the phone's built-in mic from half a metre away]: "Okay, I promised I'd show you what we get. ... We get the same thing every single time. ... Oh, here it is! Thank you! ... Look at this. Lemon ricotta pancakes. ... Mmm. Okay. Yeah. Still the best. ... Hey! Get your own!" [Her sister, off camera: a young woman's voice, dry and amused]: "That's the tax." [Sadie, laughing]: "She does this every time." Audio as captured by the phone mic in a busy café, not studio clean: her voice close but with the room around it, the hiss and grind of an espresso machine, cups and cutlery clinking, overlapping chatter and laughter from other tables, a door bell jingling, a chair scraping, faint music in the background. No subtitles, no captions, no on-screen text.
-```
-
-<sub>2026-10-17</sub>
-
----
-
-<a id="case-92"></a>
-### ケース 92: [濡れたコースでの自転車レース映像](https://x.com/roco_kn_roco/status/2111422006726201675) (投稿者 [@roco_kn_roco](https://x.com/roco_kn_roco))
-
-**同じライダー、自転車、濡れた路面の設定を保ちながらスポーツ映像を組み立てる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/video-8326fcf8f538.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/poster-8326fcf8f538.jpg" alt="濡れたコースでの自転車レース映像" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-33"></a><a href="usecases/ja/033-type-in-motion-for-shoes-boats-and-cars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81bc25c311670e0ae26f.gif" alt="靴、船、車とともに動く文字" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2132205597953233129"><div><b>靴、船、車とともに動く文字</b></div></a><a href="https://x.com/jerrod_lew"><div><sub>@jerrod_lew</sub></div></a><a href="usecases/ja/033-type-in-motion-for-shoes-boats-and-cars.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-34"></a><a href="usecases/ja/034-lettering-in-a-vertical-comic.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10485018d75d8080edba.gif" alt="縦長の漫画を彩る文字" width="100%"></a><br><a href="https://x.com/glitter_11924/status/2132409825774739785"><div><b>縦長の漫画を彩る文字</b></div></a><a href="https://x.com/glitter_11924"><div><sub>@glitter_11924</sub></div></a><a href="usecases/ja/034-lettering-in-a-vertical-comic.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-35"></a><a href="usecases/ja/035-from-tomatoes-to-a-plate-of-pasta.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/986760da35f57442287f.gif" alt="トマトからひと皿のパスタへ" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132150511684182388"><div><b>トマトからひと皿のパスタへ</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/ja/035-from-tomatoes-to-a-plate-of-pasta.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-36"></a><a href="usecases/ja/036-three-sword-fighters-and-their-title-cards.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d0480cbb91801b9e5a4e.gif" alt="3人の剣士とそれぞれのタイトル画面" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132486054884122638"><div><b>3人の剣士とそれぞれのタイトル画面</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/ja/036-three-sword-fighters-and-their-title-cards.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-37"></a><a href="usecases/ja/037-a-vertical-running-diary-on-the-waterfront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b43ca7ab2356a6ed7379.gif" alt="水辺を走る縦長の動画日記" width="100%"></a><br><a href="https://x.com/simonecanciello/status/2132498928985850023"><div><b>水辺を走る縦長の動画日記</b></div></a><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="usecases/ja/037-a-vertical-running-diary-on-the-waterfront.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-38"></a><a href="usecases/ja/038-a-painted-world-inside-a-drink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88ae45157e1d94b86fe7.gif" alt="ドリンクの中に広がる絵画の世界" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132501702020595965"><div><b>ドリンクの中に広がる絵画の世界</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/ja/038-a-painted-world-inside-a-drink.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-39"></a><a href="usecases/ja/039-a-clay-ghost-purifier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa9c4ac1e42fdee25633.gif" alt="粘土でできたおばけ浄化装置" width="100%"></a><br><a href="https://x.com/nbykos/status/2132384024283005093"><div><b>粘土でできたおばけ浄化装置</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/ja/039-a-clay-ghost-purifier.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-40"></a><a href="usecases/ja/040-two-city-scenes-with-contrasting-transitions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/de76b7724fe45357f937.gif" alt="対照的な場面転換で見せる2つの街" width="100%"></a><br><a href="https://x.com/eva_morgan_ai/status/2132507222060229073"><div><b>対照的な場面転換で見せる2つの街</b></div></a><a href="https://x.com/eva_morgan_ai"><div><sub>@eva_morgan_ai</sub></div></a><a href="usecases/ja/040-two-city-scenes-with-contrasting-transitions.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-41"></a><a href="usecases/ja/041-a-bottle-catches-the-fading-sun.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/801477c5fd15ccc8538c.gif" alt="沈む夕日を映すボトル" width="100%"></a><br><a href="https://x.com/akuai33/status/2132503621220872685"><div><b>沈む夕日を映すボトル</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/ja/041-a-bottle-catches-the-fading-sun.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-42"></a><a href="usecases/ja/042-sculpted-letters-in-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65a1937fb67151e77520.gif" alt="色彩豊かな立体文字" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132254758824206417"><div><b>色彩豊かな立体文字</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/ja/042-sculpted-letters-in-colour.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-43"></a><a href="usecases/ja/043-a-drink-on-a-seaside-run.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b469701d4ab979d4058a.gif" alt="海辺のランニングとドリンク" width="100%"></a><br><a href="https://x.com/forcemis/status/2132561898466058465"><div><b>海辺のランニングとドリンク</b></div></a><a href="https://x.com/forcemis"><div><sub>@forcemis</sub></div></a><a href="usecases/ja/043-a-drink-on-a-seaside-run.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-44"></a><a href="usecases/ja/044-three-robot-arms-make-a-latte.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80cbdf45509dab3c0389.gif" alt="3本のロボットアームで作るラテ" width="100%"></a><br><a href="https://x.com/mariwyul/status/2132560036224205291"><div><b>3本のロボットアームで作るラテ</b></div></a><a href="https://x.com/mariwyul"><div><sub>@mariwyul</sub></div></a><a href="usecases/ja/044-three-robot-arms-make-a-latte.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-45"></a><a href="usecases/ja/045-mechanical-type-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/62312024e862a9e88d24.gif" alt="紙面を飛び出す機械仕掛けの文字" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132445080174907503"><div><b>紙面を飛び出す機械仕掛けの文字</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/ja/045-mechanical-type-leaves-the-page.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-story"></a>
+
 ## 🎬 人物と物語
 
-<a id="case-9"></a>
-### ケース 9: [淡い緑の部屋にいるヘッドホン姿の少女](https://x.com/iam_mian7/status/2110826299417854081) (投稿者 [@iam_mian7](https://x.com/iam_mian7))
-
-**接写、全身の動き、同じ背景の間で人物の外観を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/video-3305b566e9a1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/poster-3305b566e9a1.jpg" alt="淡い緑の部屋にいるヘッドホン姿の少女" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-10"></a>
-### ケース 10: [古典的な列柱廊へ近づく男性](https://x.com/lexx_aura/status/2111017349755043959) (投稿者 [@lexx_aura](https://x.com/lexx_aura))
-
-**見える範囲で控えめな動きと建築背景の連続性を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/video-e4099969039c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/poster-e4099969039c.jpg" alt="古典的な列柱廊へ近づく男性" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-11"></a>
-### ケース 11: [濡れた髪の女性を捉える感情的な接写](https://x.com/sophiaparkerr_/status/2110777323423400161) (投稿者 [@sophiaparkerr_](https://x.com/sophiaparkerr_))
-
-**会話中心の演技で微細な表情変化と画面構成を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/video-bd91c5962388.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/poster-bd91c5962388.jpg" alt="濡れた髪の女性を捉える感情的な接写" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-12"></a>
-### ケース 12: [映画館で時間を共有する母と子](https://x.com/liluocheng13/status/2110981671243874346) (投稿者 [@liluocheng13](https://x.com/liluocheng13))
-
-**短い感情表現を具体的な個人の物語に結びつける方法を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/video-59193966fd28.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/poster-59193966fd28.jpg" alt="映画館で時間を共有する母と子" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-13"></a>
-### ケース 13: [二人の司会者による日本語ニュース](https://x.com/seisei_ai_1st/status/2110975778183942532) (投稿者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**会話、二人の配置、画面内の文字図形に絞った評価を設計する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/video-6d7a8b12e568.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/poster-6d7a8b12e568.jpg" alt="二人の司会者による日本語ニュース" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-14"></a>
-### ケース 14: [オフィスのロビーを走る小さなカート](https://x.com/PromptSin/status/2110943847706775742) (投稿者 [@PromptSin](https://x.com/PromptSin))
-
-**日常建築に意外な乗り物を置き、喜劇的な大きさの対比を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/video-df7aadba33d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/poster-df7aadba33d7.jpg" alt="オフィスのロビーを走る小さなカート" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-15"></a>
-### ケース 15: [恋人の視点で見る夏の散歩](https://x.com/agi_aibusi/status/2110924173619138656) (投稿者 [@agi_aibusi](https://x.com/agi_aibusi))
-
-**詳しい公開指示をコピーし、日常のしぐさで30秒の流れを計画する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/video-8bef5187ff5c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/poster-8bef5187ff5c.jpg" alt="恋人の視点で見る夏の散歩" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/agi_aibusi/status/2110924176890757483)
-
-```
-Create a 30-second video in 1920×1080, with the realism of an ordinary recording a boyfriend made of his girlfriend during a summer walk in Japan.
-
-The small story:
-They have no particular destination. She has just opened a can of fruit juice, and he starts recording without announcing it. Over the next half-minute, she gradually notices the camera, gets a little embarrassed, and begins including him in the moment. Their familiarity should come through in how she waits for him, looks at him, and closes the distance between them.
-
-The woman:
-A beautiful Japanese woman around 24 years old, with an approachable, individual face rather than a polished model appearance. Dark brown eyes, natural skin texture, light everyday makeup, and straight black hair loosely gathered in a low ponytail. A few short strands around her temples have escaped in the summer humidity.
-
-She wears a faded navy cotton T-shirt, loose ivory trousers, comfortable gray sneakers, and a small rust-colored crossbody bag. A plain elastic hair tie is around one wrist. Keep her facial features, hair, outfit, bag, and proportions consistent in every shot.
-
-Her expressions are understated and responsive. Sometimes she looks distracted or squints in the light. Her smile develops because of something between them, rather than appearing on cue.
-
-The place:
-A residential neighborhood in a regional Japanese city, near a narrow canal. Late afternoon in midsummer, with warm sunlight still reaching the upper parts of the houses.
-
-Use ordinary local details: patched asphalt, short concrete bridges over the canal, metal railings warm from the sun, compact houses with tiled roofs, frosted entrance windows, outdoor air-conditioning units, bicycles tucked beside gates, and plants growing in mismatched pots. Utility wires cross the sky. A striped fabric awning hangs outside a closed shop farther down the street.
-
-Avoid famous landmarks and postcard compositions. The location should feel like somewhere the couple already knows.
-
-How the camera behaves:
-The boyfriend holds a small consumer camera at his own eye or chest level. Most of the time he is beside her or only a step behind. The viewpoint should feel like her companion's attention, with no third-person shots of the couple.
-
-Let framing respond to their interaction. When she suddenly looks at him, he may take a fraction of a second to correct the composition. When he laughs, the camera moves slightly. When they walk, his footsteps create a gentle, uneven rhythm.
-
-Use ordinary consumer-camera rendering: restrained detail, modest dynamic range, occasional clipped highlights, a little shadow noise, and slight focus hesitation when she moves closer. Preserve natural skin color.
-
-Keep the camera's attention on her face, gestures, and shared surroundings. Avoid fashion poses, body-scanning shots, elaborate camera moves, slow motion, or a glossy advertising finish.
-
-Suggested edit — six short memories from the same walk:
-
-0:00–0:05
-She stands beside a low canal railing with a small, unbranded can of mandarin orange juice. The recording begins just as she finishes lifting the pull tab. She takes a sip, lowers the can, and notices that he is filming.
-
-She looks directly at him with a briefly puzzled expression, then gives a small, amused smile, as though silently asking, “Really, you're filming this?”
-
-Begin with a slightly loose frame that includes her hands and the canal, then let the boyfriend adjust it toward her face.
-
-0:05–0:10
-A cut to the two of them walking side by side along the narrow lane. She carries the can naturally in one hand.
-
-She gets half a step ahead, realizes he has slowed down while filming, and turns back. Instead of posing, she waits with a mildly impatient but affectionate look. Once he catches up, she resumes walking beside him.
-
-Her gaze should meet the person holding the camera, not an imaginary audience.
-
-0:10–0:15
-They pause near a house entrance where a small glass wind chime hangs beneath the eaves.
-
-A breeze makes it ring. She glances upward and listens for a moment. Loose strands of hair move against her cheek; she brushes them aside with her free hand.
-
-She notices him still watching her through the camera and suppresses a smile before looking back toward the wind chime.
-
-Keep this moment quiet and unhurried.
-
-0:15–0:20
-On a short concrete bridge, she stops to look down at the canal. The camera first catches the rippling water, then tilts back toward her after she has already turned around.
-
-She leans slightly toward him to see what he is recording. Her face briefly comes too close for the camera's focus, making her laugh softly and step back.
-
-The laugh should feel like a shared interruption, with a small answering movement from the camera.
-
-0:20–0:25
-They rest beside the bridge in the shade. She is closer to the camera now, relaxed enough to stop paying attention to being filmed.
-
-She takes another small sip of juice, then holds the can toward him as an offer. Leave the can clearly visible in the foreground, separate from her face.
-
-He does not take it during the shot. She gives a tiny questioning lift of her eyebrows, then draws it back with an affectionate smile.
-
-0:25–0:30
-She steps toward him and gently touches his free forearm, inviting him to keep walking. Only a small, natural part of his arm may enter the lower edge of the frame.
-
-As they start moving together, he lowers the camera. The view drifts from her smiling face to her bag, their moving shadows, and the sunlit pavement.
-
-Let the last second settle on the overlapping shadows of two people walking close together. End with an ordinary recording stop, without a dramatic transition or title.
-
-Sound:
-Use the sound that would actually reach the camera microphone: cicadas, the juice can opening, a few footsteps, a wind chime, faint canal water, distant tires on the road, and their quiet laughter.
-
-A single softly spoken Japanese remark such as “撮ってたの？” may occur when she first notices the camera, but speech is optional. Do not add explanatory dialogue.
-
-No music, voiceover, or added dramatic sound effects.
-
-Continuity and physical detail:
-There is one juice can, carried by her throughout the sequence. Its color, size, opening, and remaining shape stay consistent. The crossbody strap stays on the same shoulder. Her ponytail remains tied.
-
-Hands should hold objects with believable contact and weight. Walking speed, foot placement, shadows, and reflections must agree with the surroundings. Keep the canal, bridge, houses, sunlight direction, and summer weather coherent between cuts.
-
-Emotional direction:
-The viewer should feel that she knows and trusts the person behind the camera. Build that feeling through small changes in distance and attention: noticing him, waiting for him, leaning in, offering a drink, and asking him to walk beside her.
-
-Let ordinary pauses remain. Her beauty is something her boyfriend happens to notice during their time together.
-
-The finished video should feel like a personal memory he would keep because of the way she looked at him that afternoon.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-16"></a>
-### ケース 16: [車両や兵士と人物接写の映像集](https://x.com/jerrod_lew/status/2110911158156931427) (投稿者 [@jerrod_lew](https://x.com/jerrod_lew))
-
-**車両、戦場、人物の接写を一つの映像集で確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/video-7d5e3845dc71.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/poster-7d5e3845dc71.jpg" alt="車両や兵士と人物接写の映像集" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-17"></a>
-### ケース 17: [King Cardsの魔術と都市飛行](https://x.com/tphuang/status/2110902762619933119) (投稿者 [@tphuang](https://x.com/tphuang))
-
-**長めの作品が舞台魔術、紙の乗り物、繰り返し登場する赤い鳥をどうつなぐか調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/video-cd1175d34d80.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/poster-cd1175d34d80.jpg" alt="King Cardsの魔術と都市飛行" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-18"></a>
-### ケース 18: [トラクターとともに嵐に向き合う農村の女性](https://x.com/Bic_Revelation/status/2110847934346489947) (投稿者 [@Bic_Revelation](https://x.com/Bic_Revelation))
-
-**人物、機械、天候が短い物語の前提を伝える方法を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/video-6a9f1d8d21de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/poster-6a9f1d8d21de.jpg" alt="トラクターとともに嵐に向き合う農村の女性" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-19"></a>
-### ケース 19: [恐竜冒険映画と再利用できるショット指示](https://x.com/techhalla/status/2110806819937378773) (投稿者 [@techhalla](https://x.com/techhalla))
-
-**完成作品と、作者が公開した7秒のアクションおよび8秒の運転指示を見比べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/video-9890fdc58895.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/poster-9890fdc58895.jpg" alt="恐竜冒険映画と再利用できるショット指示" height="280"></a>
-</p>
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg" alt="恐竜冒険映画と再利用できるショット指示 1" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg" alt="恐竜冒険映画と再利用できるショット指示 2" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg" alt="恐竜冒険映画と再利用できるショット指示 3" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg" alt="恐竜冒険映画と再利用できるショット指示 4" height="280"></a>
-</p>
-
-**プロンプト 1** · [公開 Prompt の出典](https://x.com/techhalla/status/2110806822957273273)
-
-```
-OMNI REFERENCE · 16:9 · 7 s · 1080p · NATIVE AUDIO
-
-A 7-second live-action action sequence with several fast hard cuts, real time speed, no slow
-motion, energetic handheld camera. Location: the secret laboratory from Image1 with aquariums and
-1980s computers, red alarm lights flashing, then a steel side door and the dark jungle outside at
-night. Hannah is the woman in Image2, exactly as on her wardrobe sheet; use that image only for
-her face, hair and costume. The attackers are punk thugs like the man in Image3: mohawks, purple
-leather, studded wristbands. There is only ONE Hannah, never duplicated. 0-2s: tight close-up of
-Hannah's face in the red flashing light as two punks grab her arms from both sides; she grits her
-teeth. 2-3.5s: hard cut, medium shot: she stamps on one punk's foot, elbows the other in the face
-and twists free, both stagger back into a rack of glass jars. 3.5-5s: hard cut: she sprints down
-the lab between the aquariums, punks chasing behind her with flashlights. 5-6s: hard cut: she
-slams through a steel side door marked only by a red bulb, out into the night. 6-7s: hard cut,
-from the jungle looking back: she runs straight toward camera into the dark ferns and trees, the
-lit doorway behind her, flashlight beams sweeping after her. Audio: alarm wailing, grunts, glass
-smashing, footsteps, the door banging, jungle insects.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-**プロンプト 2** · [公開 Prompt の出典](https://x.com/techhalla/status/2110806826350412052)
-
-```
-OMNI REFERENCE · 16:9 · 8 s · 1080p · NATIVE AUDIO
-
-An 8-second live-action sequence with a few hard cuts, real time speed, no slow motion, handheld
-camera. The whole scene is at dawn: low orange sun, pale pink-grey sky, never a blue daytime sky.
-Location: the smoking ruins of the laboratory compound from Image1, small fires still burning, a
-dirt track leading out through a broken gate. The car is the battered black 1953 Cadillac
-convertible from Image2, top down, parked in the smoke. Hannah is the woman in Image3, exactly as
-on her wardrobe sheet. Use the reference images only for her face, costume and the car, never for
-backgrounds. Hannah is completely alone: no other people, no animals, no dinosaurs anywhere in the
-scene. 0-2s: Hannah walks through the smoke to the Cadillac and vaults over the closed driver's
-door into the seat, the door stays shut. 2-4s: hard cut, close on Hannah: she turns the key, the
-engine coughs and roars, she puts on a pair of sunglasses without a word. 4-6s: hard cut, low
-angle by the rear wheel: the tire spins and kicks up dirt and gravel as the car lurches forward.
-6-8s: hard cut, wide from the broken gate: the Cadillac drives away down the dirt track out of the
-ruined compound into the dawn, dust and smoke trailing behind it. Audio: crackling fire, the
-engine starting and revving, tires on gravel.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-20"></a>
-### ケース 20: [異世界につながるエレベーターを開く配達員](https://x.com/PromptSin/status/2110790343298023798) (投稿者 [@PromptSin](https://x.com/PromptSin))
-
-**同じ主人公が、見慣れた扉の先で変わる環境にどう反応するか確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/video-c385592b815a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/poster-c385592b815a.jpg" alt="異世界につながるエレベーターを開く配達員" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-21"></a>
-### ケース 21: [地下の亀の配管工を描くコメディ](https://x.com/Starjupi/status/2110781205415104571) (投稿者 [@Starjupi](https://x.com/Starjupi))
-
-**作者の制作説明から概念、人物設計、脚本、会話、音声の判断を分けて理解する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/video-80ebae3e19ee.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/poster-80ebae3e19ee.jpg" alt="地下の亀の配管工を描くコメディ" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-22"></a>
-### ケース 22: [車の意外な展開で終わる街頭の追跡](https://x.com/_3912657840/status/2110778910019559744) (投稿者 [@_3912657840](https://x.com/_3912657840))
-
-**人物の動き、構図、街路状況の変化で喜劇の間を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/video-32460fac82cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/poster-32460fac82cb.jpg" alt="車の意外な展開で終わる街頭の追跡" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-23"></a>
-### ケース 23: [青いドラゴンを見つける若いヒロイン](https://x.com/nrqa__/status/2110764587113222208) (投稿者 [@nrqa__](https://x.com/nrqa__))
-
-**個人的な幻想物語が同じ登場人物を含む編集映像になる過程を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/video-e7d8328e9da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/poster-e7d8328e9da0.jpg" alt="青いドラゴンを見つける若いヒロイン" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-24"></a>
-### ケース 24: [紙の乗り物で花の街へ向かう旅](https://x.com/Aiwithkami/status/2111121831528980566) (投稿者 [@Aiwithkami](https://x.com/Aiwithkami))
-
-**King Cards の短い抜粋で人物、乗り物、背景の変化を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/video-e0abfdd43b76.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/poster-e0abfdd43b76.jpg" alt="紙の乗り物で花の街へ向かう旅" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-25"></a>
-### ケース 25: [紙の馬車で石の乗客が人間に変わる](https://x.com/AlexM12jx/status/2111165921364504890) (投稿者 [@AlexM12jx](https://x.com/AlexM12jx))
-
-**動く乗り物の中で位置を追いながら短い変身を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/video-00ccb9224112.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/poster-00ccb9224112.jpg" alt="紙の馬車で石の乗客が人間に変わる" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-26"></a>
-### ケース 26: [円形劇場をカードで満たす魔術師](https://x.com/MelinaVale14/status/2111125493957505478) (投稿者 [@MelinaVale14](https://x.com/MelinaVale14))
-
-**中心の演技、動く小道具、周囲の観客を同じ場面として確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/video-b5d7e24dfed1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/poster-b5d7e24dfed1.jpg" alt="円形劇場をカードで満たす魔術師" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-27"></a>
-### ケース 27: [中庭で足湯を楽しむ女性](https://x.com/Naonekozamurai/status/2111231708108575006) (投稿者 [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**日常のしぐさ、衣服、静かな中庭を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/video-c60960ec9979.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/poster-c60960ec9979.jpg" alt="中庭で足湯を楽しむ女性" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-28"></a>
-### ケース 28: [鷹を軸にした通報テーマの短編](https://x.com/fatoomdes/status/2111180507254042955) (投稿者 [@fatoomdes](https://x.com/fatoomdes))
-
-**キャラクターのモチーフがスマートフォン画面を主題に結びつける方法を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/video-c65afae88005.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/poster-c65afae88005.jpg" alt="鷹を軸にした通報テーマの短編" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-29"></a>
-### ケース 29: [台所を忍び歩く茶トラ猫](https://x.com/magnific/status/2111139954440949990) (投稿者 [@magnific](https://x.com/magnific))
-
-**身近な室内で小さな動作とカメラ距離の変化を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/video-ff6f8d465033.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/poster-ff6f8d465033.jpg" alt="台所を忍び歩く茶トラ猫" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-30"></a>
-### ケース 30: [街で出会い抱き合う二人の男性](https://x.com/leilamakes/status/2111108104452706636) (投稿者 [@leilamakes](https://x.com/leilamakes))
-
-**短い交流の中で接近、身体接触、人物位置を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/video-57f8a9708fd1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/poster-57f8a9708fd1.jpg" alt="街で出会い抱き合う二人の男性" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-86"></a>
-### ケース 86: [8つのショットで描くキッチンでの告白](https://x.com/MayorKingAI/status/2111427300533432812) (投稿者 [@MayorKingAI](https://x.com/MayorKingAI))
-
-**切り返し、正確な視線、感情の変化を使い、親密な二人芝居を設計する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/video-72d0b5366d83.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/poster-72d0b5366d83.jpg" alt="8つのショットで描くキッチンでの告白" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/MayorKingAI/status/2111427314248774100)
-
-```
-SCENE CONTEXT
-EXACTLY 2 HUMAN CHARACTERS — NO DUPLICATES, NO EXTRAS. Interior, a small lived-in apartment kitchen, late at night. A husband confesses to his wife that he was fired in June and has been pretending to go to work every day. She did not know; her disbelief turns to hurt, then to unconditional support. Intimate two-person drama, real time. The emotion lives equally in their faces, their words and their voices.
-
-CHARACTERS
-DANIEL: lean man, short dark hair greying at the temples, two days of stubble, deep shadows under the eyes, a small healed nick on his chin. Pale blue cotton office shirt, top button undone, sleeves rolled to the forearm, a loosened dark navy tie, a faint coffee stain on the left cuff. Plain gold wedding ring on his left hand. 180 cm.
-LUCÍA: shoulder-length chestnut hair loosely tied, strands falling over her face, natural skin with faint freckles and slight redness around the nose, no makeup. Oversized oatmeal wool cardigan with a pulled thread at one cuff, over a grey cotton t-shirt. Plain gold wedding ring on her left hand. 165 cm.
-
-LOCATION MAP
-A small square kitchen table with a worn wooden top sits at the center. Daniel sits on the right side of the table (screen-right), facing left. The doorway to a dark hallway is screen-left. On the table: a half-full glass of water between Daniel's hands and a folded, unopened envelope. His laptop bag rests on the chair beside him. The window blind is fully closed. Behind Daniel: a kitchen counter and an old wall clock. The eyeline axis runs left–right across the table; the camera always stays on the same side of it.
-
-FORMAT
-One scene, 8 shots joined by clean hard cuts, classic shot–reverse-shot coverage. Cuts follow the dialogue and also land on the listener's reaction. No fades, no dissolves, no split screens.
-
-SHOTS
-Shot 1 — Wide shot, locked-off, from the corner behind the counter, 63° FOV. Daniel sits alone in the pool of lamplight, both hands around the glass, not drinking, staring at nothing. Lucía walks in through the dark doorway, relaxed and unaware, about to cross the kitchen.
-
-Shot 2 — Medium close-up on Daniel, 47° FOV, eye level, very slow push-in ending on his face. He lifts his eyes to her; his jaw tightens, his nostrils flare with one deep breath, his lips part twice before any sound comes out. Low, slow and hesitant, with a heavy pause before the last three words: "Lucía… I need to tell you something. I got fired. In June."
-
-Shot 3 — Reverse: medium shot of Lucía over Daniel's out-of-focus right shoulder, 47° FOV. She freezes mid-step. Her brow furrows, her mouth falls slightly open, a short incredulous breath escapes her. Quick and confused, almost a half-laugh of disbelief: "What? What do you mean, you got fired?" She walks to the table and grips the back of the chair opposite him, standing, looking down at him, knuckles whitening. Her voice rises with hurt, sharp but never shouting, stressing "hiding" and "nothing": "And you've been hiding it from me this whole time, like nothing happened?"
-
-Shot 4 — Close-up on Daniel, 29° FOV, slightly high angle matching her standing eyeline, handheld with an extremely subtle breath-like float. He looks up at her, then his eyes drop to the glass; his thumb rubs its rim; his eyes turn glassy. Quiet, ashamed, his voice thinning, with a long pause in the middle and a crack on the last word: "I wasn't trying to hide it. Every morning I pretended I was going to work… and I spent the whole day looking for a job."
-
-Shot 5 — Reverse close-up on Lucía, 29° FOV, slightly low angle. No words. Her grip on the chair loosens; her furrowed brow slowly relaxes; her lips press together and tremble; her eyes fill with water. The anger drains from her face and becomes pain. The clock ticks.
-
-Shot 6 — Medium shot of Lucía, 47° FOV. She pulls out the chair and sits down opposite him, now at his eye level, leaning slightly toward him. Softer and wounded, her voice breaking on "trust": "Why didn't you tell me? Don't you trust me?"
-
-Shot 7 — Close-up on Daniel, static, eye level. He opens his mouth to answer but no words come. His chin trembles, his eyes go red, a tear gathers on his lower lid, he swallows hard and gives one small shake of the head. Silence.
-
-Shot 8 — Two-shot in profile across the table, 47° FOV, slow lateral drift of less than half a meter to the right, ending with both faces and the table between them in frame. Lucía reaches across and places her hand over his. A single tear runs down her cheek; she does not wipe it. Quiet, warm and absolutely firm, each word deliberate, stressing "always": "I'm always going to be there for you." Daniel turns his hand over and holds hers tightly, closes his eyes, and lets out a long, shaking exhale. Hold on the two of them in silence.
-
-CHARACTER ACTING
-Restrained, naturalistic film acting; every emotion is visible on the face in close-up. Daniel: guilt and shame — avoids her eyes, then forces himself to hold them; jaw clenched, breath short through the nose, hands restless on the glass; relief only arrives in the final exhale. Lucía: disbelief (frozen, brow furrowed, mouth open) → hurt (knuckles white on the chair, voice rising) → softening (grip loosens, eyes fill) → steady support (still, firm gaze, gentle half-smile through tears in the final shot). Faces show living micro-expressions: trembling chins, glistening eyes, swallowing, natural irregular blinks.
-
-LIGHTING
-One warm 3200K pendant lamp hanging low over the table is the key source: light from above-front, fast falloff, deep shadows in the corners of the room, catchlights visible in both characters' eyes. A faint cold 5600K spill from the hallway behind Lucía outlines her hair. Light direction and color stay identical after every cut.
-
-AUDIO
-All dialogue in natural, clear English with a neutral American accent. Daniel: low, tired baritone, slow, hesitant, with long pauses and an audible tremor when emotion rises. Lucía: warm mid-range voice that moves from confused and fast, to sharp and hurt, to soft and breaking, to quiet and firm. Each has a distinct voice. Only one person speaks at a time, no interruptions or overlapping, about one second of silence between lines. Breaths, swallows and small catches in the voice are audible. Lip movements synchronized with the English dialogue. Ambience: wall clock ticking, refrigerator hum, chair legs scraping on floor tiles, glass touching wood, cardigan rustle. Ambience stays below the dialogue. No background music. No subtitles.
-
-STYLE
-Intimate auteur drama. 35mm film texture with organic grain, shallow depth of field, soft halation around the lamp, no digital sharpening. Palette: 60% warm amber and wood brown, 30% deep shadow, 10% cold blue spill from the hallway.
-
-POSITIVE CONSTRAINTS
-Exactly two people for the entire scene. Same faces, hair, clothing and wedding rings in every shot. Daniel always screen-right looking left; Lucía always screen-left looking right. Exactly 4 dialogue turns: 2 by Daniel, 2 by Lucía. Lucía stands in Shots 3–5 and sits from Shot 6 onward. Hands and fingers anatomically correct when they hold hands. Faces stable. The scene ends in silence with their hands joined on the table; they stay seated.
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-46"></a><a href="usecases/ja/046-a-cat-serves-ramen-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f1b4c38f35b2b12133c.gif" alt="雨の中でラーメンを出す猫" width="100%"></a><br><a href="https://x.com/minchoi/status/2132517559983276157"><div><b>雨の中でラーメンを出す猫</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/ja/046-a-cat-serves-ramen-in-the-rain.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-47"></a><a href="usecases/ja/047-a-kitten-steals-a-croquette.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/18c6f8839d0303e261c1.gif" alt="コロッケを盗む子猫" width="100%"></a><br><a href="https://x.com/keshiAIart/status/2132484829795271035"><div><b>コロッケを盗む子猫</b></div></a><a href="https://x.com/keshiAIart"><div><sub>@keshiAIart</sub></div></a><a href="usecases/ja/047-a-kitten-steals-a-croquette.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-48"></a><a href="usecases/ja/048-a-body-swap-at-school.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8ba36ce22ebf1d41c826.gif" alt="学校で起きた体の入れ替わり" width="100%"></a><br><a href="https://x.com/BodySwapX/status/2132542727124394437"><div><b>学校で起きた体の入れ替わり</b></div></a><a href="https://x.com/BodySwapX"><div><sub>@BodySwapX</sub></div></a><a href="usecases/ja/048-a-body-swap-at-school.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-49"></a><a href="usecases/ja/049-a-portrait-beside-an-office-chair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621cd0e88d1e018012a6.gif" alt="オフィスチェアのそばのポートレート" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132163594691526762"><div><b>オフィスチェアのそばのポートレート</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/ja/049-a-portrait-beside-an-office-chair.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-50"></a><a href="usecases/ja/050-a-maths-teacher-bends-gravity.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6c1f8e4e7c1e4e909b33.gif" alt="重力を操る数学教師" width="100%"></a><br><a href="https://x.com/CharaspowerAI/status/2132585807454384402"><div><b>重力を操る数学教師</b></div></a><a href="https://x.com/CharaspowerAI"><div><sub>@CharaspowerAI</sub></div></a><a href="usecases/ja/050-a-maths-teacher-bends-gravity.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-51"></a><a href="usecases/ja/051-a-cottage-door-and-a-flooded-dining-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c05ebb9ca1ff5118458b.gif" alt="小さな家の玄関と水浸しの食堂" width="100%"></a><br><a href="https://x.com/BrookeMillerIA/status/2132495665099858321"><div><b>小さな家の玄関と水浸しの食堂</b></div></a><a href="https://x.com/BrookeMillerIA"><div><sub>@BrookeMillerIA</sub></div></a><a href="usecases/ja/051-a-cottage-door-and-a-flooded-dining-room.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-52"></a><a href="usecases/ja/052-a-transformation-on-a-lamplit-path.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/447e299c742d31ee2f77.gif" alt="街灯が照らす小道での変身" width="100%"></a><br><a href="https://x.com/DTcoporation/status/2132329605268931019"><div><b>街灯が照らす小道での変身</b></div></a><a href="https://x.com/DTcoporation"><div><sub>@DTcoporation</sub></div></a><a href="usecases/ja/052-a-transformation-on-a-lamplit-path.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-53"></a><a href="usecases/ja/053-a-cat-faces-the-nail-clippers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ce496394dbca2e7ff5a3.gif" alt="爪切りに立ち向かう猫" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132242661440655453"><div><b>爪切りに立ち向かう猫</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/ja/053-a-cat-faces-the-nail-clippers.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-54"></a><a href="usecases/ja/054-a-witch-carries-a-lantern.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/832940bdc9bec6cc8ca3.gif" alt="ランタンを手に歩く魔女" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132617962951467028"><div><b>ランタンを手に歩く魔女</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/ja/054-a-witch-carries-a-lantern.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-55"></a><a href="usecases/ja/055-a-frog-crosses-the-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/da47d6384cea4d0f832e.gif" alt="道路を渡るカエル" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132438345762361752"><div><b>道路を渡るカエル</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/ja/055-a-frog-crosses-the-road.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-56"></a><a href="usecases/ja/056-a-workout-ends-with-a-sandwich.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/04ad594a975575b3c0c7.gif" alt="トレーニングの締めはサンドイッチ" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132194838653395217"><div><b>トレーニングの締めはサンドイッチ</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/ja/056-a-workout-ends-with-a-sandwich.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-57"></a><a href="usecases/ja/057-putting-away-a-clay-ghost.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/864474e584d80d7ff3d7.gif" alt="粘土のおばけを箱にしまう" width="100%"></a><br><a href="https://x.com/nbykos/status/2132390922549973382"><div><b>粘土のおばけを箱にしまう</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/ja/057-putting-away-a-clay-ghost.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-58"></a><a href="usecases/ja/058-a-cat-stretches-in-midair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c412f8f8521655d0654.gif" alt="空いっぱいに伸びる猫" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132605552303706208"><div><b>空いっぱいに伸びる猫</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/ja/058-a-cat-stretches-in-midair.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-59"></a><a href="usecases/ja/059-from-morning-light-to-the-seafront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ec025369c674de674fe.gif" alt="朝の光に包まれた部屋から海辺へ" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132502638084133265"><div><b>朝の光に包まれた部屋から海辺へ</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/ja/059-from-morning-light-to-the-seafront.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-60"></a><a href="usecases/ja/060-dialogue-in-a-monochrome-crowd.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/626ffd82d8a75098cb61.gif" alt="モノクロの人混みで交わす言葉" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132287912515662115"><div><b>モノクロの人混みで交わす言葉</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/ja/060-dialogue-in-a-monochrome-crowd.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-61"></a><a href="usecases/ja/061-an-alien-visitor-faces-a-security-team.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d922f40663d600366d4f.gif" alt="警備隊と対峙する異星の訪問者" width="100%"></a><br><a href="https://x.com/MayorKingAI/status/2132224524632658042"><div><b>警備隊と対峙する異星の訪問者</b></div></a><a href="https://x.com/MayorKingAI"><div><sub>@MayorKingAI</sub></div></a><a href="usecases/ja/061-an-alien-visitor-faces-a-security-team.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-62"></a><a href="usecases/ja/062-hands-meet-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6cf8bec9a65c2bc5657f.gif" alt="街の上で触れ合う手" width="100%"></a><br><a href="https://x.com/urdeaintech/status/2132523566398845429"><div><b>街の上で触れ合う手</b></div></a><a href="https://x.com/urdeaintech"><div><sub>@urdeaintech</sub></div></a><a href="usecases/ja/062-hands-meet-above-the-city.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-63"></a><a href="usecases/ja/063-a-station-cat-stamps-a-ticket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ea7daea8043d6477743.gif" alt="駅の猫が切符にスタンプ" width="100%"></a><br><a href="https://x.com/tsukuyomi2021/status/2132634244094607503"><div><b>駅の猫が切符にスタンプ</b></div></a><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="usecases/ja/063-a-station-cat-stamps-a-ticket.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-64"></a><a href="usecases/ja/064-a-plush-rabbit-under-red-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6cbbb39b166f86dc00.gif" alt="赤いちょうちんの下のウサギのぬいぐるみ" width="100%"></a><br><a href="https://x.com/PocketScreenAI/status/2132491099260489867"><div><b>赤いちょうちんの下のウサギのぬいぐるみ</b></div></a><a href="https://x.com/PocketScreenAI"><div><sub>@PocketScreenAI</sub></div></a><a href="usecases/ja/064-a-plush-rabbit-under-red-lanterns.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-65"></a><a href="usecases/ja/065-a-squirrel-in-a-winter-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2088f1bca2ddf4dfeaf0.gif" alt="冬の街に現れたリス" width="100%"></a><br><a href="https://x.com/punkuma_ai/status/2132355167332769860"><div><b>冬の街に現れたリス</b></div></a><a href="https://x.com/punkuma_ai"><div><sub>@punkuma_ai</sub></div></a><a href="usecases/ja/065-a-squirrel-in-a-winter-street.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-66"></a><a href="usecases/ja/066-a-dragon-afraid-of-flying.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d484c99d2631e39a1303.gif" alt="空を飛ぶのが怖いドラゴン" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132535163833950619"><div><b>空を飛ぶのが怖いドラゴン</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/ja/066-a-dragon-afraid-of-flying.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-67"></a><a href="usecases/ja/067-a-winter-memory-becomes-a-gift.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/91a2d13a364f1e2a4a14.gif" alt="冬の思い出を贈り物に" width="100%"></a><br><a href="https://x.com/benyuls/status/2132534451678892232"><div><b>冬の思い出を贈り物に</b></div></a><a href="https://x.com/benyuls"><div><sub>@benyuls</sub></div></a><a href="usecases/ja/067-a-winter-memory-becomes-a-gift.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-68"></a><a href="usecases/ja/068-a-waiter-tries-to-catch-a-cake.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b1bdf7800515f4a60be1.gif" alt="落ちるケーキを受け止めようとするウェイター" width="100%"></a><br><a href="https://x.com/0X_Vetra/status/2132629875835998520"><div><b>落ちるケーキを受け止めようとするウェイター</b></div></a><a href="https://x.com/0X_Vetra"><div><sub>@0X_Vetra</sub></div></a><a href="usecases/ja/068-a-waiter-tries-to-catch-a-cake.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-69"></a><a href="usecases/ja/069-two-roommates-duel-over-pizza.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4f8d86eba21e4381a8f9.gif" alt="ピザを巡るルームメイトの決闘" width="100%"></a><br><a href="https://x.com/jadeferrara_/status/2132607194965356751"><div><b>ピザを巡るルームメイトの決闘</b></div></a><a href="https://x.com/jadeferrara_"><div><sub>@jadeferrara_</sub></div></a><a href="usecases/ja/069-two-roommates-duel-over-pizza.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-70"></a><a href="usecases/ja/070-a-violinist-on-the-platform.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d712335ab4705b1f6671.gif" alt="ホームで弾くバイオリニスト" width="100%"></a><br><a href="https://x.com/kaido_xr/status/2132569870948774330"><div><b>ホームで弾くバイオリニスト</b></div></a><a href="https://x.com/kaido_xr"><div><sub>@kaido_xr</sub></div></a><a href="usecases/ja/070-a-violinist-on-the-platform.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-71"></a><a href="usecases/ja/071-a-cat-takes-a-rocket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/277afc17db33bf14e4c7.gif" alt="ロケットで月へ向かう猫" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132535479254073429"><div><b>ロケットで月へ向かう猫</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/ja/071-a-cat-takes-a-rocket-to-the-moon.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-72"></a><a href="usecases/ja/072-two-friends-chase-a-kite.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e4ad82eb04c4d6d8f97a.gif" alt="たこを追いかける友達2人" width="100%"></a><br><a href="https://x.com/karlarboledas/status/2132532490371784715"><div><b>たこを追いかける友達2人</b></div></a><a href="https://x.com/karlarboledas"><div><sub>@karlarboledas</sub></div></a><a href="usecases/ja/072-two-friends-chase-a-kite.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-73"></a><a href="usecases/ja/073-a-student-and-a-tabby-asleep-at-a-desk.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9833d02d5d44dffae43e.gif" alt="同じ机で眠る生徒とトラ猫" width="100%"></a><br><a href="https://x.com/nereasolenne/status/2132545347519987904"><div><b>同じ机で眠る生徒とトラ猫</b></div></a><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="usecases/ja/073-a-student-and-a-tabby-asleep-at-a-desk.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-74"></a><a href="usecases/ja/074-from-planting-a-seedling-to-old-age.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f39c8751f7f8eb59dff2.gif" alt="苗木を植えた日から老年まで" width="100%"></a><br><a href="https://x.com/bernirov/status/2132561293668466778"><div><b>苗木を植えた日から老年まで</b></div></a><a href="https://x.com/bernirov"><div><sub>@bernirov</sub></div></a><a href="usecases/ja/074-from-planting-a-seedling-to-old-age.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-75"></a><a href="usecases/ja/075-a-drink-beside-a-rain-streaked-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e3819051602c0280b4d1.gif" alt="雨の筋が伝う窓辺の一杯" width="100%"></a><br><a href="https://x.com/awesome_visuals/status/2132591178751283606"><div><b>雨の筋が伝う窓辺の一杯</b></div></a><a href="https://x.com/awesome_visuals"><div><sub>@awesome_visuals</sub></div></a><a href="usecases/ja/075-a-drink-beside-a-rain-streaked-window.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-76"></a><a href="usecases/ja/076-a-green-suitcase-on-a-coastal-journey.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0dcc8142045e567fa41a.gif" alt="緑のスーツケースと行く海辺の旅" width="100%"></a><br><a href="https://x.com/cleosoleil/status/2132606992459911653"><div><b>緑のスーツケースと行く海辺の旅</b></div></a><a href="https://x.com/cleosoleil"><div><sub>@cleosoleil</sub></div></a><a href="usecases/ja/076-a-green-suitcase-on-a-coastal-journey.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-77"></a><a href="usecases/ja/077-a-child-and-a-copper-robot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d6902961f428e5d53e43.gif" alt="少女と銅のロボット" width="100%"></a><br><a href="https://x.com/fleyta88/status/2132561950492037557"><div><b>少女と銅のロボット</b></div></a><a href="https://x.com/fleyta88"><div><sub>@fleyta88</sub></div></a><a href="usecases/ja/077-a-child-and-a-copper-robot.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-78"></a><a href="usecases/ja/078-a-shadow-walks-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ff13898250e7809c86d7.gif" alt="ひとりで歩き去る影" width="100%"></a><br><a href="https://x.com/alaiacode/status/2132592334982332615"><div><b>ひとりで歩き去る影</b></div></a><a href="https://x.com/alaiacode"><div><sub>@alaiacode</sub></div></a><a href="usecases/ja/078-a-shadow-walks-away.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-79"></a><a href="usecases/ja/079-a-childhood-notebook-revisited.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8002dbc0641d4142d7ff.gif" alt="子どもの頃のノートを開いて" width="100%"></a><br><a href="https://x.com/bruceradley/status/2132536416991400018"><div><b>子どもの頃のノートを開いて</b></div></a><a href="https://x.com/bruceradley"><div><sub>@bruceradley</sub></div></a><a href="usecases/ja/079-a-childhood-notebook-revisited.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-80"></a><a href="usecases/ja/080-dialogue-at-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b36416358feea1578dcd.gif" alt="家族の食卓で交わす言葉" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132188893336183266"><div><b>家族の食卓で交わす言葉</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/ja/080-dialogue-at-the-dinner-table.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-81"></a><a href="usecases/ja/081-two-hands-meet-before-the-figures-dissolve.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5a6c6abc7b6bc201fe89.gif" alt="手が触れ合い、消えていく2人" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132559551576543376"><div><b>手が触れ合い、消えていく2人</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/ja/081-two-hands-meet-before-the-figures-dissolve.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-82"></a><a href="usecases/ja/082-a-masked-companion-in-a-photo-booth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68bfc2449fead3d4b308.gif" alt="仮面の仲間とフォトブースへ" width="100%"></a><br><a href="https://x.com/neonnights11_11/status/2132619249026019351"><div><b>仮面の仲間とフォトブースへ</b></div></a><a href="https://x.com/neonnights11_11"><div><sub>@neonnights11_11</sub></div></a><a href="usecases/ja/082-a-masked-companion-in-a-photo-booth.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-83"></a><a href="usecases/ja/083-a-cat-steals-a-fish.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b5eb0e5bb83327d955d3.gif" alt="魚を盗む猫" width="100%"></a><br><a href="https://x.com/nattcornelis/status/2132592414875689254"><div><b>魚を盗む猫</b></div></a><a href="https://x.com/nattcornelis"><div><sub>@nattcornelis</sub></div></a><a href="usecases/ja/083-a-cat-steals-a-fish.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-84"></a><a href="usecases/ja/084-a-crane-folds-back-into-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f5b79401737a94707b2d.gif" alt="1枚の紙に戻る折り鶴" width="100%"></a><br><a href="https://x.com/yarakashiyama_/status/2132585168032407958"><div><b>1枚の紙に戻る折り鶴</b></div></a><a href="https://x.com/yarakashiyama_"><div><sub>@yarakashiyama_</sub></div></a><a href="usecases/ja/084-a-crane-folds-back-into-paper.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-85"></a><a href="usecases/ja/085-faces-across-a-dimly-lit-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17bae5ffb83edc724fa3.gif" alt="薄暗いテーブル越しに向き合う顔" width="100%"></a><br><a href="https://x.com/HowThingsWork_/status/2132506248192893261"><div><b>薄暗いテーブル越しに向き合う顔</b></div></a><a href="https://x.com/HowThingsWork_"><div><sub>@HowThingsWork_</sub></div></a><a href="usecases/ja/085-faces-across-a-dimly-lit-table.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-86"></a><a href="usecases/ja/086-a-cat-steals-a-fish-shaped-pastry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b51eade8c97192bcee27.gif" alt="魚の形のお菓子を盗む猫" width="100%"></a><br><a href="https://x.com/vert_ink/status/2132567483437793363"><div><b>魚の形のお菓子を盗む猫</b></div></a><a href="https://x.com/vert_ink"><div><sub>@vert_ink</sub></div></a><a href="usecases/ja/086-a-cat-steals-a-fish-shaped-pastry.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-87"></a><a href="usecases/ja/087-a-student-reveals-her-test-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/df908bf3eedb2edfcde0.gif" alt="テストの点数を見せる生徒" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132267559143842075"><div><b>テストの点数を見せる生徒</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/ja/087-a-student-reveals-her-test-score.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-88"></a><a href="usecases/ja/088-a-handkerchief-under-a-shared-umbrella.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec705d047e06ddb5cbf9.gif" alt="相合い傘の下で渡すハンカチ" width="100%"></a><br><a href="https://x.com/MadMax_Series/status/2132586378949238817"><div><b>相合い傘の下で渡すハンカチ</b></div></a><a href="https://x.com/MadMax_Series"><div><sub>@MadMax_Series</sub></div></a><a href="usecases/ja/088-a-handkerchief-under-a-shared-umbrella.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-89"></a><a href="usecases/ja/089-two-friends-flee-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e2acfd835a3f5f437876.gif" alt="雨の中を逃げる友達2人" width="100%"></a><br><a href="https://x.com/Aygramm_/status/2132531508749746358"><div><b>雨の中を逃げる友達2人</b></div></a><a href="https://x.com/Aygramm_"><div><sub>@Aygramm_</sub></div></a><a href="usecases/ja/089-two-friends-flee-in-the-rain.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-90"></a><a href="usecases/ja/090-a-cat-acting-like-a-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba41dbfe9a9ebed94e04.gif" alt="猫らしい猫のしぐさ" width="100%"></a><br><a href="https://x.com/ailker/status/2132518481325117926"><div><b>猫らしい猫のしぐさ</b></div></a><a href="https://x.com/ailker"><div><sub>@ailker</sub></div></a><a href="usecases/ja/090-a-cat-acting-like-a-cat.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-91"></a><a href="usecases/ja/091-rabbits-join-a-year-end-toast.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e36a901e6923bc692611.gif" alt="ウサギたちの忘年会" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132435704206798862"><div><b>ウサギたちの忘年会</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/ja/091-rabbits-join-a-year-end-toast.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-action"></a>
+
 ## ⚔️ 動作と身体接触
 
-<a id="case-31"></a>
-### ケース 31: [月夜の雲上で繰り広げる剣の決闘](https://x.com/AiwithAmeliaa/status/2110782285691965754) (投稿者 [@AiwithAmeliaa](https://x.com/AiwithAmeliaa))
-
-**複数人物の動き、空中での配置、衣装の輪郭の連続性を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/video-c67c148695e9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/poster-c67c148695e9.jpg" alt="月夜の雲上で繰り広げる剣の決闘" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-32"></a>
-### ケース 32: [道場でのテコンドーの組手](https://x.com/Stevemnx3/status/2111039167090016566) (投稿者 [@Stevemnx3](https://x.com/Stevemnx3))
-
-**身体接触、間合いの変化、カメラ位置を比較する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/video-1ef935905f1c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/poster-1ef935905f1c.jpg" alt="道場でのテコンドーの組手" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-33"></a>
-### ケース 33: [市街地を追走する二台のスポーツカー](https://x.com/PromptSin/status/2111042013210825211) (投稿者 [@PromptSin](https://x.com/PromptSin))
-
-**素早いカメラ切り替えの中で車両の同一性と進行方向を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/video-61e7dd165825.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/poster-61e7dd165825.jpg" alt="市街地を追走する二台のスポーツカー" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-34"></a>
-### ケース 34: [動くカメラで捉えるボクシング](https://x.com/SirGlavan_/status/2110785627251704302) (投稿者 [@SirGlavan_](https://x.com/SirGlavan_))
-
-**パンチ、防御の移動、近接時の接触を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/video-0a6d9253b137.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/poster-0a6d9253b137.jpg" alt="動くカメラで捉えるボクシング" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-35"></a>
-### ケース 35: [爆発する街路を進む女性戦士](https://x.com/Lisa__Rodin/status/2110771984024129887) (投稿者 [@Lisa__Rodin](https://x.com/Lisa__Rodin))
-
-**同じ人物と車両、煙、大規模な背景効果の関係を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/video-e910366e89fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/poster-e910366e89fb.jpg" alt="爆発する街路を進む女性戦士" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-36"></a>
-### ケース 36: [都市の怪物と対峙する少女](https://x.com/torotoromoney/status/2111026942489329670) (投稿者 [@torotoromoney](https://x.com/torotoromoney))
-
-**市街地での対決を追いながら人物と怪物の大きさを比べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/video-699eced69da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/poster-699eced69da0.jpg" alt="都市の怪物と対峙する少女" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-37"></a>
-### ケース 37: [異星の密林を突進する機械の捕食者](https://x.com/Alin_Reaper05/status/2110996672343917052) (投稿者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**公開 Prompt で加速、環境の反応、後退する手持ち視点を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/video-e28f30cd8013.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/poster-e28f30cd8013.jpg" alt="異星の密林を突進する機械の捕食者" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/Alin_Reaper05/status/2110996674558530007)
-
-```
-A living mechanical predator with a glowing orange central eye moves through dense alien jungle vegetation, using long metallic limbs wrapped in pulsing flesh to pull itself between trees, organic tendrils grabbing branches while hydraulic joints extend and retract, the creature suddenly notices the camera and rapidly charges forward, handheld tracking camera retreats through foliage, branches break naturally, mud splashes, vines react realistically, intense acceleration, realistic weight and momentum, dark cinematic lighting, high-end creature VFX.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-38"></a>
-### ケース 38: [槍を交える騎馬の戦士](https://x.com/alifcoder/status/2110980799264903190) (投稿者 [@alifcoder](https://x.com/alifcoder))
-
-**開けた戦場で騎手の相互作用、馬の動き、武器接触を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/video-98d16e333c2b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/poster-98d16e333c2b.jpg" alt="槍を交える騎馬の戦士" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-39"></a>
-### ケース 39: [床のマットと接触する空手の組手](https://x.com/WuxiaRocks/status/2110962012100653419) (投稿者 [@WuxiaRocks](https://x.com/WuxiaRocks))
-
-**格闘する人物とマットの接触を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/video-0a576d72f135.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/poster-0a576d72f135.jpg" alt="床のマットと接触する空手の組手" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-40"></a>
-### ケース 40: [コンビニ店員と格闘者の対決](https://x.com/seisei_ai_1st/status/2110853231316496547) (投稿者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**日本語会話のあるアクションで近接接触と場面の連続性を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/video-1b049353be78.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/poster-1b049353be78.jpg" alt="コンビニ店員と格闘者の対決" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-41"></a>
-### ケース 41: [石の台上で戦う鎧の幻想戦士](https://x.com/AIWarper/status/2110833050955526292) (投稿者 [@AIWarper](https://x.com/AIWarper))
-
-**キーフレームに基づくポーズを使った戦闘の配置を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/video-b680150c5bc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/poster-b680150c5bc2.jpg" alt="石の台上で戦う鎧の幻想戦士" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-42"></a>
-### ケース 42: [夜の町を駆け抜ける猫](https://x.com/umesh_ai/status/2110797373584887907) (投稿者 [@umesh_ai](https://x.com/umesh_ai))
-
-**一続きのショットを求める Prompt で、つながった屋内外の高速移動を試す**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/video-074081e6557c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/poster-074081e6557c.jpg" alt="夜の町を駆け抜ける猫" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/umesh_ai/status/2110797376827035806)
-
-```
-An amateur handheld recording in third-person perspective rapidly follows a cat through its nighttime adventures in one continuous shot, with no cuts, no stopping, and no pause. The sequence feels like fast-forward, showing all the curious, mischievous, funny, and chaotic things a cat might do while the town, house, garden, and everything around it are half-asleep.The cat races through about ten places a cat would naturally explore at night, each one flowing into the next in a single continuous chase: a quiet bedroom, a dim hallway, a kitchen, a living room, a backyard garden, a fence line, a garage, a rooftop, a tree, and a sleepy street or alley. The camera is shaky and imperfect, always struggling to keep up as it follows close behind. In every location, the cat causes some kind of chaos. In the bedroom it jumps onto furniture and disturbs sleeping people. In the hallway it sends small objects tumbling. In the kitchen it knocks items off the counter. In the living room it darts across shelves and tips things over. In the garden it rustles plants, digs, or startles birds. On the fence it rattles loose objects. In the garage it weaves through clutter and causes things to wobble or fall. On the rooftop it skids across surfaces and startles other animals. In the tree it shakes branches and scatters leaves. In the street or alley it darts through trash, shadows, and unexpected little messes, always leaving brief chaos behind before sprinting onward.The cat behaves like a restless, curious nighttime troublemaker: climbing, leaping, squeezing through gaps, chasing tiny movements, staring at strange things, swatting objects, knocking things over, and vanishing into corners before bursting back out again. Every scene should contain a clear action, reaction, or small disaster caused by the cat.Everything around it feels sleepy and still, with dark houses, quiet gardens, dim windows, silent rooftops, and empty streets. The contrast is that the cat is pure energy, moving so quickly that the world smears into motion blur and fragmented glimpses of chaos. The overall feeling is funny, lively, mischievous, and cinematic, like a whole secret night of cat behavior compressed into one rapid continuous chase.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-43"></a>
-### ケース 43: [雨の森で戦う侍](https://x.com/AI__TSUBAKI/status/2110796958935978171) (投稿者 [@AI__TSUBAKI](https://x.com/AI__TSUBAKI))
-
-**雨の激しい戦闘で衣装の安定性と武器の接触を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/video-428a2ca3573f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/poster-428a2ca3573f.jpg" alt="雨の森で戦う侍" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-44"></a>
-### ケース 44: [森で戦う黒い服の女性](https://x.com/OxBairan/status/2110785228155560230) (投稿者 [@OxBairan](https://x.com/OxBairan))
-
-**同じ森林アクションの再エンコード版を比べ、姿勢とカメラ移動を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/video-e86261e950fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/poster-e86261e950fa.jpg" alt="森で戦う黒い服の女性" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-45"></a>
-### ケース 45: [紫のタコと対峙する赤い紙の鳥](https://x.com/AIwithkhan/status/2111128321262276695) (投稿者 [@AIwithkhan](https://x.com/AIwithkhan))
-
-**小さな飛行主体と大きな組み立て生物の相互作用を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/video-d6f35850335e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/poster-d6f35850335e.jpg" alt="紫のタコと対峙する赤い紙の鳥" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-46"></a>
-### ケース 46: [空中でダンクするバスケットボール選手](https://x.com/leilamakes/status/2111108072236060864) (投稿者 [@leilamakes](https://x.com/leilamakes))
-
-**身体の軌道、ボール位置、リングとの接触を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/video-d1fcc959cdd5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/poster-d1fcc959cdd5.jpg" alt="空中でダンクするバスケットボール選手" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-84"></a>
-### ケース 84: [Kling 4.0 Flashで描く念力の廊下バトル](https://x.com/AiwithBloodline/status/2111701480545878026) (投稿者 [@AiwithBloodline](https://x.com/AiwithBloodline))
-
-**浮遊する小道具、円形の衝撃波、中心に立つ冷静な人物で廊下の戦闘を組み立てる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/video-3bfa8f39828b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/poster-3bfa8f39828b.jpg" alt="Kling 4.0 Flashで描く念力の廊下バトル" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/AiwithBloodline/status/2111701480545878026)
-
-```
-In a telekinetic action scene, a 17-year-old South Korean high school boy wearing a white short-sleeved school shirt, a loosely fitted dark tie, and gray school trousers stands calmly in the middle of a corridor. He is being attacked from both sides; some attackers, wearing brown school uniform jackets, wield short sticks, while others are dressed as black ninjas, creating a tense standoff in the corridor. As the enemies rush towards him, the boy unleashes a powerful telekinetic attack. Suddenly, everything around him enters a state of weightlessness and time freezes. Dozens of items—open textbooks, notebooks, a red soda can, and a wooden school chair—leave the ground, perfectly suspended in mid-air. The attackers, caught in their lunging movements, are frozen in mid-air by an invisible force. Paper pages, scraps of paper, and dust float and swirl around him weightlessly. The camera slowly zooms in on the boy, perfectly freezing the chaotic corridor in the telekinetic-induced state of stillness and suspension. In the extreme stillness of the slowly zooming-in, frozen image, the boy's calm eyes narrow slightly. Immediately afterward, he calmly raises his right hand, his fingers loosely clenched, and then makes a light yet decisive flick of his sleeve to either side of his body. In an instant, frozen time and gravity seem to explode with this subtle gesture. A low rumble echoes in the air, and dozens of objects that had been suspended in mid-air—a heavy wooden school chair, scattered textbooks, and even the red soda can—transform into a dense projection, carrying powerful air currents, and are precisely launched towards the enemies attacking from both sides. At the same time, an invisible circular psychic shockwave violently spreads out from the boy. The brown-uniformed attackers and black-clad ninjas, who had been frozen in mid-air, are instantly struck by this immense force, their bodies jolted violently, and they are sent flying backward like kites with broken strings to either end of the corridor. As gravity instantly returns, the wooden chairs shatter upon impact, textbooks scatter into a flurry of pages, and with the dull thud of heavy objects hitting the ground, the attackers collapse onto the corridor floor, incapacitated. Silence returns to the corridor, broken only by countless tattered papers and fine dust drifting slowly in the air. The aftershocks of the shockwave ruffle the boy's bangs and black hair. He remains composed, not even glancing at his fallen opponents. The boy slowly lowers his right hand, raises his slender left hand, and gracefully and calmly tucks a strand of black hair behind his ear, revealing his sharp, youthful, and serene profile. The camera freezes on this moment, with white papers falling around him like snowflakes, highlighting his still figure in a white short-sleeved school shirt, dark tie, and gray school trousers. Then, the image slowly fades out.
-```
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-92"></a><a href="usecases/ja/092-a-battle-in-red-and-black.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/555d4880ae37b700d05f.gif" alt="赤と黒の戦い" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132211524928508017"><div><b>赤と黒の戦い</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/ja/092-a-battle-in-red-and-black.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-93"></a><a href="usecases/ja/093-volleyball-at-the-net.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80c1c6b984239b28912b.gif" alt="ネット際のバレーボール" width="100%"></a><br><a href="https://x.com/YuchuanAiDir/status/2132440010838417442"><div><b>ネット際のバレーボール</b></div></a><a href="https://x.com/YuchuanAiDir"><div><sub>@YuchuanAiDir</sub></div></a><a href="usecases/ja/093-volleyball-at-the-net.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-94"></a><a href="usecases/ja/094-a-standoff-above-cracked-stone.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/84017b5ba7ffae7828a0.gif" alt="ひび割れた石の上の対決" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132185229800730888"><div><b>ひび割れた石の上の対決</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/ja/094-a-standoff-above-cracked-stone.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-95"></a><a href="usecases/ja/095-a-burst-of-light-over-a-white-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/268f73f99e78b149910d.gif" alt="白い大地を走る閃光" width="100%"></a><br><a href="https://x.com/tumayouzi2776/status/2132545090480673003"><div><b>白い大地を走る閃光</b></div></a><a href="https://x.com/tumayouzi2776"><div><sub>@tumayouzi2776</sub></div></a><a href="usecases/ja/095-a-burst-of-light-over-a-white-landscape.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-96"></a><a href="usecases/ja/096-a-dunk-from-below.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/558725454cd0c6869fc3.gif" alt="真下から見上げるダンク" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132316492444377377"><div><b>真下から見上げるダンク</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/ja/096-a-dunk-from-below.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-97"></a><a href="usecases/ja/097-a-clash-among-white-columns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/54ec74ddc6f6f9e432ca.gif" alt="白い柱の間での激突" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132440228300214604"><div><b>白い柱の間での激突</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/ja/097-a-clash-among-white-columns.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-98"></a><a href="usecases/ja/098-an-arm-cannon-against-a-tentacled-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/44ad1f0a709558c5310c.gif" alt="触手を持つ機械と腕の大砲" width="100%"></a><br><a href="https://x.com/suji_pop/status/2132317903064359040"><div><b>触手を持つ機械と腕の大砲</b></div></a><a href="https://x.com/suji_pop"><div><sub>@suji_pop</sub></div></a><a href="usecases/ja/098-an-arm-cannon-against-a-tentacled-machine.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-99"></a><a href="usecases/ja/099-a-red-scarf-in-a-dragons-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f9c1c348f105d56c0f8.gif" alt="竜の炎に包まれる赤いマフラー" width="100%"></a><br><a href="https://x.com/shishirdotai/status/2132487522102247798"><div><b>竜の炎に包まれる赤いマフラー</b></div></a><a href="https://x.com/shishirdotai"><div><sub>@shishirdotai</sub></div></a><a href="usecases/ja/099-a-red-scarf-in-a-dragons-fire.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-100"></a><a href="usecases/ja/100-a-fight-in-a-green-stairwell.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5d22f5e7a8145bbca61.gif" alt="緑の階段室での格闘" width="100%"></a><br><a href="https://x.com/lexx_aura/status/2132428294209286212"><div><b>緑の階段室での格闘</b></div></a><a href="https://x.com/lexx_aura"><div><sub>@lexx_aura</sub></div></a><a href="usecases/ja/100-a-fight-in-a-green-stairwell.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-101"></a><a href="usecases/ja/101-a-fight-over-cracked-ground.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6682c86cfcc264f6c99.gif" alt="ひび割れた大地での戦い" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132271957051916341"><div><b>ひび割れた大地での戦い</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/ja/101-a-fight-over-cracked-ground.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-102"></a><a href="usecases/ja/102-a-duel-at-a-waterfall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0689f7448598a9da304.gif" alt="滝を背にした決闘" width="100%"></a><br><a href="https://x.com/andy_429z/status/2132452255123329123"><div><b>滝を背にした決闘</b></div></a><a href="https://x.com/andy_429z"><div><sub>@andy_429z</sub></div></a><a href="usecases/ja/102-a-duel-at-a-waterfall.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-103"></a><a href="usecases/ja/103-a-long-robe-in-a-sword-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64bc680ebd517ef4c308.gif" alt="剣戟に舞う長い衣" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132458362919157887"><div><b>剣戟に舞う長い衣</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/ja/103-a-long-robe-in-a-sword-fight.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-104"></a><a href="usecases/ja/104-a-one-on-one-basketball-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dabd81c329f8681c9c11.gif" alt="バスケットボールの1対1" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132267015515890149"><div><b>バスケットボールの1対1</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/ja/104-a-one-on-one-basketball-game.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-105"></a><a href="usecases/ja/105-a-street-fight-moves-to-the-rooftops.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68c9152778bfa6b984d5.gif" alt="通りから屋上へ移る格闘" width="100%"></a><br><a href="https://x.com/saizarkzs/status/2132514488046018661"><div><b>通りから屋上へ移る格闘</b></div></a><a href="https://x.com/saizarkzs"><div><sub>@saizarkzs</sub></div></a><a href="usecases/ja/105-a-street-fight-moves-to-the-rooftops.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-106"></a><a href="usecases/ja/106-a-street-crumbles-underfoot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4d84384d59dca5bbd34.gif" alt="足元から崩れる道路" width="100%"></a><br><a href="https://x.com/GrandVisionsAI/status/2132541579776741398"><div><b>足元から崩れる道路</b></div></a><a href="https://x.com/GrandVisionsAI"><div><sub>@GrandVisionsAI</sub></div></a><a href="usecases/ja/106-a-street-crumbles-underfoot.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-107"></a><a href="usecases/ja/107-nezha-and-wukong-fight-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8a6f250f42992f4825b.gif" alt="雲の上で戦う哪吒と悟空" width="100%"></a><br><a href="https://x.com/FonBorri/status/2132476285964419182"><div><b>雲の上で戦う哪吒と悟空</b></div></a><a href="https://x.com/FonBorri"><div><sub>@FonBorri</sub></div></a><a href="usecases/ja/107-nezha-and-wukong-fight-above-the-clouds.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-108"></a><a href="usecases/ja/108-mechs-among-ruined-arches.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3bc78f646551dad971be.gif" alt="崩れたアーチの間で戦うメカ" width="100%"></a><br><a href="https://x.com/n__deborah/status/2132499637143732538"><div><b>崩れたアーチの間で戦うメカ</b></div></a><a href="https://x.com/n__deborah"><div><sub>@n__deborah</sub></div></a><a href="usecases/ja/108-mechs-among-ruined-arches.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-109"></a><a href="usecases/ja/109-a-dogfight-above-a-warship.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6bb16d17576f1b99e1.gif" alt="軍艦上空の空中戦" width="100%"></a><br><a href="https://x.com/nijokestu/status/2132526349344530564"><div><b>軍艦上空の空中戦</b></div></a><a href="https://x.com/nijokestu"><div><sub>@nijokestu</sub></div></a><a href="usecases/ja/109-a-dogfight-above-a-warship.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-110"></a><a href="usecases/ja/110-a-dunk-seen-through-the-rim.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7c6d8073379e4b881c20.gif" alt="リング越しに見るダンク" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132435655686869422"><div><b>リング越しに見るダンク</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/ja/110-a-dunk-seen-through-the-rim.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-111"></a><a href="usecases/ja/111-a-duel-in-windblown-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9c6918a4a01439f6e4c1.gif" alt="風に揺れる草原での決闘" width="100%"></a><br><a href="https://x.com/kate_osita_/status/2132496974264111218"><div><b>風に揺れる草原での決闘</b></div></a><a href="https://x.com/kate_osita_"><div><sub>@kate_osita_</sub></div></a><a href="usecases/ja/111-a-duel-in-windblown-grass.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-112"></a><a href="usecases/ja/112-running-along-a-mechanical-dragon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3697dc83c8a16a24a297.gif" alt="機械の竜の背を駆ける" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132322489770631409"><div><b>機械の竜の背を駆ける</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/ja/112-running-along-a-mechanical-dragon.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-113"></a><a href="usecases/ja/113-a-fight-inside-a-whirlpool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98e133b44f20ac7be7ec.gif" alt="渦の中での戦い" width="100%"></a><br><a href="https://x.com/lansenai/status/2132512155547361711"><div><b>渦の中での戦い</b></div></a><a href="https://x.com/lansenai"><div><sub>@lansenai</sub></div></a><a href="usecases/ja/113-a-fight-inside-a-whirlpool.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-114"></a><a href="usecases/ja/114-a-fighter-enters-a-dim-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/546d3745065367785ae1.gif" alt="薄暗い闘技場に入る戦士" width="100%"></a><br><a href="https://x.com/00alpius/status/2132553596126515569"><div><b>薄暗い闘技場に入る戦士</b></div></a><a href="https://x.com/00alpius"><div><sub>@00alpius</sub></div></a><a href="usecases/ja/114-a-fighter-enters-a-dim-arena.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-115"></a><a href="usecases/ja/115-a-glowing-duel-in-a-dark-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bab8570a90bf6c8933e3.gif" alt="暗い広間に光が走る決闘" width="100%"></a><br><a href="https://x.com/kiuzyx/status/2132536879178534923"><div><b>暗い広間に光が走る決闘</b></div></a><a href="https://x.com/kiuzyx"><div><sub>@kiuzyx</sub></div></a><a href="usecases/ja/115-a-glowing-duel-in-a-dark-hall.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-116"></a><a href="usecases/ja/116-circling-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ae6209cbac68d47f038.gif" alt="戦う2人を回り込んで捉える" width="100%"></a><br><a href="https://x.com/WuxiaRocks/status/2132318536609702377"><div><b>戦う2人を回り込んで捉える</b></div></a><a href="https://x.com/WuxiaRocks"><div><sub>@WuxiaRocks</sub></div></a><a href="usecases/ja/116-circling-two-fighters.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-117"></a><a href="usecases/ja/117-a-chef-wields-a-flaming-wok.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/74050c1d949916209a4f.gif" alt="炎を上げる中華鍋を振る料理人" width="100%"></a><br><a href="https://x.com/TechieBySA/status/2132584999790735855"><div><b>炎を上げる中華鍋を振る料理人</b></div></a><a href="https://x.com/TechieBySA"><div><sub>@TechieBySA</sub></div></a><a href="usecases/ja/117-a-chef-wields-a-flaming-wok.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-118"></a><a href="usecases/ja/118-a-clock-staff-against-stone-fists.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/222cc00c0070faf6d1fa.gif" alt="時計の杖で石の拳に挑む" width="100%"></a><br><a href="https://x.com/RowanKloos/status/2132562104724946969"><div><b>時計の杖で石の拳に挑む</b></div></a><a href="https://x.com/RowanKloos"><div><sub>@RowanKloos</sub></div></a><a href="usecases/ja/118-a-clock-staff-against-stone-fists.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-119"></a><a href="usecases/ja/119-a-desert-fight-against-machines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22a30062184efd4d3049.gif" alt="砂漠で機械に挑む" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132604541275414867"><div><b>砂漠で機械に挑む</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/ja/119-a-desert-fight-against-machines.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-120"></a><a href="usecases/ja/120-a-fight-in-a-hotel-corridor.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6f95af970bbecc07bdd8.gif" alt="ホテルの廊下での格闘" width="100%"></a><br><a href="https://x.com/DataChaz/status/2132573568601133361"><div><b>ホテルの廊下での格闘</b></div></a><a href="https://x.com/DataChaz"><div><sub>@DataChaz</sub></div></a><a href="usecases/ja/120-a-fight-in-a-hotel-corridor.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-121"></a><a href="usecases/ja/121-a-wooden-floor-breaks-in-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/154ca50d98a7cc8bb743.gif" alt="決闘で崩れる木の床" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132371890203513311"><div><b>決闘で崩れる木の床</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/ja/121-a-wooden-floor-breaks-in-a-duel.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-122"></a><a href="usecases/ja/122-a-blast-cuts-from-ink-to-orbit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76f6a73ad57605554fe1.gif" alt="墨絵から軌道上へ切り替わる爆発" width="100%"></a><br><a href="https://x.com/nanyuan0412/status/2132500804649271638"><div><b>墨絵から軌道上へ切り替わる爆発</b></div></a><a href="https://x.com/nanyuan0412"><div><sub>@nanyuan0412</sub></div></a><a href="usecases/ja/122-a-blast-cuts-from-ink-to-orbit.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-123"></a><a href="usecases/ja/123-a-badminton-rally.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34d394ee04dae3b29d5f.gif" alt="バドミントンのラリー" width="100%"></a><br><a href="https://x.com/TechTalkNAVI/status/2132321309770256653"><div><b>バドミントンのラリー</b></div></a><a href="https://x.com/TechTalkNAVI"><div><sub>@TechTalkNAVI</sub></div></a><a href="usecases/ja/123-a-badminton-rally.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-124"></a><a href="usecases/ja/124-a-fight-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/505c817b803608ce5b05.gif" alt="雨中の格闘" width="100%"></a><br><a href="https://x.com/hazemoriartyy/status/2132583557944213704"><div><b>雨中の格闘</b></div></a><a href="https://x.com/hazemoriartyy"><div><sub>@hazemoriartyy</sub></div></a><a href="usecases/ja/124-a-fight-in-the-rain.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-125"></a><a href="usecases/ja/125-a-continuous-take-in-a-boathouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbf439fd3615889e8f68.gif" alt="ボート小屋から始まる長回し" width="100%"></a><br><a href="https://x.com/HBCoop_/status/2132219829042258103"><div><b>ボート小屋から始まる長回し</b></div></a><a href="https://x.com/HBCoop_"><div><sub>@HBCoop_</sub></div></a><a href="usecases/ja/125-a-continuous-take-in-a-boathouse.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-126"></a><a href="usecases/ja/126-two-fights-in-drawn-and-rendered-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f3e4cfa45e814434d3fe.gif" alt="作画と立体表現で描く2つの戦い" width="100%"></a><br><a href="https://x.com/Ryan_blake_ai/status/2132507278687584681"><div><b>作画と立体表現で描く2つの戦い</b></div></a><a href="https://x.com/Ryan_blake_ai"><div><sub>@Ryan_blake_ai</sub></div></a><a href="usecases/ja/126-two-fights-in-drawn-and-rendered-styles.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-127"></a><a href="usecases/ja/127-a-ninja-runs-through-flames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8231922ef38b8aa34a5.gif" alt="炎の中を走る忍者" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132309609742483939"><div><b>炎の中を走る忍者</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/ja/127-a-ninja-runs-through-flames.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-128"></a><a href="usecases/ja/128-a-duel-on-a-flooded-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a8f40ff930c70931e09.gif" alt="水の張った屋上での決闘" width="100%"></a><br><a href="https://x.com/minchoi/status/2132570813274771690"><div><b>水の張った屋上での決闘</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/ja/128-a-duel-on-a-flooded-rooftop.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-129"></a><a href="usecases/ja/129-chasing-a-ball-without-a-cut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f20fa763ea5e35cc8b33.gif" alt="ワンカットでボールを追う" width="100%"></a><br><a href="https://x.com/whorange__/status/2132542835513864408"><div><b>ワンカットでボールを追う</b></div></a><a href="https://x.com/whorange__"><div><sub>@whorange__</sub></div></a><a href="usecases/ja/129-chasing-a-ball-without-a-cut.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-130"></a><a href="usecases/ja/130-a-server-dodges-blows-with-a-bowl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01c1880bc9666013b7b6.gif" alt="丼を手に攻撃をかわす給仕" width="100%"></a><br><a href="https://x.com/plusxbt/status/2132628169283010602"><div><b>丼を手に攻撃をかわす給仕</b></div></a><a href="https://x.com/plusxbt"><div><sub>@plusxbt</sub></div></a><a href="usecases/ja/130-a-server-dodges-blows-with-a-bowl.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-131"></a><a href="usecases/ja/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0998bb8edfcaa81cd892.gif" alt="夕暮れの屋上に立つ三つ編みの女剣士" width="100%"></a><br><a href="https://x.com/SteticIA/status/2132563187778068758"><div><b>夕暮れの屋上に立つ三つ編みの女剣士</b></div></a><a href="https://x.com/SteticIA"><div><sub>@SteticIA</sub></div></a><a href="usecases/ja/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-132"></a><a href="usecases/ja/132-a-stone-shell-forms-around-a-boy.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/526bb0ad54b79689ca61.gif" alt="少年を包み込む石の殻" width="100%"></a><br><a href="https://x.com/dinggenius2202/status/2132525496625983970"><div><b>少年を包み込む石の殻</b></div></a><a href="https://x.com/dinggenius2202"><div><sub>@dinggenius2202</sub></div></a><a href="usecases/ja/132-a-stone-shell-forms-around-a-boy.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-133"></a><a href="usecases/ja/133-red-gloves-in-the-ring.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/47dde4a4b12e5dd9d151.gif" alt="リングに舞う赤いグローブ" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132629367369204014"><div><b>リングに舞う赤いグローブ</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/ja/133-red-gloves-in-the-ring.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-134"></a><a href="usecases/ja/134-a-witch-fights-a-giant-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/eaf46336ecd4694e433e.gif" alt="雨の中で巨人と戦う魔女" width="100%"></a><br><a href="https://x.com/Genzoh1/status/2132622044114395180"><div><b>雨の中で巨人と戦う魔女</b></div></a><a href="https://x.com/Genzoh1"><div><sub>@Genzoh1</sub></div></a><a href="usecases/ja/134-a-witch-fights-a-giant-in-the-rain.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-135"></a><a href="usecases/ja/135-a-motorbike-squeezes-past-a-tram.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/51214e41698243504d84.gif" alt="路面電車の脇をすり抜けるバイク" width="100%"></a><br><a href="https://x.com/soniacuts/status/2132595388356153442"><div><b>路面電車の脇をすり抜けるバイク</b></div></a><a href="https://x.com/soniacuts"><div><sub>@soniacuts</sub></div></a><a href="usecases/ja/135-a-motorbike-squeezes-past-a-tram.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-136"></a><a href="usecases/ja/136-tracking-a-skater-downhill.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa25fe2342928853a976.gif" alt="坂を下るスケーターを追う" width="100%"></a><br><a href="https://x.com/Thiagorguez/status/2132560431034360000"><div><b>坂を下るスケーターを追う</b></div></a><a href="https://x.com/Thiagorguez"><div><sub>@Thiagorguez</sub></div></a><a href="usecases/ja/136-tracking-a-skater-downhill.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-137"></a><a href="usecases/ja/137-a-chase-through-a-noodle-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6145e8ecee23d8dc5705.gif" alt="麺料理店を駆け抜ける追跡劇" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132494095604166842"><div><b>麺料理店を駆け抜ける追跡劇</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/ja/137-a-chase-through-a-noodle-shop.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-138"></a><a href="usecases/ja/138-a-forest-creature-faces-a-knife.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d56bb56a9a96053652cf.gif" alt="ナイフを突きつけられる森の生き物" width="100%"></a><br><a href="https://x.com/wakawakkachan/status/2132444075131609189"><div><b>ナイフを突きつけられる森の生き物</b></div></a><a href="https://x.com/wakawakkachan"><div><sub>@wakawakkachan</sub></div></a><a href="usecases/ja/138-a-forest-creature-faces-a-knife.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-139"></a><a href="usecases/ja/139-a-sword-arc-through-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ad9bf4df1227ba46b569.gif" alt="廃墟の街を走る剣の軌跡" width="100%"></a><br><a href="https://x.com/morpphhhaw/status/2132539905318305944"><div><b>廃墟の街を走る剣の軌跡</b></div></a><a href="https://x.com/morpphhhaw"><div><sub>@morpphhhaw</sub></div></a><a href="usecases/ja/139-a-sword-arc-through-a-ruined-city.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-140"></a><a href="usecases/ja/140-flaming-fists-against-black-claws.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/60b356e313d166088644.gif" alt="燃える拳と黒い爪" width="100%"></a><br><a href="https://x.com/naoyuki_okada/status/2132385705469129187"><div><b>燃える拳と黒い爪</b></div></a><a href="https://x.com/naoyuki_okada"><div><sub>@naoyuki_okada</sub></div></a><a href="usecases/ja/140-flaming-fists-against-black-claws.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-141"></a><a href="usecases/ja/141-a-rooftop-duel-from-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34e5fb886b49331adc40.gif" alt="漫画のコマから生まれた屋上の決闘" width="100%"></a><br><a href="https://x.com/wandermist/status/2132584862657736997"><div><b>漫画のコマから生まれた屋上の決闘</b></div></a><a href="https://x.com/wandermist"><div><sub>@wandermist</sub></div></a><a href="usecases/ja/141-a-rooftop-duel-from-manga-panels.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-142"></a><a href="usecases/ja/142-a-white-creature-on-the-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10de8c4e38b61e06978c.gif" alt="草の上の白い生き物" width="100%"></a><br><a href="https://x.com/YapayZekaSerisi/status/2132564960748433773"><div><b>草の上の白い生き物</b></div></a><a href="https://x.com/YapayZekaSerisi"><div><sub>@YapayZekaSerisi</sub></div></a><a href="usecases/ja/142-a-white-creature-on-the-grass.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-143"></a><a href="usecases/ja/143-a-clash-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2cafe864d9d6eb0103f7.gif" alt="高層ビルの谷間で激突" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132559928028287035"><div><b>高層ビルの谷間で激突</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/ja/143-a-clash-between-high-rise-buildings.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-game"></a>
+
 ## 🎮 ゲームと乗り物のコンセプト
 
-<a id="case-47"></a>
-### ケース 47: [賞金稼ぎを描くゲーム風コンセプト](https://x.com/NyaiiBubu/status/2111040233387200905) (投稿者 [@NyaiiBubu](https://x.com/NyaiiBubu))
-
-**人物の動作と会話を組み合わせたゲーム予告の参考として使う**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/video-96e6493c7d87.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/poster-96e6493c7d87.jpg" alt="賞金稼ぎを描くゲーム風コンセプト" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-48"></a>
-### ケース 48: [夜の巨大な斜面を登る空飛ぶ車](https://x.com/higgsfield_ai/status/2110937478492479783) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**巨大な斜面での車の動きとカメラ構図を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/video-9f0ea0939850.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/poster-9f0ea0939850.jpg" alt="夜の巨大な斜面を登る空飛ぶ車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-49"></a>
-### ケース 49: [夕暮れの海岸道路を走るスポーツカー](https://x.com/higgsfield_ai/status/2110928479734964409) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**追走カメラ、照明、計器風の表示をレース映像の参考として調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/video-94729ec66a60.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/poster-94729ec66a60.jpg" alt="夕暮れの海岸道路を走るスポーツカー" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-50"></a>
-### ケース 50: [島の景観を飛ぶ戦闘機](https://x.com/higgsfield_ai/status/2110925937634410612) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**飛行カメラの動きとゲーム風インターフェースの構成を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/video-06b6b22e3e0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/poster-06b6b22e3e0e.jpg" alt="島の景観を飛ぶ戦闘機" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-51"></a>
-### ケース 51: [浮遊島の間を滑空する人物](https://x.com/higgsfield_ai/status/2110922885141606859) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**三人称視点の映像で狭い場所から広い空景へ移る方法を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/video-41fca9f81d16.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/poster-41fca9f81d16.jpg" alt="浮遊島の間を滑空する人物" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-52"></a>
-### ケース 52: [ライダーを追うバイクレースのコンセプト](https://x.com/higgsfield_ai/status/2110915957833248859) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**バイクの動き、追走距離、コースの照明を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/video-6fbf86005055.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/poster-6fbf86005055.jpg" alt="ライダーを追うバイクレースのコンセプト" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-53"></a>
-### ケース 53: [港湾を舞台にした一人称射撃映像](https://x.com/higgsfield_ai/status/2110905436371370009) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**作者の時間指定付き戦術射撃指示をコピーし、15秒の映像目標を定める**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/video-d66668c4a4fe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/poster-d66668c4a4fe.jpg" alt="港湾を舞台にした一人称射撃映像" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/higgsfield_ai/status/2110906696851955916)
-
-```
-15-second horizontal 16:9 1080p first-person gameplay recording of a competitive 5v5 tactical shooter in team elimination mode, captured straight from a PC screen. Modern next-gen competitive shooter graphics: bright, clean, readable daylight, crisp PBR materials, high frame rate, sharp image. Pure first-person view: the player's hands in purple tactical gloves hold an original assault rifle with a flashy custom skin of hot-pink and teal graffiti patterns, positioned in the lower right of the frame. Clean screen with the HUD turned off: the only on-screen element is a small green crosshair in the center. There is no minimap, no kill feed, no health, ammo or money counters, no timer and no banners. Snappy competitive movement with quick peeks, crouching, strafing and precise flicks. The whole video is one continuous round with no cinematic cuts.
-
-Setting: a sunny Asian harbor market district at midday, an original competitive map. There are narrow alleys between stacked, faded red, blue and yellow shipping containers, sun-bleached concrete, stalls with colorful canvas tarps and hanging paper lanterns, food carts, wooden crates and fish barrels, metal stairs and catwalks, corrugated metal walls, an open harbor basin of deep blue-green water with moored wooden fishing boats and floating pontoons, cranes on the docks in the background, and colorful painted shop signs made of abstract shapes, not letters. Bright high sun, clear blue sky with a few clouds, hard crisp shadows, seagulls in the distance and sunlight glittering on the water.
-
-[00:00–00:02] The player strafes out from behind a shipping container, flicks onto an enemy soldier at the alley entrance and drops him with a short burst. The enemy ragdolls onto the concrete.
-[00:02–00:04] He sprints along the containers, wide-swings around a stack of crates and drops an enemy hiding behind them with a quick two-shot tap.
-[00:04–00:06] He jiggle-peeks the corner of a market stall and lands a clean headshot on an enemy on the catwalk.
-[00:06–00:08] He hops down from the pier onto a floating wooden pontoon at the edge of the harbor basin and casually reloads with a fast magazine swap while moving along the planks.
-[00:08–00:10] He advances along the pontoons between moored wooden fishing boats and taps an enemy standing on a boat deck. The body ragdolls off the deck and drops into the water with a splash.
-[00:10–00:11] He throws a smoke grenade ahead onto the dock. It bounces across the wooden planks, then pops, and thick grey smoke spreads over the pier in the sunlight.
-[00:11–00:13] Two enemies push out of the smoke along the dock. He sprays and taps them down; bullet impacts kick up wood splinters from the planks and small splashes in the water. Both enemies ragdoll onto the dock.
-[00:13–00:15] The round is won. Standing alone on the pontoon in the middle of the harbor, he glances down at the sunlit water lapping against the boards, then looks back up and inspects his rifle with a stylish flip animation.
-
-Style: authentic competitive esports gameplay footage that looks like a real ranked match caught on stream, with confident, clean play. Readable action, stable first-person camera with natural view bob and recoil, sharp, high detail, bright saturated daylight colors. No real-world text, no words, no brand logos, no watermark, no IP characters or maps.
-
-Audio: competitive shooter sound design, with punchy rifle bursts with echo off the containers, shell casings clinking on concrete and wood, footsteps on concrete and hollow wooden planks, bullet impacts on wood and metal with small water splashes, a smoke grenade hiss, a crisp magazine reload, seagulls, lapping water against the boats, distant harbor horns and a short round-win sting at the end. No dialogue.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-54"></a>
-### ケース 54: [未来都市を飛ぶ自動車](https://x.com/YapayZekaSerisi/status/2111104253817155607) (投稿者 [@YapayZekaSerisi](https://x.com/YapayZekaSerisi))
-
-**路上走行、飛行、都市の目印の間の移行を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/video-78d337068f01.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/poster-78d337068f01.jpg" alt="未来都市を飛ぶ自動車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-55"></a>
-### ケース 55: [都市の空飛ぶ車を追う警察](https://x.com/higgsfield_ai/status/2111235977406763103) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**追走カメラが地上交通と飛行のような動きをどう結ぶか調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/video-d291f74977e7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/poster-d291f74977e7.jpg" alt="都市の空飛ぶ車を追う警察" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-56"></a>
-### ケース 56: [海岸のドライブからヘリコプター飛行へ](https://x.com/frameo_ai/status/2111097408633639000) (投稿者 [@frameo_ai](https://x.com/frameo_ai))
-
-**車両、歩く人物、空中映像の間の切り替えを調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/video-31d433ad4429.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/poster-31d433ad4429.jpg" alt="海岸のドライブからヘリコプター飛行へ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-91"></a>
-### ケース 91: [LEGO風のフォーミュラレース](https://x.com/YaseenK7212/status/2111543022001279047) (投稿者 [@YaseenK7212](https://x.com/YaseenK7212))
-
-**ミニフィギュアのドライバー、コース脇のアングル、車体の寄りでレース映像の構成を読み解く**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/video-a4735e7348c9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/poster-a4735e7348c9.jpg" alt="LEGO風のフォーミュラレース" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-144"></a><a href="usecases/ja/144-an-earthworm-in-a-helmet.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71fc6e17733424f893c7.gif" alt="ヘルメットをかぶったミミズ" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132172065528828033"><div><b>ヘルメットをかぶったミミズ</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/ja/144-an-earthworm-in-a-helmet.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-145"></a><a href="usecases/ja/145-movement-in-a-miniature-game-world.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7060a3fe07f855a24a0c.gif" alt="ミニチュアのゲーム世界を歩く" width="100%"></a><br><a href="https://x.com/Kashiko_AIart/status/2132237124632215938"><div><b>ミニチュアのゲーム世界を歩く</b></div></a><a href="https://x.com/Kashiko_AIart"><div><sub>@Kashiko_AIart</sub></div></a><a href="usecases/ja/145-movement-in-a-miniature-game-world.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-146"></a><a href="usecases/ja/146-dialogue-in-a-moonlit-forest-cutscene.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80f360eb949654c1adac.gif" alt="ゲームのカットシーンで描く月夜の会話" width="100%"></a><br><a href="https://x.com/nova_bugapuga/status/2132305458228777437"><div><b>ゲームのカットシーンで描く月夜の会話</b></div></a><a href="https://x.com/nova_bugapuga"><div><sub>@nova_bugapuga</sub></div></a><a href="usecases/ja/146-dialogue-in-a-moonlit-forest-cutscene.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-147"></a><a href="usecases/ja/147-an-unarmoured-player-meets-the-boss.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/643b1926ef3010474af5.gif" alt="防具なしでボスに挑むプレイヤー" width="100%"></a><br><a href="https://x.com/yuliaisc/status/2132610037788934479"><div><b>防具なしでボスに挑むプレイヤー</b></div></a><a href="https://x.com/yuliaisc"><div><sub>@yuliaisc</sub></div></a><a href="usecases/ja/147-an-unarmoured-player-meets-the-boss.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-animation"></a>
+
 ## 🎨 アニメと様式化した人物
 
-<a id="case-57"></a>
-### ケース 57: [イラストと実写風映像を組み合わせた音楽動画](https://x.com/IntLab0000/status/2111016713869463957) (投稿者 [@IntLab0000](https://x.com/IntLab0000))
-
-**完成した MV が異なる画風と繰り返す感情的モチーフをどう結ぶか調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/video-32d9ded7f2d0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/poster-32d9ded7f2d0.jpg" alt="イラストと実写風映像を組み合わせた音楽動画" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-58"></a>
-### ケース 58: [台所で出会うおばあさんと小さな粘土ドラゴン](https://x.com/higgsfield_ai/status/2110927330390790226) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**短い台所アニメの人物間交流と素材表現を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/video-1098bee49c56.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/poster-1098bee49c56.jpg" alt="台所で出会うおばあさんと小さな粘土ドラゴン" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-59"></a>
-### ケース 59: [夜市で料理するアニメのシェフ](https://x.com/higgsfield_ai/status/2110922265340891255) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**短い料理アニメで手の動き、道具、照明を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/video-a89dc333a50c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/poster-a89dc333a50c.jpg" alt="夜市で料理するアニメのシェフ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-60"></a>
-### ケース 60: [ミニチュア戦士のストップモーション戦闘](https://x.com/higgsfield_ai/status/2110910617574121905) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**小さなスケールとコマ撮り風表現が短いアクションに与える効果を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/video-0096a333b2d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/poster-0096a333b2d9.jpg" alt="ミニチュア戦士のストップモーション戦闘" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-61"></a>
-### ケース 61: [光る三日月の上で眠る少女](https://x.com/minuitIA/status/2110823653336027226) (投稿者 [@minuitIA](https://x.com/minuitIA))
-
-**装飾的な光のモチーフと穏やかな人物の動きを確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/video-cadca8a36e4a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/poster-cadca8a36e4a.jpg" alt="光る三日月の上で眠る少女" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-62"></a>
-### ケース 62: [交差点のフラッシュモブに加わる歩行者](https://x.com/seisei_ai_1st/status/2110790316584562789) (投稿者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**街頭ダンスの集団動作、空間配置、視点変化を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/video-0f0e0bc769b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/poster-0f0e0bc769b1.jpg" alt="交差点のフラッシュモブに加わる歩行者" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-63"></a>
-### ケース 63: [雷雲の下で戦うアニメの剣士](https://x.com/Dani__oros/status/2110790297458544971) (投稿者 [@Dani__oros](https://x.com/Dani__oros))
-
-**明瞭な人物の輪郭と刃の相互作用を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/video-28acdf9e07a3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/poster-28acdf9e07a3.jpg" alt="雷雲の下で戦うアニメの剣士" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-64"></a>
-### ケース 64: [白黒の舞台で踊る集団](https://x.com/MO_IAI/status/2110784427408105640) (投稿者 [@MO_IAI](https://x.com/MO_IAI))
-
-**色を除いた条件で振り付けと照明を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/video-0bf2843739e2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/poster-0bf2843739e2.jpg" alt="白黒の舞台で踊る集団" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-65"></a>
-### ケース 65: [森の雪で遊ぶリス](https://x.com/fAIkout/status/2110768302851342454) (投稿者 [@fAIkout](https://x.com/fAIkout))
-
-**表情豊かな動物の動きと柔らかいアニメ様式の一貫性を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/video-c2c730ddad9a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/poster-c2c730ddad9a.jpg" alt="森の雪で遊ぶリス" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-66"></a>
-### ケース 66: [お菓子の世界を歩く赤い衣の人物](https://x.com/jji1jj/status/2111165487648301173) (投稿者 [@jji1jj](https://x.com/jji1jj))
-
-**菓子の形で構成された環境と様式化した人物の動きを調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/video-f533cc90221d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/poster-f533cc90221d.jpg" alt="お菓子の世界を歩く赤い衣の人物" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-67"></a>
-### ケース 67: [王冠を着けた白猫がカレーを食べる](https://x.com/craftcapitallab/status/2111200513924731150) (投稿者 [@craftcapitallab](https://x.com/craftcapitallab))
-
-**衣装、食べ物、表情が動物キャラクターの短い物語をどう支えるか調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/video-0c65da3cad85.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/poster-0c65da3cad85.jpg" alt="王冠を着けた白猫がカレーを食べる" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-89"></a>
-### ケース 89: [アニメの雨景色に映える赤い傘](https://x.com/mito_ai_la/status/2111725893022572806) (投稿者 [@mito_ai_la](https://x.com/mito_ai_la))
-
-**傘の動き、水たまり、虹が現れる展開を通して、アニメキャラクターの動きを追う**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/video-ad1e13af43ce.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/poster-ad1e13af43ce.jpg" alt="アニメの雨景色に映える赤い傘" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
-<a id="case-90"></a>
-### ケース 90: [絵画のような夜に星を抱く子ども](https://x.com/soulful__ai/status/2111402558329880874) (投稿者 [@soulful__ai](https://x.com/soulful__ai))
-
-**光る星と渦巻く夜空の質感を軸に、様式化されたキャラクター表現を探る**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/video-4d7f692d1753.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/poster-4d7f692d1753.jpg" alt="絵画のような夜に星を抱く子ども" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-148"></a><a href="usecases/ja/148-a-romantic-comedy-from-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd16da0aa70338f54167.gif" alt="漫画から生まれたラブコメ" width="100%"></a><br><a href="https://x.com/axultan/status/2132441935650672660"><div><b>漫画から生まれたラブコメ</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/ja/148-a-romantic-comedy-from-manga.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-149"></a><a href="usecases/ja/149-drawing-a-jump-with-motion-smears.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a2b233ef04ec60e4275f.gif" alt="残像を描いて見せるジャンプ" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132286174949695669"><div><b>残像を描いて見せるジャンプ</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/ja/149-drawing-a-jump-with-motion-smears.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-150"></a><a href="usecases/ja/150-a-schoolboy-lifts-off-his-own-head.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42403a57eb07a5afb250.gif" alt="自分の頭を持ち上げる男子生徒" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132536691261120653"><div><b>自分の頭を持ち上げる男子生徒</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/ja/150-a-schoolboy-lifts-off-his-own-head.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-151"></a><a href="usecases/ja/151-neon-headlights-after-dark.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d64b4f4d0616007146de.gif" alt="夜に光るネオンのヘッドライト" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132509583394656572"><div><b>夜に光るネオンのヘッドライト</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/ja/151-neon-headlights-after-dark.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-152"></a><a href="usecases/ja/152-a-surreal-haircut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87caf30cba73feb129c8.gif" alt="シュールな散髪" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132568781553615057"><div><b>シュールな散髪</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/ja/152-a-surreal-haircut.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-153"></a><a href="usecases/ja/153-a-punch-scatters-a-rocky-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cadeb7886d84ed8717ca.gif" alt="岩場を吹き飛ばす一撃" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132493513162182793"><div><b>岩場を吹き飛ばす一撃</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/ja/153-a-punch-scatters-a-rocky-landscape.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-154"></a><a href="usecases/ja/154-a-shield-against-a-horned-fighter.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/475bca499c47f4cb9fae.gif" alt="角のある戦士に盾で挑む" width="100%"></a><br><a href="https://x.com/SarcasticAnnabe/status/2132531434661585395"><div><b>角のある戦士に盾で挑む</b></div></a><a href="https://x.com/SarcasticAnnabe"><div><sub>@SarcasticAnnabe</sub></div></a><a href="usecases/ja/154-a-shield-against-a-horned-fighter.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-155"></a><a href="usecases/ja/155-a-paper-dragon-in-a-library.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cd7e94ef9ea70a6a1d1a.gif" alt="図書館に現れる紙の竜" width="100%"></a><br><a href="https://x.com/maarcoofdezz/status/2132527869117288738"><div><b>図書館に現れる紙の竜</b></div></a><a href="https://x.com/maarcoofdezz"><div><sub>@maarcoofdezz</sub></div></a><a href="usecases/ja/155-a-paper-dragon-in-a-library.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-156"></a><a href="usecases/ja/156-a-skateboard-flies-into-space.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e90d0c6c64de86c74625.gif" alt="宇宙へ飛び出すスケートボード" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132508682747261372"><div><b>宇宙へ飛び出すスケートボード</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/ja/156-a-skateboard-flies-into-space.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-157"></a><a href="usecases/ja/157-one-fight-in-four-art-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0aa2f62c854b5bb226d9.gif" alt="1つの戦いを4つの画風で" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132283942942490890"><div><b>1つの戦いを4つの画風で</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/ja/157-one-fight-in-four-art-styles.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-158"></a><a href="usecases/ja/158-a-sword-fight-against-a-round-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ee8927e2330cd595d448.gif" alt="丸窓を背にした剣戟" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132493524759392746"><div><b>丸窓を背にした剣戟</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/ja/158-a-sword-fight-against-a-round-window.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-159"></a><a href="usecases/ja/159-a-tennis-rally-in-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30cdced1d77b16fc12aa.gif" alt="コマで追うテニスのラリー" width="100%"></a><br><a href="https://x.com/NiphermeDave/status/2132540356860239877"><div><b>コマで追うテニスのラリー</b></div></a><a href="https://x.com/NiphermeDave"><div><sub>@NiphermeDave</sub></div></a><a href="usecases/ja/159-a-tennis-rally-in-panels.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-160"></a><a href="usecases/ja/160-a-girl-and-a-moss-covered-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/03589a9aa6e806c7d987.gif" alt="少女と苔に覆われた巨人" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132275829933748474"><div><b>少女と苔に覆われた巨人</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/ja/160-a-girl-and-a-moss-covered-giant.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-161"></a><a href="usecases/ja/161-a-cartoon-leap-through-spirals-of-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/010e214e8e49b3824125.gif" alt="色の渦に飛び込むカートゥーン" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132524307993804834"><div><b>色の渦に飛び込むカートゥーン</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/ja/161-a-cartoon-leap-through-spirals-of-colour.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-162"></a><a href="usecases/ja/162-a-skater-delivers-a-present.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbe154a16b0c34072610.gif" alt="プレゼントを届けるスケーター" width="100%"></a><br><a href="https://x.com/xmliisu/status/2132537708069503259"><div><b>プレゼントを届けるスケーター</b></div></a><a href="https://x.com/xmliisu"><div><sub>@xmliisu</sub></div></a><a href="usecases/ja/162-a-skater-delivers-a-present.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-163"></a><a href="usecases/ja/163-a-fight-in-a-swimming-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e19dd50bbcf70ebe866f.gif" alt="プールでの戦い" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132459490075164842"><div><b>プールでの戦い</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/ja/163-a-fight-in-a-swimming-pool.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-164"></a><a href="usecases/ja/164-a-sketch-meets-an-eraser.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1751a680dee31eca477.gif" alt="スケッチと消しゴムの出会い" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132188550330474760"><div><b>スケッチと消しゴムの出会い</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/ja/164-a-sketch-meets-an-eraser.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-165"></a><a href="usecases/ja/165-an-underwater-battle-set-to-music.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17b3b2c56e71289bbdda.gif" alt="音楽に乗せた水中戦" width="100%"></a><br><a href="https://x.com/Timeless_aiart/status/2132557376536625293"><div><b>音楽に乗せた水中戦</b></div></a><a href="https://x.com/Timeless_aiart"><div><sub>@Timeless_aiart</sub></div></a><a href="usecases/ja/165-an-underwater-battle-set-to-music.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-166"></a><a href="usecases/ja/166-a-giant-creature-against-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b95784ed0ca1eaaacec1.gif" alt="月に浮かぶ巨大生物" width="100%"></a><br><a href="https://x.com/axultan/status/2132595875264487821"><div><b>月に浮かぶ巨大生物</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/ja/166-a-giant-creature-against-the-moon.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-167"></a><a href="usecases/ja/167-a-rock-band-in-red-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5f5e3c0e8e04f559d12.gif" alt="赤い照明の下のロックバンド" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132400205072875944"><div><b>赤い照明の下のロックバンド</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/ja/167-a-rock-band-in-red-light.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-168"></a><a href="usecases/ja/168-a-chequered-arena-folds-into-a-spiral.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7a151f1fc894abbc1932.gif" alt="らせん状に折れ曲がる市松模様の闘技場" width="100%"></a><br><a href="https://x.com/HAL2400_AI/status/2132376756342677575"><div><b>らせん状に折れ曲がる市松模様の闘技場</b></div></a><a href="https://x.com/HAL2400_AI"><div><sub>@HAL2400_AI</sub></div></a><a href="usecases/ja/168-a-chequered-arena-folds-into-a-spiral.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-169"></a><a href="usecases/ja/169-from-a-supermarket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d8f2b15ff3cf1cbb9c9c.gif" alt="スーパーマーケットから月へ" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132616929206755554"><div><b>スーパーマーケットから月へ</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/ja/169-from-a-supermarket-to-the-moon.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-170"></a><a href="usecases/ja/170-a-cat-and-a-flying-plate-of-noodles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/70eaf15dcc71d9e2447c.gif" alt="猫と宙を飛ぶ麺の皿" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132308542375837805"><div><b>猫と宙を飛ぶ麺の皿</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/ja/170-a-cat-and-a-flying-plate-of-noodles.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-171"></a><a href="usecases/ja/171-a-yellow-jacket-in-a-dark-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7207e483557f4ac1bcd.gif" alt="暗い路地の黄色いジャケット" width="100%"></a><br><a href="https://x.com/maxescu/status/2132501630784569854"><div><b>暗い路地の黄色いジャケット</b></div></a><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="usecases/ja/171-a-yellow-jacket-in-a-dark-alley.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-172"></a><a href="usecases/ja/172-a-floral-horror-portrait.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bbcc5df560c45d26476.gif" alt="花で飾るホラーポートレート" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132412001888657708"><div><b>花で飾るホラーポートレート</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/ja/172-a-floral-horror-portrait.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-173"></a><a href="usecases/ja/173-a-paper-figure-discovers-depth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98620f6d70c7ac0d3757.gif" alt="奥行きを見つけた紙の人形" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132192164897796275"><div><b>奥行きを見つけた紙の人形</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/ja/173-a-paper-figure-discovers-depth.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-174"></a><a href="usecases/ja/174-a-race-to-catch-a-strawberry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/170e006848eb36115115.gif" alt="飛び出したイチゴを追いかけて" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132551195759951931"><div><b>飛び出したイチゴを追いかけて</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/ja/174-a-race-to-catch-a-strawberry.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-175"></a><a href="usecases/ja/175-a-cartoon-fight-on-a-coastal-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cc2aa178e38090cde7e1.gif" alt="海岸道路で繰り広げる漫画風の戦い" width="100%"></a><br><a href="https://x.com/Qzoomer1/status/2132630438279573764"><div><b>海岸道路で繰り広げる漫画風の戦い</b></div></a><a href="https://x.com/Qzoomer1"><div><sub>@Qzoomer1</sub></div></a><a href="usecases/ja/175-a-cartoon-fight-on-a-coastal-road.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-176"></a><a href="usecases/ja/176-a-landscape-painted-by-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/23dcbacce888539c557d.gif" alt="追跡の動きで描く風景" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132607355749601280"><div><b>追跡の動きで描く風景</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/ja/176-a-landscape-painted-by-a-chase.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-177"></a><a href="usecases/ja/177-a-cherry-falls-past-the-city-lights.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/995218b9de0ccc8a564b.gif" alt="街の明かりの中を落ちるサクランボ" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132367872697795009"><div><b>街の明かりの中を落ちるサクランボ</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/ja/177-a-cherry-falls-past-the-city-lights.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-178"></a><a href="usecases/ja/178-an-ink-dragon-leaves-the-drawing.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65e7e88099976af8e8e4.gif" alt="絵を抜け出す墨の竜" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2132511152617775115"><div><b>絵を抜け出す墨の竜</b></div></a><a href="https://x.com/0xRhinoX"><div><sub>@0xRhinoX</sub></div></a><a href="usecases/ja/178-an-ink-dragon-leaves-the-drawing.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-179"></a><a href="usecases/ja/179-a-little-witch-and-a-black-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/48f14a7274e6198a35a4.gif" alt="小さな魔女と黒猫" width="100%"></a><br><a href="https://x.com/vmontsur/status/2132535351151345714"><div><b>小さな魔女と黒猫</b></div></a><a href="https://x.com/vmontsur"><div><sub>@vmontsur</sub></div></a><a href="usecases/ja/179-a-little-witch-and-a-black-cat.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-180"></a><a href="usecases/ja/180-a-dive-into-a-sunlit-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/905564562ffab17e98bd.gif" alt="日差しの中でプールに飛び込む" width="100%"></a><br><a href="https://x.com/ponzponz15/status/2132335026973077788"><div><b>日差しの中でプールに飛び込む</b></div></a><a href="https://x.com/ponzponz15"><div><sub>@ponzponz15</sub></div></a><a href="usecases/ja/180-a-dive-into-a-sunlit-pool.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-181"></a><a href="usecases/ja/181-a-robot-eye-lights-up-in-the-sand.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3810e7a33a260c1bb35b.gif" alt="砂の中で光るロボットの目" width="100%"></a><br><a href="https://x.com/mattknowsai/status/2132596002020565474"><div><b>砂の中で光るロボットの目</b></div></a><a href="https://x.com/mattknowsai"><div><sub>@mattknowsai</sub></div></a><a href="usecases/ja/181-a-robot-eye-lights-up-in-the-sand.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-182"></a><a href="usecases/ja/182-a-fox-on-a-watercolour-pier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/20e8bbb48845232bdaa3.gif" alt="水彩で描く桟橋のキツネ" width="100%"></a><br><a href="https://x.com/TheKathAI/status/2132563678910374065"><div><b>水彩で描く桟橋のキツネ</b></div></a><a href="https://x.com/TheKathAI"><div><sub>@TheKathAI</sub></div></a><a href="usecases/ja/182-a-fox-on-a-watercolour-pier.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-183"></a><a href="usecases/ja/183-a-staff-cracks-the-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2470b7b05564b5ccf5bb.gif" alt="屋根にひびを入れる杖" width="100%"></a><br><a href="https://x.com/gippp69/status/2132544114314842586"><div><b>屋根にひびを入れる杖</b></div></a><a href="https://x.com/gippp69"><div><sub>@gippp69</sub></div></a><a href="usecases/ja/183-a-staff-cracks-the-rooftop.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-184"></a><a href="usecases/ja/184-a-swordsman-faces-a-boar-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/261346105a4788b4ece9.gif" alt="雪の中でイノシシと対峙する剣士" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132504297367548300"><div><b>雪の中でイノシシと対峙する剣士</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/ja/184-a-swordsman-faces-a-boar-in-the-snow.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-185"></a><a href="usecases/ja/185-a-rolling-sprint-on-the-track.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88f60e1968dfb4e84e11.gif" alt="トラックを転がって疾走" width="100%"></a><br><a href="https://x.com/dwlsdigital/status/2132590017495323097"><div><b>トラックを転がって疾走</b></div></a><a href="https://x.com/dwlsdigital"><div><sub>@dwlsdigital</sub></div></a><a href="usecases/ja/185-a-rolling-sprint-on-the-track.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-186"></a><a href="usecases/ja/186-boxing-on-a-rooftop-court.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/af49d794725669b9b116.gif" alt="屋上コートでボクシング" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132319321284387221"><div><b>屋上コートでボクシング</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/ja/186-boxing-on-a-rooftop-court.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-187"></a><a href="usecases/ja/187-a-dj-battle-at-the-turntable.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1437553d6ee1c0047d7.gif" alt="ターンテーブルで繰り広げるDJバトル" width="100%"></a><br><a href="https://x.com/jboogx_creative/status/2132592613282959508"><div><b>ターンテーブルで繰り広げるDJバトル</b></div></a><a href="https://x.com/jboogx_creative"><div><sub>@jboogx_creative</sub></div></a><a href="usecases/ja/187-a-dj-battle-at-the-turntable.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-188"></a><a href="usecases/ja/188-two-fighters-in-blocks-of-red-and-blue.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/259735d99776ff480a92.gif" alt="赤と青の色面で描く2人の戦士" width="100%"></a><br><a href="https://x.com/luxaios/status/2132424594573390113"><div><b>赤と青の色面で描く2人の戦士</b></div></a><a href="https://x.com/luxaios"><div><sub>@luxaios</sub></div></a><a href="usecases/ja/188-two-fighters-in-blocks-of-red-and-blue.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-189"></a><a href="usecases/ja/189-ramen-and-a-cat-under-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/766522024102e4d4e026.gif" alt="ちょうちんの下のラーメンと猫" width="100%"></a><br><a href="https://x.com/beamnxw/status/2132570109768081464"><div><b>ちょうちんの下のラーメンと猫</b></div></a><a href="https://x.com/beamnxw"><div><sub>@beamnxw</sub></div></a><a href="usecases/ja/189-ramen-and-a-cat-under-lanterns.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-190"></a><a href="usecases/ja/190-from-sketched-combat-to-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93683797cce9c4aeefeb.gif" alt="戦いのスケッチがカラー映像に" width="100%"></a><br><a href="https://x.com/N01ennn/status/2132539624979378490"><div><b>戦いのスケッチがカラー映像に</b></div></a><a href="https://x.com/N01ennn"><div><sub>@N01ennn</sub></div></a><a href="usecases/ja/190-from-sketched-combat-to-colour.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-191"></a><a href="usecases/ja/191-red-against-flowing-ink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/287aa912dd363244787d.gif" alt="流れる墨に映える赤" width="100%"></a><br><a href="https://x.com/HiromasaRanku/status/2132528044418253251"><div><b>流れる墨に映える赤</b></div></a><a href="https://x.com/HiromasaRanku"><div><sub>@HiromasaRanku</sub></div></a><a href="usecases/ja/191-red-against-flowing-ink.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-192"></a><a href="usecases/ja/192-a-shrine-maiden-faces-a-snowman.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ae0a52f48bb5bd5c9ebf.gif" alt="雪だるまと対峙する巫女" width="100%"></a><br><a href="https://x.com/xc5_/status/2132615740662620219"><div><b>雪だるまと対峙する巫女</b></div></a><a href="https://x.com/xc5_"><div><sub>@xc5_</sub></div></a><a href="usecases/ja/192-a-shrine-maiden-faces-a-snowman.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-193"></a><a href="usecases/ja/193-the-alarm-clock-runs-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b029cb4ca88ea704ff00.gif" alt="逃げ出した目覚まし時計" width="100%"></a><br><a href="https://x.com/aialecs/status/2132606679674220551"><div><b>逃げ出した目覚まし時計</b></div></a><a href="https://x.com/aialecs"><div><sub>@aialecs</sub></div></a><a href="usecases/ja/193-the-alarm-clock-runs-away.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-194"></a><a href="usecases/ja/194-a-dragon-dives-through-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5933d0c6f3879780ad5c.gif" alt="雲を抜けて急降下する竜" width="100%"></a><br><a href="https://x.com/999toba/status/2132524187700941053"><div><b>雲を抜けて急降下する竜</b></div></a><a href="https://x.com/999toba"><div><sub>@999toba</sub></div></a><a href="usecases/ja/194-a-dragon-dives-through-the-clouds.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-195"></a><a href="usecases/ja/195-a-rooftop-drum-solo-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7f3ae76bd2b3348c53c8.gif" alt="夕暮れの屋上でドラムソロ" width="100%"></a><br><a href="https://x.com/naldzyul/status/2132517041269875128"><div><b>夕暮れの屋上でドラムソロ</b></div></a><a href="https://x.com/naldzyul"><div><sub>@naldzyul</sub></div></a><a href="usecases/ja/195-a-rooftop-drum-solo-at-sunset.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-196"></a><a href="usecases/ja/196-a-whip-draws-a-circle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01f4567031c5156a6ba6.gif" alt="円を描くむち" width="100%"></a><br><a href="https://x.com/RockzAiLab/status/2132199275396464848"><div><b>円を描くむち</b></div></a><a href="https://x.com/RockzAiLab"><div><sub>@RockzAiLab</sub></div></a><a href="usecases/ja/196-a-whip-draws-a-circle.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-197"></a><a href="usecases/ja/197-a-scarf-trails-through-a-toy-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/90e14ec84491af99932d.gif" alt="おもちゃ屋でなびくマフラー" width="100%"></a><br><a href="https://x.com/birmeya/status/2132593736668569717"><div><b>おもちゃ屋でなびくマフラー</b></div></a><a href="https://x.com/birmeya"><div><sub>@birmeya</sub></div></a><a href="usecases/ja/197-a-scarf-trails-through-a-toy-shop.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-198"></a><a href="usecases/ja/198-a-cosmic-battle-in-ink-and-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4dc0c0a9ed36cff16fb4.gif" alt="墨と色彩で描く宇宙の戦い" width="100%"></a><br><a href="https://x.com/alextalksai/status/2132566868363776301"><div><b>墨と色彩で描く宇宙の戦い</b></div></a><a href="https://x.com/alextalksai"><div><sub>@alextalksai</sub></div></a><a href="usecases/ja/198-a-cosmic-battle-in-ink-and-colour.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-199"></a><a href="usecases/ja/199-a-rooftop-dance-battle-in-four-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/716deb7bb18c123ae338.gif" alt="4コマで描く屋上のダンスバトル" width="100%"></a><br><a href="https://x.com/bobaaa_ai/status/2132535373053956259"><div><b>4コマで描く屋上のダンスバトル</b></div></a><a href="https://x.com/bobaaa_ai"><div><sub>@bobaaa_ai</sub></div></a><a href="usecases/ja/199-a-rooftop-dance-battle-in-four-panels.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-200"></a><a href="usecases/ja/200-a-cook-serves-a-giant-boar.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec21c943cba6c58a196b.gif" alt="巨大イノシシに料理を出すコック" width="100%"></a><br><a href="https://x.com/deanwperkins/status/2132519964590678322"><div><b>巨大イノシシに料理を出すコック</b></div></a><a href="https://x.com/deanwperkins"><div><sub>@deanwperkins</sub></div></a><a href="usecases/ja/200-a-cook-serves-a-giant-boar.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-201"></a><a href="usecases/ja/201-a-whale-above-a-town-in-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/53aa65fc34fc6ec857b0.gif" alt="雲の町の上に浮かぶクジラ" width="100%"></a><br><a href="https://x.com/gusmoliner/status/2132563113568534800"><div><b>雲の町の上に浮かぶクジラ</b></div></a><a href="https://x.com/gusmoliner"><div><sub>@gusmoliner</sub></div></a><a href="usecases/ja/201-a-whale-above-a-town-in-the-clouds.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-202"></a><a href="usecases/ja/202-a-white-cat-climbs-a-lighthouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/95957393977862cb7a06.gif" alt="灯台を上る白猫" width="100%"></a><br><a href="https://x.com/charlenehtz/status/2132513931407065197"><div><b>灯台を上る白猫</b></div></a><a href="https://x.com/charlenehtz"><div><sub>@charlenehtz</sub></div></a><a href="usecases/ja/202-a-white-cat-climbs-a-lighthouse.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-203"></a><a href="usecases/ja/203-a-driver-accelerates-into-the-night.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/757619ba1b2528c6c864.gif" alt="夜道で加速するドライバー" width="100%"></a><br><a href="https://x.com/chesny/status/2132560260673962161"><div><b>夜道で加速するドライバー</b></div></a><a href="https://x.com/chesny"><div><sub>@chesny</sub></div></a><a href="usecases/ja/203-a-driver-accelerates-into-the-night.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-204"></a><a href="usecases/ja/204-catching-bowls-with-chopsticks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/640f4dfa3e4007794df2.gif" alt="箸で丼をキャッチ" width="100%"></a><br><a href="https://x.com/0xAIlabs/status/2132570629794578767"><div><b>箸で丼をキャッチ</b></div></a><a href="https://x.com/0xAIlabs"><div><sub>@0xAIlabs</sub></div></a><a href="usecases/ja/204-catching-bowls-with-chopsticks.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-205"></a><a href="usecases/ja/205-a-gravity-defying-noodle-delivery.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3cf98e1c9b8c28680589.gif" alt="重力に逆らう麺の出前" width="100%"></a><br><a href="https://x.com/kicknost/status/2132533383389724775"><div><b>重力に逆らう麺の出前</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/ja/205-a-gravity-defying-noodle-delivery.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-206"></a><a href="usecases/ja/206-a-girl-beneath-a-flying-saucer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/13632e9154c5e592b13a.gif" alt="空飛ぶ円盤の下の少女" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132609767919210582"><div><b>空飛ぶ円盤の下の少女</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/ja/206-a-girl-beneath-a-flying-saucer.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-207"></a><a href="usecases/ja/207-a-shock-wave-parts-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dccdebcd8a45cbd07cb6.gif" alt="雨を割る衝撃波" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2132564896222998646"><div><b>雨を割る衝撃波</b></div></a><a href="https://x.com/Cranefomo"><div><sub>@Cranefomo</sub></div></a><a href="usecases/ja/207-a-shock-wave-parts-the-rain.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-208"></a><a href="usecases/ja/208-an-ink-bridge-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1787692471596aa70279.gif" alt="墨で描く雨の橋" width="100%"></a><br><a href="https://x.com/sunra_ai/status/2132501655837188390"><div><b>墨で描く雨の橋</b></div></a><a href="https://x.com/sunra_ai"><div><sub>@sunra_ai</sub></div></a><a href="usecases/ja/208-an-ink-bridge-in-the-rain.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-209"></a><a href="usecases/ja/209-two-blades-meet-above-the-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71e086b1cb6c4f8a7ddf.gif" alt="漫画のコマの上で交わる2本の刃" width="100%"></a><br><a href="https://x.com/insomnia_vip/status/2132569187155652617"><div><b>漫画のコマの上で交わる2本の刃</b></div></a><a href="https://x.com/insomnia_vip"><div><sub>@insomnia_vip</sub></div></a><a href="usecases/ja/209-two-blades-meet-above-the-panels.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-210"></a><a href="usecases/ja/210-a-cartoon-band-in-pop-art-colours.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92d4beb3db475d1d04b0.gif" alt="ポップアートの色で描くアニメのバンド" width="100%"></a><br><a href="https://x.com/tebasaki3D/status/2132459296697069778"><div><b>ポップアートの色で描くアニメのバンド</b></div></a><a href="https://x.com/tebasaki3D"><div><sub>@tebasaki3D</sub></div></a><a href="usecases/ja/210-a-cartoon-band-in-pop-art-colours.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-211"></a><a href="usecases/ja/211-a-glowing-parcel-in-a-bicycle-basket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f2037400b50b37cb328.gif" alt="自転車のかごで光る包み" width="100%"></a><br><a href="https://x.com/aresotik/status/2132535768623276469"><div><b>自転車のかごで光る包み</b></div></a><a href="https://x.com/aresotik"><div><sub>@aresotik</sub></div></a><a href="usecases/ja/211-a-glowing-parcel-in-a-bicycle-basket.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-212"></a><a href="usecases/ja/212-an-armoured-duel-above-a-manga-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f661bd94d753eb250573.gif" alt="漫画の上で繰り広げる鎧姿の決闘" width="100%"></a><br><a href="https://x.com/itsshara_ai/status/2132648957352595919"><div><b>漫画の上で繰り広げる鎧姿の決闘</b></div></a><a href="https://x.com/itsshara_ai"><div><sub>@itsshara_ai</sub></div></a><a href="usecases/ja/212-an-armoured-duel-above-a-manga-page.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-213"></a><a href="usecases/ja/213-a-duel-in-black-and-white-silhouettes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/697ba3d7b9f0689284dd.gif" alt="白と黒のシルエットで見せる決闘" width="100%"></a><br><a href="https://x.com/Octoberry/status/2132629075940557137"><div><b>白と黒のシルエットで見せる決闘</b></div></a><a href="https://x.com/Octoberry"><div><sub>@Octoberry</sub></div></a><a href="usecases/ja/213-a-duel-in-black-and-white-silhouettes.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-214"></a><a href="usecases/ja/214-a-fish-kite-carries-a-boy-out-to-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a04db26284d5a4465c19.gif" alt="少年を沖へ運ぶ魚のたこ" width="100%"></a><br><a href="https://x.com/Ovrento/status/2132572496100569224"><div><b>少年を沖へ運ぶ魚のたこ</b></div></a><a href="https://x.com/Ovrento"><div><sub>@Ovrento</sub></div></a><a href="usecases/ja/214-a-fish-kite-carries-a-boy-out-to-sea.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-215"></a><a href="usecases/ja/215-a-briefcase-in-a-retro-cartoon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d4fbe9d1f38c4e9a027f.gif" alt="レトロなアニメに登場する書類かばん" width="100%"></a><br><a href="https://x.com/steftranquillin/status/2132457444760498502"><div><b>レトロなアニメに登場する書類かばん</b></div></a><a href="https://x.com/steftranquillin"><div><sub>@steftranquillin</sub></div></a><a href="usecases/ja/215-a-briefcase-in-a-retro-cartoon.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-216"></a><a href="usecases/ja/216-brushstrokes-leave-the-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cb2326a8c926c63cdd15.gif" alt="紙から飛び出す筆跡" width="100%"></a><br><a href="https://x.com/Ryorugg/status/2132593493759709282"><div><b>紙から飛び出す筆跡</b></div></a><a href="https://x.com/Ryorugg"><div><sub>@Ryorugg</sub></div></a><a href="usecases/ja/216-brushstrokes-leave-the-paper.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-217"></a><a href="usecases/ja/217-a-skateboarder-in-pink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8e72f9adc4c7ee218f5b.gif" alt="ピンクをまとったスケーター" width="100%"></a><br><a href="https://x.com/TrishaCode/status/2132525236247470535"><div><b>ピンクをまとったスケーター</b></div></a><a href="https://x.com/TrishaCode"><div><sub>@TrishaCode</sub></div></a><a href="usecases/ja/217-a-skateboarder-in-pink.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-218"></a><a href="usecases/ja/218-a-black-cat-in-a-straw-hat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93df6d95cc9a66e075ee.gif" alt="麦わら帽子をかぶった黒猫" width="100%"></a><br><a href="https://x.com/gnzzalo_/status/2132519728002240706"><div><b>麦わら帽子をかぶった黒猫</b></div></a><a href="https://x.com/gnzzalo_"><div><sub>@gnzzalo_</sub></div></a><a href="usecases/ja/218-a-black-cat-in-a-straw-hat.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-219"></a><a href="usecases/ja/219-a-hand-reaches-out-of-a-storm.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/034292012ffd8e51151f.gif" alt="嵐から伸びる手" width="100%"></a><br><a href="https://x.com/angeldot_/status/2132567107967832373"><div><b>嵐から伸びる手</b></div></a><a href="https://x.com/angeldot_"><div><sub>@angeldot_</sub></div></a><a href="usecases/ja/219-a-hand-reaches-out-of-a-storm.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-220"></a><a href="usecases/ja/220-a-mechanical-beast-on-a-neon-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c1acfbeb35d05b93aba3.gif" alt="ネオン街の機械獣" width="100%"></a><br><a href="https://x.com/heyfredds/status/2132549952282997138"><div><b>ネオン街の機械獣</b></div></a><a href="https://x.com/heyfredds"><div><sub>@heyfredds</sub></div></a><a href="usecases/ja/220-a-mechanical-beast-on-a-neon-street.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-221"></a><a href="usecases/ja/221-turning-gears-inside-a-clock-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/456c820695a4593b420c.gif" alt="時計塔の中で回る歯車" width="100%"></a><br><a href="https://x.com/growthjmz/status/2132522411799036290"><div><b>時計塔の中で回る歯車</b></div></a><a href="https://x.com/growthjmz"><div><sub>@growthjmz</sub></div></a><a href="usecases/ja/221-turning-gears-inside-a-clock-tower.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-222"></a><a href="usecases/ja/222-a-transformation-among-ruins-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/86067efd5dc95b736498.gif" alt="夕暮れの廃墟で起きる変身" width="100%"></a><br><a href="https://x.com/dyfwsammy/status/2132520949283184941"><div><b>夕暮れの廃墟で起きる変身</b></div></a><a href="https://x.com/dyfwsammy"><div><sub>@dyfwsammy</sub></div></a><a href="usecases/ja/222-a-transformation-among-ruins-at-sunset.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-223"></a><a href="usecases/ja/223-a-late-shift-ends-at-a-laptop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/469cbd8ab74a0fcfe7da.gif" alt="夜勤明けのノートパソコン" width="100%"></a><br><a href="https://x.com/zaynmcps/status/2132551745653854698"><div><b>夜勤明けのノートパソコン</b></div></a><a href="https://x.com/zaynmcps"><div><sub>@zaynmcps</sub></div></a><a href="usecases/ja/223-a-late-shift-ends-at-a-laptop.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-224"></a><a href="usecases/ja/224-a-contest-across-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76332c91fbb56c55ae36.gif" alt="食卓を挟んだ勝負" width="100%"></a><br><a href="https://x.com/jdmarten/status/2132538011812311253"><div><b>食卓を挟んだ勝負</b></div></a><a href="https://x.com/jdmarten"><div><sub>@jdmarten</sub></div></a><a href="usecases/ja/224-a-contest-across-the-dinner-table.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-225"></a><a href="usecases/ja/225-a-phone-releases-sparks-on-a-crowded-ride.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8585f29507d1c8419c6.gif" alt="満員の車内で火花を放つスマホ" width="100%"></a><br><a href="https://x.com/usercris11111/status/2132533697312080087"><div><b>満員の車内で火花を放つスマホ</b></div></a><a href="https://x.com/usercris11111"><div><sub>@usercris11111</sub></div></a><a href="usecases/ja/225-a-phone-releases-sparks-on-a-crowded-ride.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-226"></a><a href="usecases/ja/226-a-sprint-through-a-red-doorway.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5e9344544ca6d2b8403.gif" alt="赤い戸口を駆け抜ける" width="100%"></a><br><a href="https://x.com/nagin2ko/status/2132575045960814941"><div><b>赤い戸口を駆け抜ける</b></div></a><a href="https://x.com/nagin2ko"><div><sub>@nagin2ko</sub></div></a><a href="usecases/ja/226-a-sprint-through-a-red-doorway.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-227"></a><a href="usecases/ja/227-a-burnt-biscuit-comes-to-life.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cab9a26a4690568f76be.gif" alt="命を宿す焦げたビスケット" width="100%"></a><br><a href="https://x.com/fAIkout/status/2132323186071224519"><div><b>命を宿す焦げたビスケット</b></div></a><a href="https://x.com/fAIkout"><div><sub>@fAIkout</sub></div></a><a href="usecases/ja/227-a-burnt-biscuit-comes-to-life.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-228"></a><a href="usecases/ja/228-a-schoolboy-fights-his-shadow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e14b9ec2bfc55ff79d86.gif" alt="自分の影と戦う男子生徒" width="100%"></a><br><a href="https://x.com/alannnfx/status/2132644054857044417"><div><b>自分の影と戦う男子生徒</b></div></a><a href="https://x.com/alannnfx"><div><sub>@alannnfx</sub></div></a><a href="usecases/ja/228-a-schoolboy-fights-his-shadow.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-229"></a><a href="usecases/ja/229-a-phone-lights-up-a-dark-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/28fc0c3a9803ad293e00.gif" alt="暗い部屋を照らすスマホ" width="100%"></a><br><a href="https://x.com/viktorcarterr/status/2132531537937637642"><div><b>暗い部屋を照らすスマホ</b></div></a><a href="https://x.com/viktorcarterr"><div><sub>@viktorcarterr</sub></div></a><a href="usecases/ja/229-a-phone-lights-up-a-dark-room.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-230"></a><a href="usecases/ja/230-a-yellow-eyed-girl-in-a-sketchbook.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/459edc8ca1a381b4e65d.gif" alt="スケッチブックの中の黄色い目の少女" width="100%"></a><br><a href="https://x.com/Ayu_AI_0912/status/2132336405632471425"><div><b>スケッチブックの中の黄色い目の少女</b></div></a><a href="https://x.com/Ayu_AI_0912"><div><sub>@Ayu_AI_0912</sub></div></a><a href="usecases/ja/230-a-yellow-eyed-girl-in-a-sketchbook.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-231"></a><a href="usecases/ja/231-a-glowing-blade-on-a-wet-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d0c3d370c0fe92902a3.gif" alt="ぬれた屋上で光る刃" width="100%"></a><br><a href="https://x.com/zodchiii/status/2132518452141416514"><div><b>ぬれた屋上で光る刃</b></div></a><a href="https://x.com/zodchiii"><div><sub>@zodchiii</sub></div></a><a href="usecases/ja/231-a-glowing-blade-on-a-wet-rooftop.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-232"></a><a href="usecases/ja/232-a-moustache-becomes-a-hairstyle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b137c350b5a7b8db5e52.gif" alt="髪形に変わる口ひげ" width="100%"></a><br><a href="https://x.com/kicknost/status/2132575149077762265"><div><b>髪形に変わる口ひげ</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/ja/232-a-moustache-becomes-a-hairstyle.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-233"></a><a href="usecases/ja/233-a-runner-passes-through-sunflowers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/25624b1ab2817e4a11ca.gif" alt="ヒマワリの中を走る少年" width="100%"></a><br><a href="https://x.com/0xWast3/status/2132560620306485382"><div><b>ヒマワリの中を走る少年</b></div></a><a href="https://x.com/0xWast3"><div><sub>@0xWast3</sub></div></a><a href="usecases/ja/233-a-runner-passes-through-sunflowers.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-234"></a><a href="usecases/ja/234-a-smile-during-a-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0d2916f2430625cf8f31.gif" alt="戦いのさなかに浮かぶ笑み" width="100%"></a><br><a href="https://x.com/exploraX_/status/2132540981383774612"><div><b>戦いのさなかに浮かぶ笑み</b></div></a><a href="https://x.com/exploraX_"><div><sub>@exploraX_</sub></div></a><a href="usecases/ja/234-a-smile-during-a-fight.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-235"></a><a href="usecases/ja/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d4e6da736107cc069d6.gif" alt="粘土の台所でパンを焼くネズミ" width="100%"></a><br><a href="https://x.com/nbykos/status/2132585191768232394"><div><b>粘土の台所でパンを焼くネズミ</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/ja/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-world"></a>
+
 ## 🌍 世界と生物
 
-<a id="case-68"></a>
-### ケース 68: [森林の旅からドラゴンの飛行へ](https://x.com/Lianaalane/status/2110953699250151850) (投稿者 [@Lianaalane](https://x.com/Lianaalane))
-
-**閉じた森林から広い空中景観へ続く映像の展開を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/video-ea2c6c571381.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/poster-ea2c6c571381.jpg" alt="森林の旅からドラゴンの飛行へ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-69"></a>
-### ケース 69: [顔のない人影を描くホラーモンタージュ](https://x.com/h_ashizawaJP/status/2110999675709034742) (投稿者 [@h_ashizawaJP](https://x.com/h_ashizawaJP))
-
-**怪物の一貫性と不気味なモチーフ間の切り替えを確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/video-f97b54673926.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/poster-f97b54673926.jpg" alt="顔のない人影を描くホラーモンタージュ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-70"></a>
-### ケース 70: [動き出す球形の異星人集落](https://x.com/Alin_Reaper05/status/2110997688682770563) (投稿者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**作者の公開 Prompt をコピーし、架空の町で連動する環境の動きを試す**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/video-0727879b80e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/poster-0727879b80e3.jpg" alt="動き出す球形の異星人集落" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/Alin_Reaper05/status/2110997691274580344)
-
-```
-A colorful alien settlement filled with enormous spherical buildings and bizarre organic machines comes alive at sunrise, round red mechanical houses rotate their giant lens-like windows, pipes expand and contract like breathing organs, small robotic creatures run through shallow water, flying vehicles weave between towers, camera glides smoothly through the town at ground level before rising above the rooftops, puddles reflecting neon lights and clouds, natural vegetation moving in the wind, playful but believable extraterrestrial world, cinematic photorealism.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-71"></a>
-### ケース 71: [浅い湖を渡る巨大な異星生物](https://x.com/Alin_Reaper05/status/2110982741491904596) (投稿者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**作者の Prompt を使って重さ、水の押し出し、緩やかなクレーン移動を試す**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/video-51289a03af36.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/poster-51289a03af36.jpg" alt="浅い湖を渡る巨大な異星生物" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/Alin_Reaper05/status/2110982744247353611)
-
-```
-Two enormous long-necked alien animals slowly walk through a shallow turquoise lagoon surrounded by bright red grass and exotic palm forests. Their massive bodies create realistic waves and splashes with every step while smaller creatures flee along the shoreline. The camera begins low near the water and smoothly cranes upward, revealing the gigantic animals against a glowing yellow-green sky and distant mountains. Realistic weight and inertia, detailed skin movement, volumetric mist, natural vegetation motion, cinematic alien wildlife documentary, smooth continuous camera movement, highly coherent anatomy.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-72"></a>
-### ケース 72: [甲板から飛び立つ大型メカ](https://x.com/PDyv9gdatT4132/status/2110948121295696380) (投稿者 [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132))
-
-**機械の関節、スケール、立位から飛行への変化を調べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/video-621b9b81c745.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/poster-621b9b81c745.jpg" alt="甲板から飛び立つ大型メカ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-73"></a>
-### ケース 73: [混雑した吊り橋へ近づく巨大生物](https://x.com/jji1jj/status/2110775129043320994) (投稿者 [@jji1jj](https://x.com/jji1jj))
-
-**豪雨の中で巨大生物、車、人々の大きさの関係を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/video-cdf43480c9f5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/poster-cdf43480c9f5.jpg" alt="混雑した吊り橋へ近づく巨大生物" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-74"></a>
-### ケース 74: [紙の街を進む新聞紙の乗り物](https://x.com/Gemalpha_88/status/2111113629919854891) (投稿者 [@Gemalpha_88](https://x.com/Gemalpha_88))
-
-**折り紙風の都市で素材の統一性と追従カメラを確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/video-692aeb10394f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/poster-692aeb10394f.jpg" alt="紙の街を進む新聞紙の乗り物" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-75"></a>
-### ケース 75: [丘で歩行し砲撃する重装メカ](https://x.com/ojiji2025/status/2111218605069365688) (投稿者 [@ojiji2025](https://x.com/ojiji2025))
-
-**機械の動き、地面との接触、大型武器との関係を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/video-dd1ae88aa463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/poster-dd1ae88aa463.jpg" alt="丘で歩行し砲撃する重装メカ" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-76"></a>
-### ケース 76: [雨夜を進むゴシックな人影](https://x.com/fabulatenebris/status/2111183079955951804) (投稿者 [@fabulatenebris](https://x.com/fabulatenebris))
-
-**雰囲気、輪郭、反復する視覚的モチーフを確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/video-6a014db111fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/poster-6a014db111fa.jpg" alt="雨夜を進むゴシックな人影" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-77"></a>
-### ケース 77: [光るキノコのトンネルに入る紙の馬車](https://x.com/Hope_Ai01/status/2111146114972058097) (投稿者 [@Hope_Ai01](https://x.com/Hope_Ai01))
-
-**限られた車内視点から明るい環境へ移る過程を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/video-9d22c4d4055d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/poster-9d22c4d4055d.jpg" alt="光るキノコのトンネルに入る紙の馬車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-87"></a>
-### ケース 87: [リビングからポータルで巡る幻想世界](https://x.com/TheRogueA1/status/2111424869430648844) (投稿者 [@TheRogueA1](https://x.com/TheRogueA1))
-
-**変身を使ってリビングの会話とファンタジーのアクションをつなぎ、最後は冒頭の場面に戻る**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/video-68d0474926fd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/poster-68d0474926fd.jpg" alt="リビングからポータルで巡る幻想世界" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/TheRogueA1/status/2111424984631460196)
-
-```
-26-second continuous cinematic sequence, photoreal, film grain, dynamic camera, seamless magical transitions between worlds. Dialogue in English, lip-synced.
-
-CHARACTERS: Eve @Image1, dark brown shoulder-length hair, mustard cable-knit jumper, blue jeans, brown Chelsea boots. Demon Eve @Image2, red-skinned demon with black curved horns, leathery wings folded behind her, spiked tail, black leather armour. Eve's voice: low, dry, deadpan female voice with a natural British accent. Demon Eve's voice: husky, gravelly, slightly resonant female voice, unimpressed.
-
-0-6s: LIVING ROOM @Image3, cosy late-afternoon lamplight, Halloween pumpkin glowing on the windowsill. Medium-wide shot facing the sofa. Eve sits on the left of the sofa with a silver MacBook Pro on her lap, typing. Demon Eve sits on the right, wings tucked, tail curled over the armrest, staring blankly ahead at a TV just off camera, its flicker on her face. Eve suddenly stops typing, gasps, eyes wide at the screen, and says: "Eve, Kling 4.0 just came out." Demon Eve slowly turns her head towards her, deadpan, and says: "Do it."
-
-6-8s: Close on Eve's hands typing fast and hitting enter. The laptop screen erupts with bright light, a swirling vortex pulls Eve forward, her hair whipping, and she is sucked headfirst into the screen. Camera pushes through the screen after her.
-
-8-13s: DARK FANTASY BATTLEFIELD, ash and embers, stormy sky. Eve is now the necromancer @Image4: black hooded cloak, dark plate armour with bone details and skulls, holding a staff topped with a skull with glowing blue eyes. Horned demon monsters charge in. She slams the staff into the ground, releasing a huge circular shockwave of blue spectral energy that blasts the demons off their feet. Beside her, her skeleton minion @Image5, bronze skeleton in a tattered coat and boots, swings a rusty sword and cuts down demons one after another. The last demon collapses into ash.
-
-13-18s: A beam of light yanks Eve straight up into the sky; mid-air she transforms in a burst of light into the caped hero suit from @Image6, long blonde hair, blue suit, red cape, red skirt, red boots. She flies fast above a modern high-rise city at golden hour, banking left and right between glass skyscrapers, cape snapping, camera chasing behind her. She pitches downward and dives towards the ground.
-
-18-22s: She slams down in a ruined war zone, dust and debris blasting outward, and in the impact flash transforms into the futuristic soldier @Image7: white-silver ponytail, dark tactical armour, cargo trousers, combat boots. She raises a futuristic rifle and fires bright bursts at armoured enemy soldiers advancing through smoke, dropping them one by one. Behind her, on a crumbling window ledge, a tiny potted cactus sits untouched in the chaos.
-
-22-23s: The last enemy falls. The light vortex grabs her again and pulls her up and away, blur of colour.
-
-23-26s: BACK IN THE LIVING ROOM @Image3. Eve @Image1, back in her mustard jumper, is shot out of the laptop screen and thumps back onto the sofa, hair messy, laptop on her lap. She stares straight ahead, completely stunned, eyes wide, mouth slightly open. Demon Eve looks at her with a raised eyebrow and says: "So?" Eve slowly turns her head to Demon Eve and says: "That was fucking awesome." Hold on the two of them.
-
-NEGATIVE: extra limbs, morphing faces, identity drift between characters, Demon Eve losing horns or wings, logos or text on screen, subtitles, watermark, blurry faces, duplicate characters, laptop disappearing, cartoon style
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-236"></a><a href="usecases/ja/236-a-ball-of-paint-restores-a-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d20d57330cb0ecadce1d.gif" alt="風景に色を取り戻す絵の具の玉" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132439989971460118"><div><b>風景に色を取り戻す絵の具の玉</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/ja/236-a-ball-of-paint-restores-a-landscape.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-237"></a><a href="usecases/ja/237-a-space-battle-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01316ff41c7e464c2833.gif" alt="雲の上で繰り広げる宇宙戦" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132334738216296730"><div><b>雲の上で繰り広げる宇宙戦</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/ja/237-a-space-battle-above-the-clouds.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-238"></a><a href="usecases/ja/238-a-journey-from-mountains-to-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9072b7af11da8eca9cb7.gif" alt="山々から氷の世界への旅" width="100%"></a><br><a href="https://x.com/The_3spy_Studio/status/2132577110619463729"><div><b>山々から氷の世界への旅</b></div></a><a href="https://x.com/The_3spy_Studio"><div><sub>@The_3spy_Studio</sub></div></a><a href="usecases/ja/238-a-journey-from-mountains-to-ice.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-239"></a><a href="usecases/ja/239-a-wave-closes-in-on-a-battlefield.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d58187846bab6670ed8f.gif" alt="戦場に迫る波" width="100%"></a><br><a href="https://x.com/patrickassale/status/2132415891757236635"><div><b>戦場に迫る波</b></div></a><a href="https://x.com/patrickassale"><div><sub>@patrickassale</sub></div></a><a href="usecases/ja/239-a-wave-closes-in-on-a-battlefield.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-240"></a><a href="usecases/ja/240-driving-under-a-violet-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87ad629a433aaae2fa80.gif" alt="紫の月の下をドライブ" width="100%"></a><br><a href="https://x.com/axultan/status/2132319416348197248"><div><b>紫の月の下をドライブ</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/ja/240-driving-under-a-violet-moon.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-241"></a><a href="usecases/ja/241-mechs-tear-through-a-city-block.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/260f1a83b48d8f0c006d.gif" alt="街の一角を突き進むメカ" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132243128476426499"><div><b>街の一角を突き進むメカ</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/ja/241-mechs-tear-through-a-city-block.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-242"></a><a href="usecases/ja/242-faces-behind-a-visor-and-underwater.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5db0a90f9d1c1e5e98c.gif" alt="バイザー越しの顔と水中の顔" width="100%"></a><br><a href="https://x.com/Diptish09/status/2132436277819740238"><div><b>バイザー越しの顔と水中の顔</b></div></a><a href="https://x.com/Diptish09"><div><sub>@Diptish09</sub></div></a><a href="usecases/ja/242-faces-behind-a-visor-and-underwater.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-243"></a><a href="usecases/ja/243-a-paper-plane-tours-a-town.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a3dcdf8967dabbc795b5.gif" alt="町を巡る紙飛行機" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132511396319404219"><div><b>町を巡る紙飛行機</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/ja/243-a-paper-plane-tours-a-town.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-244"></a><a href="usecases/ja/244-a-spell-scatters-papers-across-a-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81b8d325a81a37edce1c.gif" alt="広間に紙を舞い散らせる魔法" width="100%"></a><br><a href="https://x.com/ivnways/status/2132502651413938526"><div><b>広間に紙を舞い散らせる魔法</b></div></a><a href="https://x.com/ivnways"><div><sub>@ivnways</sub></div></a><a href="usecases/ja/244-a-spell-scatters-papers-across-a-hall.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-245"></a><a href="usecases/ja/245-armoured-combat-inside-a-metal-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ca7397a5217ed2c7aafa.gif" alt="金属の塔の中で鎧をまとって戦う" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132298635987808754"><div><b>金属の塔の中で鎧をまとって戦う</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/ja/245-armoured-combat-inside-a-metal-tower.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-246"></a><a href="usecases/ja/246-a-creature-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0510e47de23e15560d0.gif" alt="生き物の顔に迫る" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132402015917711494"><div><b>生き物の顔に迫る</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/ja/246-a-creature-in-close-up.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-247"></a><a href="usecases/ja/247-red-and-green-spells-spiral-together.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a35d9c29160c6d0ba97a.gif" alt="らせんを描いて絡み合う赤と緑の魔法" width="100%"></a><br><a href="https://x.com/musisemot/status/2132504820057842157"><div><b>らせんを描いて絡み合う赤と緑の魔法</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/ja/247-red-and-green-spells-spiral-together.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-248"></a><a href="usecases/ja/248-dancers-form-rings-in-a-stadium.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ece93f7649a20d60cd3e.gif" alt="スタジアムに輪を描くダンサーたち" width="100%"></a><br><a href="https://x.com/musisemot/status/2132535397565739172"><div><b>スタジアムに輪を描くダンサーたち</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/ja/248-dancers-form-rings-in-a-stadium.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-249"></a><a href="usecases/ja/249-two-mechs-duel-in-a-burning-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d11f215d0a2bd9f20c2a.gif" alt="燃える街で決闘する2機のメカ" width="100%"></a><br><a href="https://x.com/dee_naliaks/status/2132498622650671365"><div><b>燃える街で決闘する2機のメカ</b></div></a><a href="https://x.com/dee_naliaks"><div><sub>@dee_naliaks</sub></div></a><a href="usecases/ja/249-two-mechs-duel-in-a-burning-city.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-250"></a><a href="usecases/ja/250-visitors-on-mars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42491ea674d000f0e546.gif" alt="火星の訪問者たち" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132458613843345474"><div><b>火星の訪問者たち</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/ja/250-visitors-on-mars.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-251"></a><a href="usecases/ja/251-mechs-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1e411a0bcdd035a94b8.gif" alt="高層ビルの間を進むメカ" width="100%"></a><br><a href="https://x.com/FellMentKE/status/2132497216862663077"><div><b>高層ビルの間を進むメカ</b></div></a><a href="https://x.com/FellMentKE"><div><sub>@FellMentKE</sub></div></a><a href="usecases/ja/251-mechs-between-high-rise-buildings.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-252"></a><a href="usecases/ja/252-a-fight-inside-a-green-train-carriage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3ebe7db2d3773093fd49.gif" alt="緑色の列車内での格闘" width="100%"></a><br><a href="https://x.com/Sofey_AI/status/2132449140449906998"><div><b>緑色の列車内での格闘</b></div></a><a href="https://x.com/Sofey_AI"><div><sub>@Sofey_AI</sub></div></a><a href="usecases/ja/252-a-fight-inside-a-green-train-carriage.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-253"></a><a href="usecases/ja/253-a-duel-beneath-a-red-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ed162371ecfc2e3b5e5.gif" alt="赤い月の下の決闘" width="100%"></a><br><a href="https://x.com/monokern/status/2132526034407030985"><div><b>赤い月の下の決闘</b></div></a><a href="https://x.com/monokern"><div><sub>@monokern</sub></div></a><a href="usecases/ja/253-a-duel-beneath-a-red-moon.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-254"></a><a href="usecases/ja/254-from-the-crowd-to-the-singer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/187db41a92ae9ed9464c.gif" alt="観客の中から歌手のもとへ" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132497958528786626"><div><b>観客の中から歌手のもとへ</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/ja/254-from-the-crowd-to-the-singer.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-255"></a><a href="usecases/ja/255-a-ring-of-storm-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ecd77723c6566b8544a.gif" alt="輪を描く嵐の雲" width="100%"></a><br><a href="https://x.com/OchoaLabs/status/2132526434690244822"><div><b>輪を描く嵐の雲</b></div></a><a href="https://x.com/OchoaLabs"><div><sub>@OchoaLabs</sub></div></a><a href="usecases/ja/255-a-ring-of-storm-clouds.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-256"></a><a href="usecases/ja/256-a-night-walk-through-rainy-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8c59a86b55104c7ee76.gif" alt="雨の夜の街を歩く" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132441537543815294"><div><b>雨の夜の街を歩く</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/ja/256-a-night-walk-through-rainy-streets.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-257"></a><a href="usecases/ja/257-a-monster-and-a-mech-in-one-tracking-shot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1057ce5c7592b0d4019e.gif" alt="ワンカットで追う怪物とメカ" width="100%"></a><br><a href="https://x.com/Kling_ai/status/2132628290359742484"><div><b>ワンカットで追う怪物とメカ</b></div></a><a href="https://x.com/Kling_ai"><div><sub>@Kling_ai</sub></div></a><a href="usecases/ja/257-a-monster-and-a-mech-in-one-tracking-shot.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-258"></a><a href="usecases/ja/258-testing-the-parting-of-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/adf6291158a9f807ecec.gif" alt="海が割れる動きをテスト" width="100%"></a><br><a href="https://x.com/chrishardman/status/2132526060952826303"><div><b>海が割れる動きをテスト</b></div></a><a href="https://x.com/chrishardman"><div><sub>@chrishardman</sub></div></a><a href="usecases/ja/258-testing-the-parting-of-the-sea.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-259"></a><a href="usecases/ja/259-a-dog-jumps-over-a-stream.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/991bc27d099b730dbcce.gif" alt="小川を跳び越える犬" width="100%"></a><br><a href="https://x.com/jessicaonweb/status/2132563790793212287"><div><b>小川を跳び越える犬</b></div></a><a href="https://x.com/jessicaonweb"><div><sub>@jessicaonweb</sub></div></a><a href="usecases/ja/259-a-dog-jumps-over-a-stream.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-260"></a><a href="usecases/ja/260-a-diver-meets-a-shark-on-a-reef.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f74a2627fd9a0278e1bb.gif" alt="サンゴ礁でサメに出会うダイバー" width="100%"></a><br><a href="https://x.com/DerwinPrieto/status/2132537714239299983"><div><b>サンゴ礁でサメに出会うダイバー</b></div></a><a href="https://x.com/DerwinPrieto"><div><sub>@DerwinPrieto</sub></div></a><a href="usecases/ja/260-a-diver-meets-a-shark-on-a-reef.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-261"></a><a href="usecases/ja/261-a-creature-in-an-underground-tunnel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e860b13c109c7bfd9a00.gif" alt="地下トンネルの生き物" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132551658794074185"><div><b>地下トンネルの生き物</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/ja/261-a-creature-in-an-underground-tunnel.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-262"></a><a href="usecases/ja/262-a-flying-whale-dwarfs-a-girl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7dd189273b6ba01ccf4.gif" alt="空飛ぶクジラの下の小さな少女" width="100%"></a><br><a href="https://x.com/averix_official/status/2132570032685322498"><div><b>空飛ぶクジラの下の小さな少女</b></div></a><a href="https://x.com/averix_official"><div><sub>@averix_official</sub></div></a><a href="usecases/ja/262-a-flying-whale-dwarfs-a-girl.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-263"></a><a href="usecases/ja/263-waking-the-core-of-a-citadel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd2cd1527e664e762132.gif" alt="城塞の中枢を目覚めさせる" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132230329825914972"><div><b>城塞の中枢を目覚めさせる</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/ja/263-waking-the-core-of-a-citadel.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-264"></a><a href="usecases/ja/264-a-piano-falls-during-a-skydive.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f737c7e8e74f76103c7.gif" alt="スカイダイビング中に落下するピアノ" width="100%"></a><br><a href="https://x.com/gelorria/status/2132579379473723537"><div><b>スカイダイビング中に落下するピアノ</b></div></a><a href="https://x.com/gelorria"><div><sub>@gelorria</sub></div></a><a href="usecases/ja/264-a-piano-falls-during-a-skydive.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-265"></a><a href="usecases/ja/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621c09f710454583705a.gif" alt="宇宙船に現れる白いスーツの訪問者" width="100%"></a><br><a href="https://x.com/cosmicpaletteai/status/2132567201316270143"><div><b>宇宙船に現れる白いスーツの訪問者</b></div></a><a href="https://x.com/cosmicpaletteai"><div><sub>@cosmicpaletteai</sub></div></a><a href="usecases/ja/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-266"></a><a href="usecases/ja/266-from-an-eye-to-a-galaxy-and-back.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2da5f13fafbf98e7783b.gif" alt="瞳から銀河へ、そしてまた瞳へ" width="100%"></a><br><a href="https://x.com/maddieworks/status/2132593377946353749"><div><b>瞳から銀河へ、そしてまた瞳へ</b></div></a><a href="https://x.com/maddieworks"><div><sub>@maddieworks</sub></div></a><a href="usecases/ja/266-from-an-eye-to-a-galaxy-and-back.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-267"></a><a href="usecases/ja/267-water-and-fire-against-a-stone-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e20f5f27d3794d37c410.gif" alt="水と炎で石の巨人に挑む" width="100%"></a><br><a href="https://x.com/Cia0_exe/status/2132535527861813690"><div><b>水と炎で石の巨人に挑む</b></div></a><a href="https://x.com/Cia0_exe"><div><sub>@Cia0_exe</sub></div></a><a href="usecases/ja/267-water-and-fire-against-a-stone-giant.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-268"></a><a href="usecases/ja/268-faces-on-screens-surround-a-man.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c3ade93c0f79f5f8fd3e.gif" alt="画面に映る顔に囲まれた男" width="100%"></a><br><a href="https://x.com/AIFrontliner/status/2132523547650109881"><div><b>画面に映る顔に囲まれた男</b></div></a><a href="https://x.com/AIFrontliner"><div><sub>@AIFrontliner</sub></div></a><a href="usecases/ja/268-faces-on-screens-surround-a-man.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-269"></a><a href="usecases/ja/269-a-girl-runs-alongside-white-horses.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3413a32eafbf15f5f8db.gif" alt="白馬と並んで走る少女" width="100%"></a><br><a href="https://x.com/techhalla/status/2132623978258923588"><div><b>白馬と並んで走る少女</b></div></a><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="usecases/ja/269-a-girl-runs-alongside-white-horses.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-270"></a><a href="usecases/ja/270-a-frost-giant-wakes-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7df0864a7d95df5c894d.gif" alt="目覚める霜の巨人" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132513449150173410"><div><b>目覚める霜の巨人</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/ja/270-a-frost-giant-wakes-up.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-271"></a><a href="usecases/ja/271-two-battles-among-ruined-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/959d0a832a16087b1c89.gif" alt="廃墟で繰り広げる2つの戦い" width="100%"></a><br><a href="https://x.com/AIBuzzNews/status/2132492190572061176"><div><b>廃墟で繰り広げる2つの戦い</b></div></a><a href="https://x.com/AIBuzzNews"><div><sub>@AIBuzzNews</sub></div></a><a href="usecases/ja/271-two-battles-among-ruined-buildings.md"><div><sub>活用事例</sub></div></a></td></tr>
+</table>
 
 <a id="category-evaluation"></a>
+
 ## 🔬 比較と評価
 
-<a id="case-78"></a>
-### ケース 78: [森林格闘の同じPromptをKlingとSeedanceで比較](https://x.com/AibeginnerR8/status/2110935157503041672) (投稿者 [@AibeginnerR8](https://x.com/AibeginnerR8))
+<table>
+<tr><td width="33%" valign="top"><a id="case-272"></a><a href="usecases/ja/272-sharing-a-bun-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e9c7cdcb76a8a855b770.gif" alt="雪の中でまんじゅうを分け合う" width="100%"></a><br><a href="https://x.com/wtry1102/status/2132395163838541876"><div><b>雪の中でまんじゅうを分け合う</b></div></a><a href="https://x.com/wtry1102"><div><sub>@wtry1102</sub></div></a><a href="usecases/ja/272-sharing-a-bun-in-the-snow.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-273"></a><a href="usecases/ja/273-rough-lines-at-two-resolutions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1d598fb920ae79f85a9.gif" alt="2つの解像度で見るラフな線" width="100%"></a><br><a href="https://x.com/nbykos/status/2132388725539893539"><div><b>2つの解像度で見るラフな線</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/ja/273-rough-lines-at-two-resolutions.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-274"></a><a href="usecases/ja/274-a-snowy-duel-between-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/130df819c476172f638f.gif" alt="雪の中で向き合う2人の決闘" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132570693879672922"><div><b>雪の中で向き合う2人の決闘</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/ja/274-a-snowy-duel-between-two-fighters.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-275"></a><a href="usecases/ja/275-a-fight-in-an-open-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b4d933caef3c51b2ba75.gif" alt="開けた闘技場での戦い" width="100%"></a><br><a href="https://x.com/maxjean__/status/2132513363091476708"><div><b>開けた闘技場での戦い</b></div></a><a href="https://x.com/maxjean__"><div><sub>@maxjean__</sub></div></a><a href="usecases/ja/275-a-fight-in-an-open-arena.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-276"></a><a href="usecases/ja/276-a-conversation-on-the-move.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4d41139a1660c08ff69c.gif" alt="歩きながら交わす会話" width="100%"></a><br><a href="https://x.com/seisei_ai_1st/status/2132296850141007900"><div><b>歩きながら交わす会話</b></div></a><a href="https://x.com/seisei_ai_1st"><div><sub>@seisei_ai_1st</sub></div></a><a href="usecases/ja/276-a-conversation-on-the-move.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-277"></a><a href="usecases/ja/277-a-diner-moves-against-time.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a901726acaafec737a07.gif" alt="時の流れに逆らうレストランの客" width="100%"></a><br><a href="https://x.com/plasm0/status/2132448231963664885"><div><b>時の流れに逆らうレストランの客</b></div></a><a href="https://x.com/plasm0"><div><sub>@plasm0</sub></div></a><a href="usecases/ja/277-a-diner-moves-against-time.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-278"></a><a href="usecases/ja/278-a-face-among-leaves.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bc6c300844ee1427d54.gif" alt="木の葉の間からのぞく顔" width="100%"></a><br><a href="https://x.com/nbykos/status/2132295216824721850"><div><b>木の葉の間からのぞく顔</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/ja/278-a-face-among-leaves.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-279"></a><a href="usecases/ja/279-a-duel-on-a-dam.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/461f86036e9892a31bc8.gif" alt="ダムの上の決闘" width="100%"></a><br><a href="https://x.com/qavhel/status/2132540001959501993"><div><b>ダムの上の決闘</b></div></a><a href="https://x.com/qavhel"><div><sub>@qavhel</sub></div></a><a href="usecases/ja/279-a-duel-on-a-dam.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-280"></a><a href="usecases/ja/280-an-ice-fist-hits-a-giant-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7145ea9057e2f7a6a8ef.gif" alt="巨大な機械にぶつかる氷の拳" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132525281907036310"><div><b>巨大な機械にぶつかる氷の拳</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/ja/280-an-ice-fist-hits-a-giant-machine.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-281"></a><a href="usecases/ja/281-a-motorcycle-race-through-neon-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30def59e8de16223c28a.gif" alt="ネオン街を駆け抜けるバイクレース" width="100%"></a><br><a href="https://x.com/axultan/status/2132499438736470358"><div><b>ネオン街を駆け抜けるバイクレース</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/ja/281-a-motorcycle-race-through-neon-streets.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-282"></a><a href="usecases/ja/282-reading-a-boxing-exchange.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba2e2680e47bdc465290.gif" alt="ボクシングの攻防を読み解く" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132277919460495847"><div><b>ボクシングの攻防を読み解く</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/ja/282-reading-a-boxing-exchange.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-283"></a><a href="usecases/ja/283-two-ways-to-tell-a-sushi-chefs-story.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5010161c498181a666f1.gif" alt="すし職人の物語を2通りに描く" width="100%"></a><br><a href="https://x.com/thewahkeen/status/2132502253424554180"><div><b>すし職人の物語を2通りに描く</b></div></a><a href="https://x.com/thewahkeen"><div><sub>@thewahkeen</sub></div></a><a href="usecases/ja/283-two-ways-to-tell-a-sushi-chefs-story.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-284"></a><a href="usecases/ja/284-a-shadow-punch-in-a-tiled-passage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc8d67f14aa683ef254a.gif" alt="タイル張りの通路で拳が落とす影" width="100%"></a><br><a href="https://x.com/nrqa__/status/2132518032576758163"><div><b>タイル張りの通路で拳が落とす影</b></div></a><a href="https://x.com/nrqa__"><div><sub>@nrqa__</sub></div></a><a href="usecases/ja/284-a-shadow-punch-in-a-tiled-passage.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-285"></a><a href="usecases/ja/285-a-spell-lights-up-the-railway-tracks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0e3533b12b3e86ec426.gif" alt="線路を照らす魔法" width="100%"></a><br><a href="https://x.com/xIrissy/status/2132540988963062106"><div><b>線路を照らす魔法</b></div></a><a href="https://x.com/xIrissy"><div><sub>@xIrissy</sub></div></a><a href="usecases/ja/285-a-spell-lights-up-the-railway-tracks.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-286"></a><a href="usecases/ja/286-a-circular-arena-cracks-under-a-blow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22cc12ec2ae4ba1750a9.gif" alt="一撃でひび割れる円形の闘技場" width="100%"></a><br><a href="https://x.com/wiliam_web3/status/2132525743003353496"><div><b>一撃でひび割れる円形の闘技場</b></div></a><a href="https://x.com/wiliam_web3"><div><sub>@wiliam_web3</sub></div></a><a href="usecases/ja/286-a-circular-arena-cracks-under-a-blow.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-287"></a><a href="usecases/ja/287-a-fight-in-a-lift-from-two-models.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6c9d352e579c88c74df.gif" alt="2つのモデルで描くエレベーター内の格闘" width="100%"></a><br><a href="https://x.com/aytyen/status/2132507886777676095"><div><b>2つのモデルで描くエレベーター内の格闘</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/ja/287-a-fight-in-a-lift-from-two-models.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-288"></a><a href="usecases/ja/288-fire-and-ice-in-an-empty-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1979a16e5dbb36b672f.gif" alt="水のないプールでぶつかる炎と氷" width="100%"></a><br><a href="https://x.com/bozurik/status/2132545757114699901"><div><b>水のないプールでぶつかる炎と氷</b></div></a><a href="https://x.com/bozurik"><div><sub>@bozurik</sub></div></a><a href="usecases/ja/288-fire-and-ice-in-an-empty-pool.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-289"></a><a href="usecases/ja/289-a-motorcycle-chase-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42aa7323e579d5742e4e.gif" alt="モノクロのバイクチェイス" width="100%"></a><br><a href="https://x.com/Omaofweb3/status/2132585580663919057"><div><b>モノクロのバイクチェイス</b></div></a><a href="https://x.com/Omaofweb3"><div><sub>@Omaofweb3</sub></div></a><a href="usecases/ja/289-a-motorcycle-chase-in-monochrome.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-290"></a><a href="usecases/ja/290-waves-of-ice-and-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b879104c0ccc57c48021.gif" alt="氷の波と炎の波" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132550822080942153"><div><b>氷の波と炎の波</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/ja/290-waves-of-ice-and-fire.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-291"></a><a href="usecases/ja/291-manhole-covers-fly-above-the-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1a37c810003c36b56761.gif" alt="通りの上を飛ぶマンホールのふた" width="100%"></a><br><a href="https://x.com/Xmbluee/status/2132543561639899528"><div><b>通りの上を飛ぶマンホールのふた</b></div></a><a href="https://x.com/Xmbluee"><div><sub>@Xmbluee</sub></div></a><a href="usecases/ja/291-manhole-covers-fly-above-the-street.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-292"></a><a href="usecases/ja/292-a-space-battle-seen-from-the-cockpit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cf43b3e4cc416c33b268.gif" alt="操縦席から見る宇宙戦" width="100%"></a><br><a href="https://x.com/aytyen/status/2132543836908130619"><div><b>操縦席から見る宇宙戦</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/ja/292-a-space-battle-seen-from-the-cockpit.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-293"></a><a href="usecases/ja/293-a-station-platform-turns-red-and-white.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fc2093aa11cd0ed3b638.gif" alt="赤と白に染まる駅のホーム" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132543978134196431"><div><b>赤と白に染まる駅のホーム</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/ja/293-a-station-platform-turns-red-and-white.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-294"></a><a href="usecases/ja/294-two-versions-of-a-table-football-match.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34ae22c91e441c6db8a1.gif" alt="テーブルサッカーの試合を2通りに" width="100%"></a><br><a href="https://x.com/maxxmalist/status/2132527129053008337"><div><b>テーブルサッカーの試合を2通りに</b></div></a><a href="https://x.com/maxxmalist"><div><sub>@maxxmalist</sub></div></a><a href="usecases/ja/294-two-versions-of-a-table-football-match.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-295"></a><a href="usecases/ja/295-a-hammer-and-a-bear-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e53298379b7720aee6a1.gif" alt="モノクロで描くハンマーとクマ" width="100%"></a><br><a href="https://x.com/finnardley/status/2132533889423814730"><div><b>モノクロで描くハンマーとクマ</b></div></a><a href="https://x.com/finnardley"><div><sub>@finnardley</sub></div></a><a href="usecases/ja/295-a-hammer-and-a-bear-in-monochrome.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-296"></a><a href="usecases/ja/296-a-rooftop-run-in-loose-pencil-lines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b93e2517e765ebd3a183.gif" alt="ラフな鉛筆の線で描く屋上の疾走" width="100%"></a><br><a href="https://x.com/CuiMao/status/2132569283519742094"><div><b>ラフな鉛筆の線で描く屋上の疾走</b></div></a><a href="https://x.com/CuiMao"><div><sub>@CuiMao</sub></div></a><a href="usecases/ja/296-a-rooftop-run-in-loose-pencil-lines.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-297"></a><a href="usecases/ja/297-a-fighter-traverses-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a1b373a66cff64ecd497.gif" alt="廃墟の街を進む戦士" width="100%"></a><br><a href="https://x.com/mi7_crypto/status/2132248313370230797"><div><b>廃墟の街を進む戦士</b></div></a><a href="https://x.com/mi7_crypto"><div><sub>@mi7_crypto</sub></div></a><a href="usecases/ja/297-a-fighter-traverses-a-ruined-city.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-298"></a><a href="usecases/ja/298-wolves-chase-a-masked-snowboarder.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64b3865fd9593d07507b.gif" alt="仮面のスノーボーダーを追うオオカミ" width="100%"></a><br><a href="https://x.com/0xbisc/status/2132522675558113306"><div><b>仮面のスノーボーダーを追うオオカミ</b></div></a><a href="https://x.com/0xbisc"><div><sub>@0xbisc</sub></div></a><a href="usecases/ja/298-wolves-chase-a-masked-snowboarder.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-299"></a><a href="usecases/ja/299-a-schoolboy-races-home.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/793e3eb3cf31b3763977.gif" alt="家まで駆ける男子生徒" width="100%"></a><br><a href="https://x.com/yuuuki_ai/status/2132449544701186158"><div><b>家まで駆ける男子生徒</b></div></a><a href="https://x.com/yuuuki_ai"><div><sub>@yuuuki_ai</sub></div></a><a href="usecases/ja/299-a-schoolboy-races-home.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-300"></a><a href="usecases/ja/300-three-trials-across-animation-and-acting.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cabdc3d6928aad3838bf.gif" alt="アニメから演技まで3つのテスト" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><div><b>アニメから演技まで3つのテスト</b></div></a><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="usecases/ja/300-three-trials-across-animation-and-acting.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-301"></a><a href="usecases/ja/301-a-match-lights-a-face-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8764fd6650fb1bb24a53.gif" alt="マッチの火に照らされる顔のアップ" width="100%"></a><br><a href="https://x.com/onofumi_AI/status/2132608461305467182"><div><b>マッチの火に照らされる顔のアップ</b></div></a><a href="https://x.com/onofumi_AI"><div><sub>@onofumi_AI</sub></div></a><a href="usecases/ja/301-a-match-lights-a-face-in-close-up.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-302"></a><a href="usecases/ja/302-a-red-scooter-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92face5b1af3a6080901.gif" alt="紙面を飛び出す赤いスクーター" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2132569826673766787"><div><b>紙面を飛び出す赤いスクーター</b></div></a><a href="https://x.com/Saccc_c"><div><sub>@Saccc_c</sub></div></a><a href="usecases/ja/302-a-red-scooter-leaves-the-page.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-303"></a><a href="usecases/ja/303-a-painted-sky-in-violet-and-gold.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f79e13dbe70fa26188ac.gif" alt="紫と金で描く空" width="100%"></a><br><a href="https://x.com/yachimat_manga/status/2132609768653033921"><div><b>紫と金で描く空</b></div></a><a href="https://x.com/yachimat_manga"><div><sub>@yachimat_manga</sub></div></a><a href="usecases/ja/303-a-painted-sky-in-violet-and-gold.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-304"></a><a href="usecases/ja/304-two-rooftop-pursuits-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5dc81a448ad51d3c225e.gif" alt="街を見下ろす屋上での2つの追跡劇" width="100%"></a><br><a href="https://x.com/Arminn_Ai/status/2132546549733306523"><div><b>街を見下ろす屋上での2つの追跡劇</b></div></a><a href="https://x.com/Arminn_Ai"><div><sub>@Arminn_Ai</sub></div></a><a href="usecases/ja/304-two-rooftop-pursuits-above-the-city.md"><div><sub>活用事例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-305"></a><a href="usecases/ja/305-fire-and-petals-from-the-same-prompt.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0edb2e7edc5fd0112ae.gif" alt="同じプロンプトで描く炎と花びら" width="100%"></a><br><a href="https://x.com/HeyGenMCP/status/2132586343855452554"><div><b>同じプロンプトで描く炎と花びら</b></div></a><a href="https://x.com/HeyGenMCP"><div><sub>@HeyGenMCP</sub></div></a><a href="usecases/ja/305-fire-and-petals-from-the-same-prompt.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"><a id="case-306"></a><a href="usecases/ja/306-a-rooftop-run-in-retro-anime-style.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/41af8d5e0eb59a6e6035.gif" alt="レトロアニメ風に屋根を駆け抜ける" width="100%"></a><br><a href="https://x.com/knightama/status/2132550589968220514"><div><b>レトロアニメ風に屋根を駆け抜ける</b></div></a><a href="https://x.com/knightama"><div><sub>@knightama</sub></div></a><a href="usecases/ja/306-a-rooftop-run-in-retro-anime-style.md"><div><sub>活用事例</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
-**二つのモデルで森林格闘の振り付けとカットを比較する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/video-a0590043e48c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/poster-a0590043e48c.jpg" alt="森林格闘の同じPromptをKlingとSeedanceで比較" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/AibeginnerR8/status/2110935160434610592)
-
-```
-参照素材
-参照画像1 ：兜なしのドワーフA。顔、体格、髭、髪、衣服の基準。
-参照画像2 ：角兜のドワーフB。顔、体格、髭、髪、衣服、兜の基準。
-参照画像3 ：森の景観、植生、色、光、雰囲気の基準。
-人物写真は同一性と衣装に使う。最初から森にいるAのアップで始め、写真の白背景や直立ポーズは引き継がない。
-
-実写映画調、30秒、全8ショット。2人の重く頑丈なドワーフが、速い拳と脚の攻防を連続させる。4秒以降は、攻撃を受け流す動きが反撃になり、蹴りを外す踏み替えが次の接近になる。打った側もかわした側も足を動かし続け、相手の反応を次の攻撃へつなぐ。顔だけの反応カットや、腕を触れ合わせて待つ時間を挟まず、手足と相手の応答が読める距離から撮る。短い踏ん張りの間にも、拳、肩、足運びのいずれかが次の攻防へ動き続ける。通常速度。
-
-薄暗い針葉樹の森。高い幹、深緑のシダ、苔むした根、落ち葉の地面。戦う通路の脇に太い幹と露出した根がある。前半と後半で同じ根を使う。自然な皮膚、革と布、重い髭の揺れ、柔らかな森の光。
-開始時はAが画面左、Bが画面右で向かい合い、それぞれ相手を見る。カメラは2人を結ぶ軸の同じ側を保つ。以後の手足の左右は、その人物自身の身体を基準にする。
-
-SHOT 1｜0〜2秒：Aの挑発
-顔と右手が入る胸上のアップ。AはBを見て、掌を上に向け、指を小さく2回曲げて招く。口元に薄い笑み。手招きしながら、かすれた軽い声で「グラ・ドゥン！」と短く言う。発声は約0.6〜1.4秒。2秒でBのアップへ切り替える。
-
-SHOT 2｜2〜4秒：Bの返答と加速
-角兜と顔が入るBの胸上のアップ。Aを見て、口の片側を上げてにやりと笑う。低く太い声で「バル・ガッ！」。発声は約2.5〜3.3秒。語尾に肩を前へ倒して地面を蹴り、Aへ踏み出す。その加速の途中で4秒の全身アクションへ切る。
-
-SHOT 3｜4〜8秒：拳のラリーから低い蹴り
-Aの肩越しに、Bが同じ突進の続きで奥から急接近。カメラが両者の足まで入る画へ広がる。
-Bの左の短い拳をAが右手で外へ払い、続くBの右ストレートをAが左前腕で逸らす。Aは空いた右拳をBの胴へ返し、Bが左肘を締めて受ける。Bの右フックをAが低くくぐり、抜ける勢いでAが右の低い蹴りを出す。Bは狙われた前足を引いて外し、蹴りの通過とともに踏み直して再接近。拳、低い回避、蹴り、踏み直しを一続きに見せる。
-
-SHOT 4｜8〜12秒：押されながらも打ち返す
-斜め横からの全身追従。8〜10秒、Bが左の拳から右の胴打ちへつなぎ、Aが左右の前腕で処理しながら下がる。Aは受けた直後に左拳をBの脇腹へ返し、Bが肘を下げて遮る。
-10〜12秒、Bが低い蹴りを出す。Aは狙われた足を引いて外すが、Bは蹴った足の着地から肩を押し込む。Aは一歩滑り、後ろ足の踵を露出した根に当てて支える。足が止まる短い瞬間にも、AはBの押す腕を外へずらし、反撃を始める。Aの眉と口元が力み、Bは息を吐いて圧力をかける。接触点、双方の足、根を同じ画面に入れる。
-
-SHOT 5｜12〜17秒：攻防しながら幹の脇へ移動
-斜め前から下がりながら捉える。Aは根を蹴り、左前腕でBの右腕を外へ押し、右拳で胴へ反撃。Bは左腕で受け、右肘を返す。Aは左前腕で遮りながら頭を攻撃線の外へ移す。Aが続けて左の前蹴りを出すと、Bは胴を引いて半歩下がる。Aが蹴り脚を下ろすのに合わせ、Bが右拳で追い、Aはその外を抜けて幹の脇へ進む。Bも追い、左手をAの右前腕へ伸ばす。
-カメラはこの移動中に緩やかに腰の高さへ下がり、2人の全身を保つ。
-17秒前後、既にある手前の太い幹のすぐ脇をカメラが滑らかに通過する。樹皮が画面左から右へ素早く流れ、画面全体を約0.1秒だけ覆う。全体の通過は約0.3秒。全面が樹皮に覆われた中で、1回だけマスクカットする。遮蔽前後でカメラの高さ、人物の大きさ、幹の流れる方向と速度をそろえる。2人は移動を続け、Bの手はまだAをつかまない。
-
-SHOT 6｜17〜22秒：つかみをほどき、立ったまま反撃
-同じ方向へ流れる幹の縁が抜け、同じ軸側、同じ高さの低い斜め前の全身画へつながる。Aが先、Bが追う位置、身体の向き、歩幅、勢いを継続。画面が開くと同時に攻防が続き、見せ直しの静止を挟まない。
-17〜19秒、Bの左手がAの右前腕をつかむ。Aは踏み込みながら右肘を返してつかみを外し、空いている左拳をBの胴へ返す。Bが右前腕で遮り、すぐ右の短いアッパーを返す。Aは後ろ足で支えて上体を外し、その戻る勢いで左膝をBの腹へ突き上げる。Bは腰を引いて外す。
-19〜22秒、Aが左脚を下ろした瞬間、Bがその前足へ低い足払い。Aは前足を引いて空振りさせ、反対の足で身体を支える。引いた足を斜め前へ踏み直し、Aが右拳を返す。Bは左前腕で受け、さらに踏み込む。Aは立ったまま相手を見て後退し、同じ根の位置へ誘う。両者の手は相手への打撃、防御、短いつかみに使う。この区間は脚を引く回避と踏み替えでつなぎ、地面を叩く動作を入れない。
-
-SHOT 7｜22〜27秒：連打の圧力を投げへ変える
-斜め横の全身ショット。Bが左右の短い拳で押し込み、Aは受け流しながら一歩ずつ根へ下がる。Aが身体を少し開くと、Bが肩から再突進。
-Aは後ろ足で根を押し、左手でBの右前腕を取り、右腕でBの上体を制御する。根に当てた踵から支持を移し、Bの進路へ腰を入れて回る。Bの前進が横方向の投げへ変わり、落ち葉の上へ落下する。Aは着地に合わせて腕を解放し、そのまま足を運んで追う。踏ん張り、支持の移動、腰の回転、Bの落下と着地を同じショットで見せ切る。
-
-SHOT 8｜27〜30秒：倒れたBから即座に反撃
-Bの低い後方斜めからAを見る。Bは着地の勢いで転がり、片手と片膝で身体を起こしながら、詰めてきたAへ低い足払いを返す。Aは小さく跳び越え、脚の軌道の外へ着地。着地からAが右拳を出し、Bが立ち上がりながら左前腕で受ける。Bの目に警戒と闘志。カメラはBとともに上がり、互いが次の一歩を踏み込むところで終了。
-
-音声・BGM
-セリフは意味を定めない短いドワーフ語風の創作音。AとBの声を区別し、発声する本人の口と合わせる。セリフは冒頭の各ひと言だけ。
-約144 BPMの荒々しいファンタジー戦闘のインストゥルメンタル。低いフレームドラム、乾いた木製打楽器、短く刻む低弦。0〜4秒は薄く敷いて声を前に出し、4秒の突進から速い刻みを立ち上げる。12〜22秒は低弦の反復を重ね、マスクカットでも拍を途切れさせない。投げで打楽器を厚くし、Bの着地に低いアクセント。最後まで進行中のリズムを保って30秒で切る。歌声なし。
-重い足音、衣服と革の軋み、息、前腕で受ける音、打撃、シダと落ち葉、投げの着地音。SHOT 2→3と幹の遮蔽前後で足音と呼吸を連続させる。BGMは声と動作音より下。
-
-連続性
-2人の顔、体格、髭、衣服、Bの角兜を維持。髭と衣服は加速に遅れて揺れる。攻撃線から外れた回避、接触による反動、足の支持と蹴りの回収を見せる。マスクカットはSHOT 5→6の1回、それ以外は通常のカット。字幕や画面内文字なし。
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-79"></a>
-### ケース 79: [固定カメラのカフェで会話する二人の女性](https://x.com/tanabe_fragm/status/2110887676832543125) (投稿者 [@tanabe_fragm](https://x.com/tanabe_fragm))
-
-**公開された正確な会話 Prompt で発話交替と横顔の口の同期を試す**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/video-293ead53e5df.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/poster-293ead53e5df.jpg" alt="固定カメラのカフェで会話する二人の女性" height="280"></a>
-</p>
-
-**プロンプト** · [公開 Prompt の出典](https://x.com/tanabe_fragm/status/2110887676832543125)
-
-```
-A fixed, locked-off medium two-shot in a bright café at midday, horizontal 16:9 cinematic framing. Two young Japanese women in their early twenties sit facing each other across a small wooden table. The camera is at table height beside the table, so both women are seen in three-quarter view from the waist up — Misaki on the left of frame, Yui on the right — with their faces large and clearly lit. A large window runs along the background; soft natural daylight falls on their faces from the side, not from behind. Two iced lattes sit on the table between them. Photorealistic, natural skin texture, gentle background blur.
-
-Misaki (left): 22, cheerful and talkative, black chin-length bob, white knit sweater, expressive hand gestures.
-Yui (right): 23, gentle and easygoing, long brown hair, beige cardigan, laughs easily.
-
-The camera does not move or cut. Exactly four lines of dialogue, in natural Tokyo-standard Japanese, in this order. While one speaks, the other listens with her mouth closed, reacting only with nods and smiles.
-
-0–4s: Misaki leans forward toward Yui, eyes bright, excited:「ねえ聞いて！ 昨日ね、駅前のパン屋さん、やっと行けたの」
-4–7s: Yui's eyes widen, surprised, quick:「え、まって、あの毎朝並んでるとこ？」
-7–11s: Misaki nods hard, hands miming something crispy, delighted:「そうそう！ メロンパン、ぱりっぱりで…もう最高だった」
-11–15s: Yui bursts out laughing and speaks through the laugh, playfully envious:「ずるい！ 今度ぜったい一緒に行こうね」
-
-Precise lip sync: lips fully close on ま, ぱ, め, ば sounds; mouth shapes follow each vowel. No extra lines, no ad-libs, no narration. Audio is only the two voices and soft café ambience — no background music. No subtitles, no on-screen text. Single continuous horizontal shot, same framing from start to end.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-80"></a>
-### ケース 80: [StandardとFlashによる五人の会話](https://x.com/onofumi_AI/status/2110866433198702728) (投稿者 [@onofumi_AI](https://x.com/onofumi_AI))
-
-**作者が示す二つの出力で人物配置と場面構成を比較する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/video-1007d8f82463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/poster-1007d8f82463.jpg" alt="StandardとFlashによる五人の会話" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-81"></a>
-### ケース 81: [虎の頭を持つ戦士による近接動作テスト](https://x.com/ozansihay/status/2110763522099474800) (投稿者 [@ozansihay](https://x.com/ozansihay))
-
-**作者の格闘映像から接触の多い動きと人物参照の使い方を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/video-e99a824137b0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/poster-e99a824137b0.jpg" alt="虎の頭を持つ戦士による近接動作テスト" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-82"></a>
-### ケース 82: [音声ずれテスト中に変化する司会者](https://x.com/plasm0/status/2110763509307064539) (投稿者 [@plasm0](https://x.com/plasm0))
-
-**司会者の外観が変わる際の連続性を確認する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/video-285b037dd41e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/poster-285b037dd41e.jpg" alt="音声ずれテスト中に変化する司会者" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-83"></a>
-### ケース 83: [同じ飛行車コンセプトをKlingとSeedanceで比較](https://x.com/itsPolloAI/status/2111097887656726915) (投稿者 [@itsPolloAI](https://x.com/itsPolloAI))
-
-**同じ飛行車の場面を Kling と Seedance で比較する**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/video-f8698ad3f5cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/poster-f8698ad3f5cb.jpg" alt="同じ飛行車コンセプトをKlingとSeedanceで比較" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-93"></a>
-### ケース 93: [Kling 4.0とKling 4.0 Flashのキャラクター参照比較](https://x.com/HBCoop_/status/2111547077050372466) (投稿者 [@HBCoop_](https://x.com/HBCoop_))
-
-**同じキャラクター要素、世界観の参照、時間指定の複数ショット設定で二つのモデルを比べる**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/video-0aeb1ce77732.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/poster-0aeb1ce77732.jpg" alt="Kling 4.0とKling 4.0 Flashのキャラクター参照比較" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<a id="related-repositories"></a>
 ## 関連リポジトリ
 
-- [Seedance 2.5 ガイド](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide)
+- [MAGI-2の動画事例](https://github.com/cheercheung/awesome-magi-2-usecases)
+- [Seedance 2.6の使い方](https://github.com/Evolink-AI/awesome-seedance-2.6-guides)
 
 <a id="acknowledge"></a>
 ## 🙏 謝辞
 
-本資料集に含まれる内容を公開したアカウントに感謝する：
+この事例集に収録した映像を投稿したアカウントです。
 
-[@_3912657840](https://x.com/_3912657840), [@_lexers](https://x.com/_lexers), [@agi_aibusi](https://x.com/agi_aibusi), [@AI__TSUBAKI](https://x.com/AI__TSUBAKI), [@AibeginnerR8](https://x.com/AibeginnerR8), [@AIWarper](https://x.com/AIWarper), [@AiwithAmeliaa](https://x.com/AiwithAmeliaa), [@AiwithBloodline](https://x.com/AiwithBloodline), [@Aiwithkami](https://x.com/Aiwithkami), [@AIwithkhan](https://x.com/AIwithkhan), [@AlexM12jx](https://x.com/AlexM12jx), [@alifcoder](https://x.com/alifcoder), [@Alin_Reaper05](https://x.com/Alin_Reaper05), [@Bic_Revelation](https://x.com/Bic_Revelation), [@craftcapitallab](https://x.com/craftcapitallab), [@Dani__oros](https://x.com/Dani__oros), [@Diplomeme](https://x.com/Diplomeme), [@dylannknox](https://x.com/dylannknox), [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE), [@fabulatenebris](https://x.com/fabulatenebris), [@fAIkout](https://x.com/fAIkout), [@fatoomdes](https://x.com/fatoomdes), [@frameo_ai](https://x.com/frameo_ai), [@Gemalpha_88](https://x.com/Gemalpha_88), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@HBCoop_](https://x.com/HBCoop_), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Hope_Ai01](https://x.com/Hope_Ai01), [@iam_mian7](https://x.com/iam_mian7), [@IntLab0000](https://x.com/IntLab0000), [@itsPolloAI](https://x.com/itsPolloAI), [@jerrod_lew](https://x.com/jerrod_lew), [@jji1jj](https://x.com/jji1jj), [@leilamakes](https://x.com/leilamakes), [@lexx_aura](https://x.com/lexx_aura), [@Lianaalane](https://x.com/Lianaalane), [@liluocheng13](https://x.com/liluocheng13), [@Lisa__Rodin](https://x.com/Lisa__Rodin), [@magnific](https://x.com/magnific), [@MayorKingAI](https://x.com/MayorKingAI), [@MelinaVale14](https://x.com/MelinaVale14), [@minchoi](https://x.com/minchoi), [@minuitIA](https://x.com/minuitIA), [@mito_ai_la](https://x.com/mito_ai_la), [@MO_IAI](https://x.com/MO_IAI), [@Naonekozamurai](https://x.com/Naonekozamurai), [@nrqa__](https://x.com/nrqa__), [@NyaiiBubu](https://x.com/NyaiiBubu), [@ojiji2025](https://x.com/ojiji2025), [@onofumi_AI](https://x.com/onofumi_AI), [@OxBairan](https://x.com/OxBairan), [@ozansihay](https://x.com/ozansihay), [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132), [@plasm0](https://x.com/plasm0), [@PromptSin](https://x.com/PromptSin), [@roco_kn_roco](https://x.com/roco_kn_roco), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@SirGlavan_](https://x.com/SirGlavan_), [@sophiaparkerr_](https://x.com/sophiaparkerr_), [@soulful__ai](https://x.com/soulful__ai), [@Starjupi](https://x.com/Starjupi), [@Stevemnx3](https://x.com/Stevemnx3), [@tanabe_fragm](https://x.com/tanabe_fragm), [@techhalla](https://x.com/techhalla), [@TheRogueA1](https://x.com/TheRogueA1), [@torotoromoney](https://x.com/torotoromoney), [@tphuang](https://x.com/tphuang), [@umesh_ai](https://x.com/umesh_ai), [@WuxiaRocks](https://x.com/WuxiaRocks), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@YaseenK7212](https://x.com/YaseenK7212), [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc)
+[@adilinthewild](https://x.com/adilinthewild), [@IntLab0000](https://x.com/IntLab0000), [@madmadhere](https://x.com/madmadhere), [@akuai33](https://x.com/akuai33), [@neviannn](https://x.com/neviannn), [@axultan](https://x.com/axultan), [@sulfursz](https://x.com/sulfursz), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@studio_oneroom](https://x.com/studio_oneroom), [@TapNow_AI](https://x.com/TapNow_AI), [@anglina0514](https://x.com/anglina0514), [@magnific](https://x.com/magnific), [@roco_kn_roco](https://x.com/roco_kn_roco), [@0xOrionVega](https://x.com/0xOrionVega), [@hiromi_sound](https://x.com/hiromi_sound), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@ai_nove](https://x.com/ai_nove), [@LudovicCreator](https://x.com/LudovicCreator), [@liambraus](https://x.com/liambraus), [@ICO_AIvideo](https://x.com/ICO_AIvideo), [@AngryTomtweets](https://x.com/AngryTomtweets), [@ai_animer](https://x.com/ai_animer), [@Feeblemindx](https://x.com/Feeblemindx), [@yzr_koba](https://x.com/yzr_koba), [@kraqvoid](https://x.com/kraqvoid), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@poruru_ai](https://x.com/poruru_ai), [@boke_ai](https://x.com/boke_ai), [@liliacyber](https://x.com/liliacyber), [@starmexxx](https://x.com/starmexxx), [@hmmmmmm1458](https://x.com/hmmmmmm1458), [@jerrod_lew](https://x.com/jerrod_lew), [@glitter_11924](https://x.com/glitter_11924), [@azed_ai](https://x.com/azed_ai), [@GlitterPixely](https://x.com/GlitterPixely), [@simonecanciello](https://x.com/simonecanciello), [@aoki_tosh](https://x.com/aoki_tosh), [@nbykos](https://x.com/nbykos), [@eva_morgan_ai](https://x.com/eva_morgan_ai), [@forcemis](https://x.com/forcemis), [@mariwyul](https://x.com/mariwyul), [@minchoi](https://x.com/minchoi), [@keshiAIart](https://x.com/keshiAIart), [@BodySwapX](https://x.com/BodySwapX), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@CharaspowerAI](https://x.com/CharaspowerAI), [@BrookeMillerIA](https://x.com/BrookeMillerIA), [@DTcoporation](https://x.com/DTcoporation), [@pan_soramame_da](https://x.com/pan_soramame_da), [@felixsanzm](https://x.com/felixsanzm), [@zentalksai](https://x.com/zentalksai), [@MayorKingAI](https://x.com/MayorKingAI), [@urdeaintech](https://x.com/urdeaintech), [@tsukuyomi2021](https://x.com/tsukuyomi2021), [@PocketScreenAI](https://x.com/PocketScreenAI), [@punkuma_ai](https://x.com/punkuma_ai), [@benyuls](https://x.com/benyuls), [@0X_Vetra](https://x.com/0X_Vetra), [@jadeferrara_](https://x.com/jadeferrara_), [@kaido_xr](https://x.com/kaido_xr), [@marcusyul](https://x.com/marcusyul), [@karlarboledas](https://x.com/karlarboledas), [@nereasolenne](https://x.com/nereasolenne), [@bernirov](https://x.com/bernirov), [@awesome_visuals](https://x.com/awesome_visuals), [@cleosoleil](https://x.com/cleosoleil), [@fleyta88](https://x.com/fleyta88), [@alaiacode](https://x.com/alaiacode), [@bruceradley](https://x.com/bruceradley), [@NACHOS2D_](https://x.com/NACHOS2D_), [@neonnights11_11](https://x.com/neonnights11_11), [@nattcornelis](https://x.com/nattcornelis), [@yarakashiyama_](https://x.com/yarakashiyama_), [@HowThingsWork_](https://x.com/HowThingsWork_), [@vert_ink](https://x.com/vert_ink), [@MadMax_Series](https://x.com/MadMax_Series), [@Aygramm_](https://x.com/Aygramm_), [@ailker](https://x.com/ailker), [@masukarasulove](https://x.com/masukarasulove), [@Dani__oros](https://x.com/Dani__oros), [@YuchuanAiDir](https://x.com/YuchuanAiDir), [@Artsvisiongb](https://x.com/Artsvisiongb), [@tumayouzi2776](https://x.com/tumayouzi2776), [@0xInk_](https://x.com/0xInk_), [@YaseenK7212](https://x.com/YaseenK7212), [@suji_pop](https://x.com/suji_pop), [@shishirdotai](https://x.com/shishirdotai), [@lexx_aura](https://x.com/lexx_aura), [@andy_429z](https://x.com/andy_429z), [@Ryuki_Yano](https://x.com/Ryuki_Yano), [@saizarkzs](https://x.com/saizarkzs), [@GrandVisionsAI](https://x.com/GrandVisionsAI), [@FonBorri](https://x.com/FonBorri), [@n__deborah](https://x.com/n__deborah), [@nijokestu](https://x.com/nijokestu), [@kate_osita_](https://x.com/kate_osita_), [@lansenai](https://x.com/lansenai), [@00alpius](https://x.com/00alpius), [@kiuzyx](https://x.com/kiuzyx), [@WuxiaRocks](https://x.com/WuxiaRocks), [@TechieBySA](https://x.com/TechieBySA), [@RowanKloos](https://x.com/RowanKloos), [@ojiji2025](https://x.com/ojiji2025), [@DataChaz](https://x.com/DataChaz), [@nanyuan0412](https://x.com/nanyuan0412), [@TechTalkNAVI](https://x.com/TechTalkNAVI), [@hazemoriartyy](https://x.com/hazemoriartyy), [@HBCoop_](https://x.com/HBCoop_), [@Ryan_blake_ai](https://x.com/Ryan_blake_ai), [@_3912657840](https://x.com/_3912657840), [@whorange__](https://x.com/whorange__), [@plusxbt](https://x.com/plusxbt), [@SteticIA](https://x.com/SteticIA), [@dinggenius2202](https://x.com/dinggenius2202), [@AIWarper](https://x.com/AIWarper), [@Genzoh1](https://x.com/Genzoh1), [@soniacuts](https://x.com/soniacuts), [@Thiagorguez](https://x.com/Thiagorguez), [@wakawakkachan](https://x.com/wakawakkachan), [@morpphhhaw](https://x.com/morpphhhaw), [@naoyuki_okada](https://x.com/naoyuki_okada), [@wandermist](https://x.com/wandermist), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@nova_bugapuga](https://x.com/nova_bugapuga), [@yuliaisc](https://x.com/yuliaisc), [@Agonyframe](https://x.com/Agonyframe), [@SarcasticAnnabe](https://x.com/SarcasticAnnabe), [@maarcoofdezz](https://x.com/maarcoofdezz), [@tessmoro](https://x.com/tessmoro), [@NiphermeDave](https://x.com/NiphermeDave), [@xmliisu](https://x.com/xmliisu), [@opener_ai](https://x.com/opener_ai), [@koldo2k](https://x.com/koldo2k), [@Timeless_aiart](https://x.com/Timeless_aiart), [@HAL2400_AI](https://x.com/HAL2400_AI), [@maxescu](https://x.com/maxescu), [@ozansihay](https://x.com/ozansihay), [@Qzoomer1](https://x.com/Qzoomer1), [@0xRhinoX](https://x.com/0xRhinoX), [@vmontsur](https://x.com/vmontsur), [@ponzponz15](https://x.com/ponzponz15), [@mattknowsai](https://x.com/mattknowsai), [@TheKathAI](https://x.com/TheKathAI), [@gippp69](https://x.com/gippp69), [@dwlsdigital](https://x.com/dwlsdigital), [@jboogx_creative](https://x.com/jboogx_creative), [@luxaios](https://x.com/luxaios), [@beamnxw](https://x.com/beamnxw), [@N01ennn](https://x.com/N01ennn), [@HiromasaRanku](https://x.com/HiromasaRanku), [@xc5_](https://x.com/xc5_), [@aialecs](https://x.com/aialecs), [@999toba](https://x.com/999toba), [@naldzyul](https://x.com/naldzyul), [@RockzAiLab](https://x.com/RockzAiLab), [@birmeya](https://x.com/birmeya), [@alextalksai](https://x.com/alextalksai), [@bobaaa_ai](https://x.com/bobaaa_ai), [@deanwperkins](https://x.com/deanwperkins), [@gusmoliner](https://x.com/gusmoliner), [@charlenehtz](https://x.com/charlenehtz), [@chesny](https://x.com/chesny), [@0xAIlabs](https://x.com/0xAIlabs), [@kicknost](https://x.com/kicknost), [@Cranefomo](https://x.com/Cranefomo), [@sunra_ai](https://x.com/sunra_ai), [@insomnia_vip](https://x.com/insomnia_vip), [@tebasaki3D](https://x.com/tebasaki3D), [@aresotik](https://x.com/aresotik), [@itsshara_ai](https://x.com/itsshara_ai), [@Octoberry](https://x.com/Octoberry), [@Ovrento](https://x.com/Ovrento), [@steftranquillin](https://x.com/steftranquillin), [@Ryorugg](https://x.com/Ryorugg), [@TrishaCode](https://x.com/TrishaCode), [@gnzzalo_](https://x.com/gnzzalo_), [@angeldot_](https://x.com/angeldot_), [@heyfredds](https://x.com/heyfredds), [@growthjmz](https://x.com/growthjmz), [@dyfwsammy](https://x.com/dyfwsammy), [@zaynmcps](https://x.com/zaynmcps), [@jdmarten](https://x.com/jdmarten), [@usercris11111](https://x.com/usercris11111), [@nagin2ko](https://x.com/nagin2ko), [@fAIkout](https://x.com/fAIkout), [@alannnfx](https://x.com/alannnfx), [@viktorcarterr](https://x.com/viktorcarterr), [@Ayu_AI_0912](https://x.com/Ayu_AI_0912), [@zodchiii](https://x.com/zodchiii), [@0xWast3](https://x.com/0xWast3), [@exploraX_](https://x.com/exploraX_), [@niulaibaola](https://x.com/niulaibaola), [@The_3spy_Studio](https://x.com/The_3spy_Studio), [@patrickassale](https://x.com/patrickassale), [@Diptish09](https://x.com/Diptish09), [@ivnways](https://x.com/ivnways), [@musisemot](https://x.com/musisemot), [@dee_naliaks](https://x.com/dee_naliaks), [@FellMentKE](https://x.com/FellMentKE), [@Sofey_AI](https://x.com/Sofey_AI), [@monokern](https://x.com/monokern), [@OchoaLabs](https://x.com/OchoaLabs), [@Kling_ai](https://x.com/Kling_ai), [@chrishardman](https://x.com/chrishardman), [@jessicaonweb](https://x.com/jessicaonweb), [@DerwinPrieto](https://x.com/DerwinPrieto), [@averix_official](https://x.com/averix_official), [@os_orabi](https://x.com/os_orabi), [@gelorria](https://x.com/gelorria), [@cosmicpaletteai](https://x.com/cosmicpaletteai), [@maddieworks](https://x.com/maddieworks), [@Cia0_exe](https://x.com/Cia0_exe), [@AIFrontliner](https://x.com/AIFrontliner), [@techhalla](https://x.com/techhalla), [@AIBuzzNews](https://x.com/AIBuzzNews), [@wtry1102](https://x.com/wtry1102), [@maxjean__](https://x.com/maxjean__), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@plasm0](https://x.com/plasm0), [@qavhel](https://x.com/qavhel), [@thewahkeen](https://x.com/thewahkeen), [@nrqa__](https://x.com/nrqa__), [@xIrissy](https://x.com/xIrissy), [@wiliam_web3](https://x.com/wiliam_web3), [@aytyen](https://x.com/aytyen), [@bozurik](https://x.com/bozurik), [@Omaofweb3](https://x.com/Omaofweb3), [@Xmbluee](https://x.com/Xmbluee), [@maxxmalist](https://x.com/maxxmalist), [@finnardley](https://x.com/finnardley), [@CuiMao](https://x.com/CuiMao), [@mi7_crypto](https://x.com/mi7_crypto), [@0xbisc](https://x.com/0xbisc), [@yuuuki_ai](https://x.com/yuuuki_ai), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@onofumi_AI](https://x.com/onofumi_AI), [@Saccc_c](https://x.com/Saccc_c), [@yachimat_manga](https://x.com/yachimat_manga), [@Arminn_Ai](https://x.com/Arminn_Ai), [@HeyGenMCP](https://x.com/HeyGenMCP), [@knightama](https://x.com/knightama)
 
-第三者の動画、画像、Prompt は各権利者の権利に従います。編集文章と構造は [CC BY 4.0](LICENSE) で提供しますが、第三者素材を再許諾するものではありません。署名、権利、転載の訂正は [Issue](https://github.com/cheercheung/awesome-kling-4-usecases/issues) で連絡できます。[媒体方針](docs/media-policy.md)と[貢献案内](CONTRIBUTING.md)も参照してください。
+*動画の投稿者と元の制作者が異なる場合があります。クレジットの誤りにお気づきの際はお知らせください。*
+
+第三者の動画、画像、プロンプトの権利は各権利者に帰属します。編集部が執筆した解説文には次のライセンスが適用されます。 [CC BY 4.0](LICENSE)
+
+[事例の提案・修正の依頼](CONTRIBUTING.md)

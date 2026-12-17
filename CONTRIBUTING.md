@@ -1,19 +1,17 @@
-# Contributing
+# Contributing to Kling 4.5 Use Cases
 
-Submit a concrete public Kling 4 workflow, demonstration, evaluation, integration, benchmark or practical limitation through an issue or pull request.
+## Suggest a case
 
-Include the original source URL, posting account, source date, a short title, what a reader can inspect or reproduce, and the media or methodological evidence. Disclose platform sponsorship, reused footage, comparison settings and any uncertainty that affects interpretation. Claims about price, generation length or performance need their own evidence.
+Open a case suggestion in Issues. Include the original public post, posting account, date and one observation readers can check in the clip. Describe where Kling 4.5 was used and identify other models, references or editing steps. Check the post and the creator’s profile for restrictions on reuse. Note any sponsorship and include evidence of permission where needed.
 
-Only include a generation Prompt when its exact text is public or supplied with permission. Link author replies and image transcriptions to their original source. Do not reconstruct instructions from an output. A workflow explanation and a generation Prompt are different artifacts.
+If the author shared an instruction, link its exact wording and say which tool received it. Leave it out when the only evidence is a caption or the finished video. See [what qualifies](docs/collection-scope.md).
 
-Before submitting a case change:
+## Corrections and rights
 
-- Follow the stable case format in [maintenance](docs/maintenance.md)
-- Update the English README, case data, CSV and source index together
-- Synchronize all ten translations, preserving identifiers, media, source URLs and exact Prompt/code blocks
-- Use R2-hosted posters linked to R2-hosted videos, with accurate input/output labels
-- Run `python3 scripts/verify_repo.py` and `git diff --check`
+Choose the correction or rights form in Issues. Give the edition, case number, page or media URL and the requested correction or removal. Link public evidence of the source where possible. Please keep private documents, contact details and credentials out of public reports.
 
-Editorial contributions use CC BY 4.0. Contributing a link or reproduction does not transfer ownership of third-party media or prompts. For corrections, rights concerns or removal requests, open an issue with the affected source and case number; no new generation is required.
+## Pull requests
 
-API installers, npm packages and runnable model API examples belong in separate repositories. This repository may link to a verified adjacent surface, but does not maintain that surface's release state.
+Follow the [maintenance guide](docs/maintenance.md). Keep the case, source exports, translated editions and links in sync. Use Python 3.10 or later to run `python3 scripts/verify_repo.py`. Check `git diff --check` and inspect the changed pages on desktop and mobile before submitting.
+
+Respect the [media policy](docs/media-policy.md) and [community conduct guidelines](CODE_OF_CONDUCT.md).

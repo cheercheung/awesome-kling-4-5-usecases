@@ -1,7 +1,9 @@
 # Security
 
-This is a static content repository. Do not put API keys, credentials or personal information in issues, pull requests, prompts or committed files. The project does not ask visitors to run a Kling installer or submit generation credentials.
+This collection consists of static pages and links to external media. Viewing a case requires no installation. Keep passwords, tokens and personal information out of issues, submissions, screenshots and source files.
 
-If you discover a leaked credential in repository history, use the repository's private GitHub vulnerability reporting feature when available. Otherwise open an issue describing the affected path and commit without repeating the secret. Credential owners should revoke exposed credentials through their provider.
+## Reporting a problem
 
-Third-party source and playback links are external resources. Report a changed or malicious destination with its affected case number and URL.
+Use GitHub’s private vulnerability reporting option when available. If an external link changes or becomes harmful, report the affected page and case number. For an exposed credential, tell its owner privately where it appeared so they can revoke it. Never repeat the credential in a public report.
+
+Use [the correction process](CONTRIBUTING.md#corrections-and-rights) for attribution or rights requests.

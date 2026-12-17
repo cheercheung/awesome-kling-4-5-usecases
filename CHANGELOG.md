@@ -1,17 +1,9 @@
 # Change log
 
-## Case update — 2026-10-18
+## 2026-12-17
 
-- Added ten cases across workflows, advertising, storytelling, action, game concepts, animation, worlds and comparisons
-- Added four exact creator-published Prompts, including two recovered from author replies
-- Synchronized all 11 READMEs, source records, captured engagement, CSV and media
-- Collection now contains 93 cases, 15 Prompts across 14 cases and 97 case visuals
+The Kling 4.5 Preview edition brings together 306 cases from 307 public posts by 242 accounts. Browse eight categories in 11 languages, then open a preview to see the full clip and notes. The collection includes 24 model comparisons and five original instruction excerpts.
 
-## Initial collection — 2026-10-17
+Each case has its own page. The [source index](data/use-cases.md), [CSV](data/use-cases.csv) and [JSON](data/use-cases.json) use the same numbers as the gallery.
 
-- Curated 83 source-backed video cases from 87 reviewed material groups
-- Preserved 11 exact public Prompts across ten cases, including author-reply image transcriptions
-- Added captured engagement and source relationships in JSON and sortable CSV
-- Hosted 83 playback videos, 83 posters and four author-reply images on R2
-
-This date identifies the collection snapshot. Publication is established by GitHub commit and release history, not this entry alone.
+The earlier edition remains in Git history. Case numbers start at 1 for this edition. Cite the edition or the post link along with the number.

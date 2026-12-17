@@ -1,7 +1,9 @@
 # Case updates
 
-## 2026-10-18
+## 2026-12-17
 
-Added Cases 84–93 from the reviewed October 17–18 source window, with four exact public Prompts. Existing case numbers and source Prompt text remain stable. All 11 language versions, curated JSON/CSV and source index are synchronized. The collection contains 93 cases, 15 Prompts across 14 cases and 97 case visuals.
+Added the complete Kling 4.5 Preview selection in English, Spanish, Portuguese, Japanese, Korean, German, French, Turkish, Traditional Chinese, Simplified Chinese and Russian.
 
-New cases cover a Flash corridor fight, brunch UGC, kitchen dialogue, fantasy transitions, a Remotion storyboard workflow, two stylized animations, LEGO-style racing, cycling and a Standard/Flash reference comparison.
+The 306 entries include 24 comparisons. They link 307 source posts, 319 full videos, 319 clickable posters and three additional images. Each entry has its own animated preview. Five entries quote the creator’s original instructions.
+
+See [collection scope](collection-scope.md) for inclusion criteria and the [change log](../CHANGELOG.md) for edition history.

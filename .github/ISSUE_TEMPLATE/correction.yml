@@ -5,13 +5,13 @@ body:
   - type: input
     id: case
     attributes:
-      label: Case number or affected URL
+      label: Edition and case number or affected URL
     validations:
       required: true
   - type: textarea
     id: request
     attributes:
       label: Requested correction
-      description: Explain the issue and provide supporting public evidence; do not include private information or credentials
+      description: Explain the issue and provide supporting public evidence. Do not include private information or credentials
     validations:
       required: true

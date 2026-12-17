@@ -1,25 +1,17 @@
-# Collection scope
+# What the collection covers
 
-## Source windows
+The starting set contained 493 public X posts with media and at least 21 likes when collected. It covers posts dated from 13 December 2026 at 16:00 UTC through 15 December 2026 at 01:47 UTC. Searches included English and Chinese name variants. The collection reflects the available snapshot. Popularity changes over time and the sample cannot measure model performance.
 
-| Batch | Start (UTC) | End (UTC) | Accepted posts |
-|---|---|---|---:|
-| Initial collection | 2026-10-15 16:00:00 | 2026-10-16 13:44:21 | 114 |
-| Follow-up collection | 2026-10-16 14:00:00 | 2026-10-17 06:35:02 | 56 |
-| October 18 update | 2026-10-17 06:35:02 | 2026-10-18 10:02:55 | 84 |
+## How a case qualifies
 
-Search variants included `"kling 4"`, `"kling 4.0"`, `kling4`, `"可灵4"` and `"可灵 4"`. Posts needed more than 20 likes and media attached to the post itself; replies could qualify. Each incremental search was capped at 300 posts. The first and second windows leave a 15-minute, 39-second gap. Search coverage is bounded to these queries and windows.
+A post must identify Kling 4.5, show a relevant result or workflow, have a traceable account and date, and provide usable media. We check the scene, compare repeated clips and keep a single example of each distinct result or experiment. We leave out material with unclear attribution, download restrictions, inaccessible posts or attachments or unresolved reuse concerns.
 
-The October 18 search returned 94 eligible media posts before semantic review. Ten unrelated posts, event recaps or posts without an actual current-model case were excluded. The remaining 84 video posts were reviewed and deduplicated against the earlier collection.
+A second post can complete one experiment. [Case 273](../usecases/273-rough-lines-at-two-resolutions.md) pairs two rendering choices from one artist. The page links both originals.
 
-## Case selection
+## How to read the evidence
 
-The cumulative private research inventory contains 254 posts and 140 material groups. The October 18 recurring update adds ten selected cases to the earlier 83, for **93 public cases**. Other new groups remain in the research inventory. Four general introduction or promotion montages remain excluded from the public case gallery.
+The 24 cross-model comparisons count once each. Eight report some shared input. The remaining 16 lack confirmation of matching inputs. Check the notes for the placement of each model and for changes to audio, editing or references. These clips cannot establish a ranking.
 
-Public case numbers are stable. Cases appear by category, then public case number, while source group identifiers remain separate. Repeated distribution of an existing scene adds source relationships rather than another public case.
+The five exact instructions comprise a direct video prompt, a camera and sound example, and three workflow requests. Some instructions are addressed to another tool in a multi-step process. Each detail page explains the role of the quoted text. The other entries record what the author reported and what a viewer can inspect.
 
-## Prompt and metric evidence
-
-The public collection contains **15 exact public Prompt spans across 14 cases**: four from root-post text, nine from author-reply text and two transcribed from author-reply images. Prompt text is preserved as published. Additional prompts for other outputs remain in the private research inventory.
-
-The October 18 update refreshed engagement for 168 of the earlier 170 posts. Two unavailable API records retain their preceding values and timestamps. New-post engagement comes from its collection snapshot. Each public source record retains its metric capture timestamp.
+See the [source index](../data/use-cases.md) for all case links and dates.

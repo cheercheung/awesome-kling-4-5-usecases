@@ -1,1643 +1,229 @@
 <div align="center">
 
-# Kling 4 Use Cases
+# Kling 4.5 應用案例
 
-<a href="https://evolink.ai/kling-4?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/images/en.png" alt="Kling 4 使用案例" width="760"></a>
+<a href="https://evolink.ai/kling-4-5-preview?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png" alt="Kling 4.5 應用案例 · 沿海列車上空的鯨魚" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![在瀏覽器開啟](https://img.shields.io/badge/%E5%9C%A8%E7%80%8F%E8%A6%BD%E5%99%A8%E9%96%8B%E5%95%9F-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-## 🍌 簡介
+## 🎥 簡介
 
-**透過公開影片、創作者工作流和已公開提示詞，瞭解 Kling 4 / 4.0 的具體用法** 本倉庫幫助影片創作者、開發者和模型評測者挑選值得觀察或測試的場景，每個案例都連結原帖與發帖賬號
+**這裡收錄了 242 個帳號分享的 306 則 Kling 4.5 Preview 應用案例。** 點選 GIF 即可觀看完整影片並閱讀賞析。點選標題可前往原始貼文，點選使用者名稱則可查看分享影片的帳號。
 
-## 📊 概覽
+## 📊 案例總覽
 
-**93 個精選案例 · 14 個案例包含 15 組公開 Prompt · 8 個分類**
+- 共收錄 8 類、319 支影片，涵蓋分鏡稿轉動畫、運鏡和對話場景等主題。
+- 24 則模型比較案例中，有 8 則提到兩版共用的輸入條件，另外 16 則未說明兩版的輸入條件是否相同。
+- 另收錄 5 段創作者的指令原文，包括 1 段直接用來生成影片的提示詞、1 段運鏡指示及 3 段製作流程指令。
 
+> [!NOTE]
+> 影片呈現的是成品。若想了解還用了哪些工具、做過什麼剪輯，或測試條件有何差異，請參閱各則解說。
+
+<a id="quick-start"></a>
+## ⚡ 快速開始
+
+1. [看鯨魚從雲中小鎮上方升起](usecases/zh-TW/201-a-whale-above-a-town-in-the-clouds.md) · 拿屋頂當比例尺，對照動畫和漫畫裡鯨魚的大小。
+2. [閱讀拉麵攤的提示詞](usecases/zh-TW/046-a-cat-serves-ramen-in-the-rain.md) · 從文字對照影片，看看貓咪怎麼把麵端給客人。
+3. [比較兩種解析度下的線條](usecases/zh-TW/273-rough-lines-at-two-resolutions.md) · 對照直接輸出的 1080p 影片和用 Topaz 放大的 480p 試片，留意頭髮與耳朵周圍的線條細節。
+
+[瀏覽出處索引](data/use-cases.md) · [下載 CSV 檔](data/use-cases.csv)
+
+<a id="menu"></a>
 ## 📑 目錄
 
-| 分類 | 案例數 |
-|---|---|
-| [🛠️ 工作流與參考資料](#category-workflow) | 5 |
-| [📦 廣告與產品故事](#category-ads) | 6 |
-| [🎬 角色與敘事](#category-story) | 23 |
-| [⚔️ 動作與身體互動](#category-action) | 17 |
-| [🎮 遊戲與載具概念](#category-game) | 11 |
-| [🎨 動畫與風格化角色](#category-animation) | 13 |
-| [🌍 世界場景與生物](#category-world) | 11 |
-| [🔬 對比與評測](#category-evaluation) | 7 |
+- [🛠️ 工作流與參考資料](#category-workflow) (32)
+- [📦 廣告與產品故事](#category-ads) (13)
+- [🎬 角色與敘事](#category-story) (46)
+- [⚔️ 動作與身體互動](#category-action) (52)
+- [🎮 遊戲與載具概念](#category-game) (4)
+- [🎨 動畫與風格化角色](#category-animation) (88)
+- [🌍 世界場景與生物](#category-world) (36)
+- [🔬 對比與評測](#category-evaluation) (35)
+- [相關儲存庫](#related-repositories)
+- [快速開始](#quick-start)
+- [致謝](#acknowledge)
 
 <a id="category-workflow"></a>
+
 ## 🛠️ 工作流與參考資料
 
-<a id="case-1"></a>
-### 案例 1: [科幻場景中的角色與環境參考](https://x.com/_lexers/status/2111014728160235719) (作者 [@_lexers](https://x.com/_lexers))
-
-**觀察獨立角色表和環境表如何與長篇影片創作要求並列呈現**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/video-c7f71e602146.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/poster-c7f71e602146.jpg" alt="科幻場景中的角色與環境參考" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-2"></a>
-### 案例 2: [從 Agent 分鏡到動畫片段](https://x.com/z933TfmXkaISSVc/status/2111002792102158714) (作者 [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc))
-
-**將作者的劇本、分鏡、Prompt 串聯方式用於短動畫的前期規劃**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/video-a0d7f303f6cf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/poster-a0d7f303f6cf.jpg" alt="從 Agent 分鏡到動畫片段" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-3"></a>
-### 案例 3: [宏大奇幻場景的參考圖表](https://x.com/dylannknox/status/2110984061569421429) (作者 [@dylannknox](https://x.com/dylannknox))
-
-**觀察角色表、環境表與長篇場景要求之間的對應關係**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/video-225fcfcd6ec2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/poster-225fcfcd6ec2.jpg" alt="宏大奇幻場景的參考圖表" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-4"></a>
-### 案例 4: [手機聊天介面中的影片任務](https://x.com/agi_aibusi/status/2110941943006118201) (作者 [@agi_aibusi](https://x.com/agi_aibusi))
-
-**參考透過手機聊天建立和追蹤影片任務的工作流程**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/video-fbf3abad9feb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/poster-fbf3abad9feb.jpg" alt="手機聊天介面中的影片任務" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-88"></a>
-### 案例 88: [從 Remotion 動態分鏡到滑板鏡頭](https://x.com/Naonekozamurai/status/2111645944651633120) (作者 [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**對照 Remotion 動態分鏡與滑板成片，研究鏡頭和動作引導**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/video-1aa8c4dd2bf1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/poster-1aa8c4dd2bf1.jpg" alt="從 Remotion 動態分鏡到滑板鏡頭" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-1"></a><a href="usecases/zh-TW/001-a-masked-fight-above-its-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fad3d2bba1f8fbab0b37.gif" alt="漫畫分格上方的蒙面對決" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132317680632009024"><div><b>漫畫分格上方的蒙面對決</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/zh-TW/001-a-masked-fight-above-its-manga-panels.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-2"></a><a href="usecases/zh-TW/002-two-spiral-films-and-a-storyboard.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0b91da6ae5b8e565a120.gif" alt="兩支螺旋短片與分鏡稿" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132209683473784872"><div><b>兩支螺旋短片與分鏡稿</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/zh-TW/002-two-spiral-films-and-a-storyboard.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-3"></a><a href="usecases/zh-TW/003-a-dancer-fights-her-reflection.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6a3c2148b1591922164d.gif" alt="舞者對上鏡中的自己" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132277503318462803"><div><b>舞者對上鏡中的自己</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/zh-TW/003-a-dancer-fights-her-reflection.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-4"></a><a href="usecases/zh-TW/004-following-a-red-cape-across-a-field.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d29d0f3fbcdae386e634.gif" alt="追著紅披風穿越原野" width="100%"></a><br><a href="https://x.com/akuai33/status/2132287774858555826"><div><b>追著紅披風穿越原野</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/zh-TW/004-following-a-red-cape-across-a-field.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-5"></a><a href="usecases/zh-TW/005-a-store-window-shatters-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2838b6b3c6359af87e96.gif" alt="雨中碎裂的櫥窗" width="100%"></a><br><a href="https://x.com/neviannn/status/2132558285769150746"><div><b>雨中碎裂的櫥窗</b></div></a><a href="https://x.com/neviannn"><div><sub>@neviannn</sub></div></a><a href="usecases/zh-TW/005-a-store-window-shatters-in-the-rain.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-6"></a><a href="usecases/zh-TW/006-water-magic-meets-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c1b58dde8b6bcbcb04c.gif" alt="水魔法碰上光魔法" width="100%"></a><br><a href="https://x.com/axultan/status/2132538020817711615"><div><b>水魔法碰上光魔法</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/zh-TW/006-water-magic-meets-light.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-7"></a><a href="usecases/zh-TW/007-three-cues-for-animating-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4bfdd3136c24110a4d8.gif" alt="三句指令讓漫畫動起來" width="100%"></a><br><a href="https://x.com/sulfursz/status/2132538983020409120"><div><b>三句指令讓漫畫動起來</b></div></a><a href="https://x.com/sulfursz"><div><sub>@sulfursz</sub></div></a><a href="usecases/zh-TW/007-three-cues-for-animating-manga.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-8"></a><a href="usecases/zh-TW/008-aerial-action-planned-with-gemini.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba1a7b9ec0c00427d6e7.gif" alt="用 Gemini 構思空中動作戲" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132279412309848560"><div><b>用 Gemini 構思空中動作戲</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/zh-TW/008-aerial-action-planned-with-gemini.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-9"></a><a href="usecases/zh-TW/009-optical-camouflage-from-text.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3b707d78b18f216fa9b1.gif" alt="純文字生成光學迷彩" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132265824295756112"><div><b>純文字生成光學迷彩</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/zh-TW/009-optical-camouflage-from-text.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-10"></a><a href="usecases/zh-TW/010-a-tree-through-the-seasons.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fb7a107d083f9bfd4bc1.gif" alt="一棵樹的四季" width="100%"></a><br><a href="https://x.com/TapNow_AI/status/2132502138848780772"><div><b>一棵樹的四季</b></div></a><a href="https://x.com/TapNow_AI"><div><sub>@TapNow_AI</sub></div></a><a href="usecases/zh-TW/010-a-tree-through-the-seasons.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-11"></a><a href="usecases/zh-TW/011-a-dancer-in-yellow-crosses-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2398aae7f934ad9039ab.gif" alt="黃衣舞者穿越雪地" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132512632410431659"><div><b>黃衣舞者穿越雪地</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/zh-TW/011-a-dancer-in-yellow-crosses-the-snow.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-12"></a><a href="usecases/zh-TW/012-a-forest-encounter-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/be40fd38f19e3cbe8dac.gif" alt="一張圖展開森林奇遇" width="100%"></a><br><a href="https://x.com/anglina0514/status/2132398739734356076"><div><b>一張圖展開森林奇遇</b></div></a><a href="https://x.com/anglina0514"><div><sub>@anglina0514</sub></div></a><a href="usecases/zh-TW/012-a-forest-encounter-from-one-picture.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-13"></a><a href="usecases/zh-TW/013-choosing-a-draft-in-magnific.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ddb552e174f43da4265.gif" alt="在 Magnific 挑選試片" width="100%"></a><br><a href="https://x.com/magnific/status/2132491816297705787"><div><b>在 Magnific 挑選試片</b></div></a><a href="https://x.com/magnific"><div><sub>@magnific</sub></div></a><a href="usecases/zh-TW/013-choosing-a-draft-in-magnific.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-14"></a><a href="usecases/zh-TW/014-a-forest-chase-with-niji.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c814f4ed172ef72c126b.gif" alt="用 Niji 描繪林間追逐" width="100%"></a><br><a href="https://x.com/roco_kn_roco/status/2132427881653408047"><div><b>用 Niji 描繪林間追逐</b></div></a><a href="https://x.com/roco_kn_roco"><div><sub>@roco_kn_roco</sub></div></a><a href="usecases/zh-TW/014-a-forest-chase-with-niji.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-15"></a><a href="usecases/zh-TW/015-a-rusted-robot-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4e1883393d003c621385.gif" alt="從一張圖走來的生鏽機器人" width="100%"></a><br><a href="https://x.com/0xOrionVega/status/2132512990993797475"><div><b>從一張圖走來的生鏽機器人</b></div></a><a href="https://x.com/0xOrionVega"><div><sub>@0xOrionVega</sub></div></a><a href="usecases/zh-TW/015-a-rusted-robot-from-one-picture.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-16"></a><a href="usecases/zh-TW/016-fitting-a-longer-script-into-thirty-seconds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8d4658b3291e52430ce8.gif" alt="把長劇本放進 30 秒" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132474192562094302"><div><b>把長劇本放進 30 秒</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/zh-TW/016-fitting-a-longer-script-into-thirty-seconds.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-17"></a><a href="usecases/zh-TW/017-joining-two-takes-from-one-image.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d5b0072ca599dc335bd5.gif" alt="同一張圖生成兩段表演再接起來" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132492359388811564"><div><b>同一張圖生成兩段表演再接起來</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/zh-TW/017-joining-two-takes-from-one-image.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-18"></a><a href="usecases/zh-TW/018-a-line-up-becomes-a-concert.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5e1b42be310edbd36718.gif" alt="從排排站到登台開唱" width="100%"></a><br><a href="https://x.com/ai_nove/status/2132534393541697935"><div><b>從排排站到登台開唱</b></div></a><a href="https://x.com/ai_nove"><div><sub>@ai_nove</sub></div></a><a href="usecases/zh-TW/018-a-line-up-becomes-a-concert.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-19"></a><a href="usecases/zh-TW/019-nineteen-cuts-in-a-rainy-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/904b8b697e93c026584a.gif" alt="雨巷裡的 19 個鏡頭" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132407828711198944"><div><b>雨巷裡的 19 個鏡頭</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/zh-TW/019-nineteen-cuts-in-a-rainy-alley.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-20"></a><a href="usecases/zh-TW/020-from-a-vertical-manga-page-to-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/afb6b4f18534dcb3a44b.gif" alt="從直式漫畫到一場決鬥" width="100%"></a><br><a href="https://x.com/liambraus/status/2132549749832376572"><div><b>從直式漫畫到一場決鬥</b></div></a><a href="https://x.com/liambraus"><div><sub>@liambraus</sub></div></a><a href="usecases/zh-TW/020-from-a-vertical-manga-page-to-a-duel.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-21"></a><a href="usecases/zh-TW/021-two-stories-share-one-screen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc4a4bbbbb7e5b4cbfe7.gif" alt="同一個畫面裡的兩段故事" width="100%"></a><br><a href="https://x.com/ICO_AIvideo/status/2132500078338416964"><div><b>同一個畫面裡的兩段故事</b></div></a><a href="https://x.com/ICO_AIvideo"><div><sub>@ICO_AIvideo</sub></div></a><a href="usecases/zh-TW/021-two-stories-share-one-screen.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-22"></a><a href="usecases/zh-TW/022-five-camera-studies-from-one-post.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6ff11476d2abe7bfe362.gif" alt="一則貼文裡的五種運鏡練習" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132495663686623509"><div><b>一則貼文裡的五種運鏡練習</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/zh-TW/022-five-camera-studies-from-one-post.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-23"></a><a href="usecases/zh-TW/023-a-cast-between-two-keyframes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f6c17b7f8e13c82d601e.gif" alt="兩個關鍵影格之間的群像" width="100%"></a><br><a href="https://x.com/ai_animer/status/2132337785923346558"><div><b>兩個關鍵影格之間的群像</b></div></a><a href="https://x.com/ai_animer"><div><sub>@ai_animer</sub></div></a><a href="usecases/zh-TW/023-a-cast-between-two-keyframes.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-24"></a><a href="usecases/zh-TW/024-a-dark-portal-opens-above-the-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2ff96b79d48e2b95a8fe.gif" alt="冰面上方開啟的黑暗傳送門" width="100%"></a><br><a href="https://x.com/Feeblemindx/status/2132604783869751787"><div><b>冰面上方開啟的黑暗傳送門</b></div></a><a href="https://x.com/Feeblemindx"><div><sub>@Feeblemindx</sub></div></a><a href="usecases/zh-TW/024-a-dark-portal-opens-above-the-ice.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-25"></a><a href="usecases/zh-TW/025-high-speed-with-a-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/db3a1aadb1f9e3da5b1b.gif" alt="配樂襯托的極速動作" width="100%"></a><br><a href="https://x.com/yzr_koba/status/2132611600582611400"><div><b>配樂襯托的極速動作</b></div></a><a href="https://x.com/yzr_koba"><div><sub>@yzr_koba</sub></div></a><a href="usecases/zh-TW/025-high-speed-with-a-score.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-26"></a><a href="usecases/zh-TW/026-a-phone-diary-in-twenty-eight-cuts.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/08c2146137b0ee79d525.gif" alt="28 個鏡頭的手機日記" width="100%"></a><br><a href="https://x.com/kraqvoid/status/2132370002468544934"><div><b>28 個鏡頭的手機日記</b></div></a><a href="https://x.com/kraqvoid"><div><sub>@kraqvoid</sub></div></a><a href="usecases/zh-TW/026-a-phone-diary-in-twenty-eight-cuts.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-27"></a><a href="usecases/zh-TW/027-retiming-a-fight-by-dropping-frames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0a4126e88eb5f5cf5350.gif" alt="抽掉影格調整打鬥節奏" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2132604046116630758"><div><b>抽掉影格調整打鬥節奏</b></div></a><a href="https://x.com/MiraMusic_AI"><div><sub>@MiraMusic_AI</sub></div></a><a href="usecases/zh-TW/027-retiming-a-fight-by-dropping-frames.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-28"></a><a href="usecases/zh-TW/028-a-mech-dives-from-towers-into-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8519802d1f4c9e6ade7a.gif" alt="機甲從高樓間俯衝入海" width="100%"></a><br><a href="https://x.com/poruru_ai/status/2132518498081657014"><div><b>機甲從高樓間俯衝入海</b></div></a><a href="https://x.com/poruru_ai"><div><sub>@poruru_ai</sub></div></a><a href="usecases/zh-TW/028-a-mech-dives-from-towers-into-the-sea.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-29"></a><a href="usecases/zh-TW/029-adding-sound-with-seed-audio.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2805d25cab2b79dffb31.gif" alt="用 Seed Audio 加入聲音" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132447785152917518"><div><b>用 Seed Audio 加入聲音</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/zh-TW/029-adding-sound-with-seed-audio.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-30"></a><a href="usecases/zh-TW/030-music-for-a-noh-stage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a36a286143a442f8096.gif" alt="能劇舞台上的配樂" width="100%"></a><br><a href="https://x.com/liliacyber/status/2132587603056804345"><div><b>能劇舞台上的配樂</b></div></a><a href="https://x.com/liliacyber"><div><sub>@liliacyber</sub></div></a><a href="usecases/zh-TW/030-music-for-a-noh-stage.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-31"></a><a href="usecases/zh-TW/031-a-profile-picture-enters-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/14351c98c2e56e179316.gif" alt="大頭貼主角闖進追逐戲" width="100%"></a><br><a href="https://x.com/starmexxx/status/2132573230858719489"><div><b>大頭貼主角闖進追逐戲</b></div></a><a href="https://x.com/starmexxx"><div><sub>@starmexxx</sub></div></a><a href="usecases/zh-TW/031-a-profile-picture-enters-a-chase.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-32"></a><a href="usecases/zh-TW/032-an-underwater-twist-from-one-korean-instruction.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0ed197b4c82f319ed56.gif" alt="一句韓文指令帶出水下反轉" width="100%"></a><br><a href="https://x.com/hmmmmmm1458/status/2132552222168990097"><div><b>一句韓文指令帶出水下反轉</b></div></a><a href="https://x.com/hmmmmmm1458"><div><sub>@hmmmmmm1458</sub></div></a><a href="usecases/zh-TW/032-an-underwater-twist-from-one-korean-instruction.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-ads"></a>
+
 ## 📦 廣告與產品故事
 
-<a id="case-5"></a>
-### 案例 5: [起亞 SUV 的森林公路廣告](https://x.com/Diplomeme/status/2110947179057811727) (作者 [@Diplomeme](https://x.com/Diplomeme))
-
-**用公開的十五鏡分鏡，規劃三十秒廣告中的車輛連續性**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/video-cf1e54b34518.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/poster-cf1e54b34518.jpg" alt="起亞 SUV 的森林公路廣告" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/Diplomeme/status/2110947179057811727)
-
-```
-High-octane, hyper-realistic automotive commercial for the Kia Seltos, shot with the visual intensity of a Christopher Nolan-style cinematic production using actual 70mm IMAX cameras. Fast-paced multi-shot editing with quick, cinematic cuts timed at exactly one shot every 2 seconds across a complete 30-second timeline. The champagne-gold Kia Seltos, matching the exact vehicle design in the provided reference images, charges through a dense forest road surrounded by towering trees and dappled sunlight. High-contrast Nolan-esque color grading with deep shadows, cold teals, warm champagne-gold reflections, and bright highlights. Sunlight pierces through the forest canopy, reflecting across the sculpted bodywork, signature vertical LED daytime running lights, black front grille, muscular wheel arches, and distinctive rear light bar. Rapid sequence of intense cuts:•Shot 1 (0-2s): Ground-level cinematic establishing shot of an empty winding forest road, towering trees casting deep shadows as sunlight breaks through the canopy. The distant engine note of the approaching Kia Seltos builds tension.•Shot 2 (2-4s): Low eye-level tracking shot of the champagne-gold Kia Seltos emerging between the trees, accelerating along the forest road and revealing its bold front grille, distinctive vertical LED lighting signature, and commanding SUV stance.•Shot 3 (4-6s): Tight, detailed close-up of the front fascia, Kia emblem, illuminated LED daytime running lights, glossy black grille elements, and champagne-gold paint reflecting the passing forest.•Shot 4 (6-8s): Dramatic low-angle tracking shot moving alongside the front wheel as the alloy spokes spin rapidly, tires maintain realistic contact with the asphalt, and the SUV’s sculpted bodywork catches streaks of sunlight.•Shot 5 (8-10s): Fast lateral tracking shot revealing the complete side profile, muscular wheel arches, black lower-body cladding, door contours, windows, roofline, and metallic champagne-gold finish as the Kia Seltos sweeps through the forest.•Shot 6 (10-12s): Low-angle handheld-style camera whip-pan from the road surface to the SUV’s front three-quarter profile as it exits a sweeping bend, with realistic suspension movement, controlled body roll, and natural background motion blur.•Shot 7 (12-14s): Extreme close-up of sunlight traveling across the sculpted hood, Kia emblem, sharp body creases, and vertical LED lights, emphasizing precise automotive design and premium paint reflections.•Shot 8 (14-16s): Rear three-quarter tracking shot following the Kia Seltos through the forest, showcasing the distinctive rear light bar, angular vertical taillights, rear spoiler, sculpted tailgate, and authentic model badging.•Shot 9 (16-18s): Dynamic wheel-height tracking shot as the SUV drives across alternating patches of sunlight and shadow, capturing realistic tire rotation, subtle road texture, reflections along the lower doors, and the movement of the suspension over natural road undulations.•Shot 10 (18-20s): High-angle wide shot of the Kia Seltos commanding a sweeping forest road, surrounded by towering trees and atmospheric shafts of sunlight, with the winding asphalt leading the eye toward the moving SUV.•Shot 11 (20-22s): Fast front-facing tracking shot of the Kia Seltos approaching the camera along a straight section of forest road, its LED lights illuminated and grille dominating the frame as the camera smoothly retreats ahead of the vehicle.•Shot 12 (22-24s): Rapid cinematic transition into a close rear tracking angle as the SUV accelerates away through the trees, the rear lighting signature glowing against the darker forest and the road markings sweeping beneath the frame.•Shot 13 (24-26s): Dramatic low-angle front three-quarter hero shot as the Kia Seltos exits the forest bend and enters a naturally illuminated clearing, revealing its full stance, champagne-gold bodywork, alloy wheels, and signature front lighting.•Shot 14 (26-28s): Controlled cinematic orbit around the stationary Kia Seltos at a scenic forest-road pull-off, transitioning from the front three-quarter view toward the side and rear profile while the surrounding trees and golden sunlight create a premium automotive campaign atmosphere.•Shot 15 (28-30s): Hard cut to black with a final sweep of light revealing the KIA emblem followed by the SELTOS model name and the campaign tagline: “OWN EVERY TURN.” End with a powerful, clean, premium automotive advertising finish.Raw automotive documentary-style camera textures, organic lens flares, lifelike vehicle physics, authentic wheel rotation and tire contact, realistic suspension movement, natural road reflections, physically accurate metallic paint reflections, cinematic motion blur, subtle engine vibration, and an immersive forest-road atmosphere. Preserve the exact Kia Seltos identity, champagne-gold exterior color, front grille design, LED lighting signatures, alloy wheels, body proportions, side profile, and rear design from the provided reference images throughout every shot. Maintain consistent vehicle geometry, wheel design, lighting signatures, paint color, and branding across all 15 shots. No vehicle redesign, no morphing, no inconsistent body panels, no incorrect logos, no artificial CGI appearance, no impossible driving maneuvers, no exaggerated visual effects, and no abrupt changes in road geography. Ultra-detailed, 4K resolution, premium global automotive advertising quality.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-6"></a>
-### 案例 6: [多人物護膚品 UGC 廣告拼貼](https://x.com/ErnestoSOFTWARE/status/2110917624167108665) (作者 [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE))
-
-**參考多人物 UGC 產品影片的呈現形式**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/video-4ca47c0af310.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/poster-4ca47c0af310.jpg" alt="多人物護膚品 UGC 廣告拼貼" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-7"></a>
-### 案例 7: [迷你龍給甜點焦糖化](https://x.com/magnific/status/2111200639707668507) (作者 [@magnific](https://x.com/magnific))
-
-**以一個明確的食物動作，觀察角色驅動的產品故事**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/video-6f401168b0fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/poster-6f401168b0fb.jpg" alt="迷你龍給甜點焦糖化" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-8"></a>
-### 案例 8: [橙汁紙盒的廣告場景](https://x.com/leilamakes/status/2111108005567582329) (作者 [@leilamakes](https://x.com/leilamakes))
-
-**圍繞單一產品觀察包裝可見度、水果意象與轉場**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/video-af7aa6745461.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/poster-af7aa6745461.jpg" alt="橙汁紙盒的廣告場景" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-85"></a>
-### 案例 85: [早午餐自拍與定時互動](https://x.com/minchoi/status/2111471573395755295) (作者 [@minchoi](https://x.com/minchoi))
-
-**用上菜、手機滑動和姊妹偷吃等細節編排生活化自拍**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/video-04a5ea378b49.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/poster-04a5ea378b49.jpg" alt="早午餐自拍與定時互動" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/minchoi/status/2111471573395755295)
-
-```
-Raw vertical 9:16 video recorded on a phone's front camera (not on screen), one continuous 30-second take with no cuts. It looks like an ordinary unedited phone clip, not a film: slightly soft image, a little digital noise and compression, deep focus with the café behind her as sharp as her face, auto-exposure brightening and dimming as people pass the sunny window behind her, no colour grading. The phone sits close and a little low, looking slightly up at her; around 9 s a waiter's arm bumps the table, the phone slides and tilts, and she catches it and props it back up. Sadie, a young woman in her early 20s with long honey-blonde waves, light natural makeup, small gold hoop earrings and a cropped cream knit top, sits at a small marble table by a big sunny window in a busy brunch café. Her sister sits across from her, out of frame except for her arm and a hand with a silver ring. Behind Sadie: other tables of people talking, a counter with a glass pastry case, plants, staff moving about, chalkboards too far away to read. Around 9 s a waiter sets down two plates, a lemon ricotta pancakes and a plate of eggs on toast, plus two iced coffees in plain glasses. Around 15 s she turns the pancake plate toward the camera; around 20 s she cuts a bite, eats it and closes her eyes; around 26 s her sister's hand reaches in with a fork and steals a piece of pancake, and Sadie swats at it, laughing. [Sadie: casual young woman's voice, warm and a bit giggly, recorded on the phone's built-in mic from half a metre away]: "Okay, I promised I'd show you what we get. ... We get the same thing every single time. ... Oh, here it is! Thank you! ... Look at this. Lemon ricotta pancakes. ... Mmm. Okay. Yeah. Still the best. ... Hey! Get your own!" [Her sister, off camera: a young woman's voice, dry and amused]: "That's the tax." [Sadie, laughing]: "She does this every time." Audio as captured by the phone mic in a busy café, not studio clean: her voice close but with the room around it, the hiss and grind of an espresso machine, cups and cutlery clinking, overlapping chatter and laughter from other tables, a door bell jingling, a chair scraping, faint music in the background. No subtitles, no captions, no on-screen text.
-```
-
-<sub>2026-10-17</sub>
-
----
-
-<a id="case-92"></a>
-### 案例 92: [濕潤賽道上的自行車運動鏡頭](https://x.com/roco_kn_roco/status/2111422006726201675) (作者 [@roco_kn_roco](https://x.com/roco_kn_roco))
-
-**圍繞一致的騎手、單車和濕潤路面編排運動鏡頭**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/video-8326fcf8f538.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/poster-8326fcf8f538.jpg" alt="濕潤賽道上的自行車運動鏡頭" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-33"></a><a href="usecases/zh-TW/033-type-in-motion-for-shoes-boats-and-cars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81bc25c311670e0ae26f.gif" alt="跟著鞋子、船和汽車移動的文字" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2132205597953233129"><div><b>跟著鞋子、船和汽車移動的文字</b></div></a><a href="https://x.com/jerrod_lew"><div><sub>@jerrod_lew</sub></div></a><a href="usecases/zh-TW/033-type-in-motion-for-shoes-boats-and-cars.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-34"></a><a href="usecases/zh-TW/034-lettering-in-a-vertical-comic.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10485018d75d8080edba.gif" alt="直式漫畫裡的手繪字" width="100%"></a><br><a href="https://x.com/glitter_11924/status/2132409825774739785"><div><b>直式漫畫裡的手繪字</b></div></a><a href="https://x.com/glitter_11924"><div><sub>@glitter_11924</sub></div></a><a href="usecases/zh-TW/034-lettering-in-a-vertical-comic.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-35"></a><a href="usecases/zh-TW/035-from-tomatoes-to-a-plate-of-pasta.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/986760da35f57442287f.gif" alt="從番茄到一盤義大利麵" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132150511684182388"><div><b>從番茄到一盤義大利麵</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/zh-TW/035-from-tomatoes-to-a-plate-of-pasta.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-36"></a><a href="usecases/zh-TW/036-three-sword-fighters-and-their-title-cards.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d0480cbb91801b9e5a4e.gif" alt="三位劍士的出場字卡" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132486054884122638"><div><b>三位劍士的出場字卡</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/zh-TW/036-three-sword-fighters-and-their-title-cards.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-37"></a><a href="usecases/zh-TW/037-a-vertical-running-diary-on-the-waterfront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b43ca7ab2356a6ed7379.gif" alt="水岸慢跑的直式影像日記" width="100%"></a><br><a href="https://x.com/simonecanciello/status/2132498928985850023"><div><b>水岸慢跑的直式影像日記</b></div></a><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="usecases/zh-TW/037-a-vertical-running-diary-on-the-waterfront.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-38"></a><a href="usecases/zh-TW/038-a-painted-world-inside-a-drink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88ae45157e1d94b86fe7.gif" alt="飲料裡的繪畫世界" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132501702020595965"><div><b>飲料裡的繪畫世界</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/zh-TW/038-a-painted-world-inside-a-drink.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-39"></a><a href="usecases/zh-TW/039-a-clay-ghost-purifier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa9c4ac1e42fdee25633.gif" alt="黏土做的幽靈淨化機" width="100%"></a><br><a href="https://x.com/nbykos/status/2132384024283005093"><div><b>黏土做的幽靈淨化機</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/zh-TW/039-a-clay-ghost-purifier.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-40"></a><a href="usecases/zh-TW/040-two-city-scenes-with-contrasting-transitions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/de76b7724fe45357f937.gif" alt="兩幕城市風景的不同轉場" width="100%"></a><br><a href="https://x.com/eva_morgan_ai/status/2132507222060229073"><div><b>兩幕城市風景的不同轉場</b></div></a><a href="https://x.com/eva_morgan_ai"><div><sub>@eva_morgan_ai</sub></div></a><a href="usecases/zh-TW/040-two-city-scenes-with-contrasting-transitions.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-41"></a><a href="usecases/zh-TW/041-a-bottle-catches-the-fading-sun.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/801477c5fd15ccc8538c.gif" alt="瓶身映著落日餘暉" width="100%"></a><br><a href="https://x.com/akuai33/status/2132503621220872685"><div><b>瓶身映著落日餘暉</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/zh-TW/041-a-bottle-catches-the-fading-sun.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-42"></a><a href="usecases/zh-TW/042-sculpted-letters-in-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65a1937fb67151e77520.gif" alt="像雕塑般的彩色立體字" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132254758824206417"><div><b>像雕塑般的彩色立體字</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/zh-TW/042-sculpted-letters-in-colour.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-43"></a><a href="usecases/zh-TW/043-a-drink-on-a-seaside-run.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b469701d4ab979d4058a.gif" alt="沿著海岸跑步時的一杯飲料" width="100%"></a><br><a href="https://x.com/forcemis/status/2132561898466058465"><div><b>沿著海岸跑步時的一杯飲料</b></div></a><a href="https://x.com/forcemis"><div><sub>@forcemis</sub></div></a><a href="usecases/zh-TW/043-a-drink-on-a-seaside-run.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-44"></a><a href="usecases/zh-TW/044-three-robot-arms-make-a-latte.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80cbdf45509dab3c0389.gif" alt="三支機械手臂做拿鐵" width="100%"></a><br><a href="https://x.com/mariwyul/status/2132560036224205291"><div><b>三支機械手臂做拿鐵</b></div></a><a href="https://x.com/mariwyul"><div><sub>@mariwyul</sub></div></a><a href="usecases/zh-TW/044-three-robot-arms-make-a-latte.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-45"></a><a href="usecases/zh-TW/045-mechanical-type-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/62312024e862a9e88d24.gif" alt="機械字體跳出紙面" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132445080174907503"><div><b>機械字體跳出紙面</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/zh-TW/045-mechanical-type-leaves-the-page.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-story"></a>
+
 ## 🎬 角色與敘事
 
-<a id="case-9"></a>
-### 案例 9: [淺綠房間裡的耳機女孩](https://x.com/iam_mian7/status/2110826299417854081) (作者 [@iam_mian7](https://x.com/iam_mian7))
-
-**觀察近景、全身動作與同一淺色場景中的角色外觀**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/video-3305b566e9a1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/poster-3305b566e9a1.jpg" alt="淺綠房間裡的耳機女孩" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-10"></a>
-### 案例 10: [走近古典柱廊的男子](https://x.com/lexx_aura/status/2111017349755043959) (作者 [@lexx_aura](https://x.com/lexx_aura))
-
-**透過可見片段觀察剋制的動作和建築環境連續性**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/video-e4099969039c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/poster-e4099969039c.jpg" alt="走近古典柱廊的男子" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-11"></a>
-### 案例 11: [溼發女性的情緒近景](https://x.com/sophiaparkerr_/status/2110777323423400161) (作者 [@sophiaparkerr_](https://x.com/sophiaparkerr_))
-
-**觀察以對白表演為主的樣片中細微的面部變化和構圖**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/video-bd91c5962388.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/poster-bd91c5962388.jpg" alt="溼發女性的情緒近景" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-12"></a>
-### 案例 12: [電影院裡的母女情緒瞬間](https://x.com/liluocheng13/status/2110981671243874346) (作者 [@liluocheng13](https://x.com/liluocheng13))
-
-**觀察短情緒場景如何依託一個具體的個人故事**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/video-59193966fd28.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/poster-59193966fd28.jpg" alt="電影院裡的母女情緒瞬間" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-13"></a>
-### 案例 13: [兩位主播播報日語新聞](https://x.com/seisei_ai_1st/status/2110975778183942532) (作者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**據此設計針對對白、雙人排程和螢幕圖文的專項測試**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/video-6d7a8b12e568.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/poster-6d7a8b12e568.jpg" alt="兩位主播播報日語新聞" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-14"></a>
-### 案例 14: [辦公大廳裡的迷你卡丁車](https://x.com/PromptSin/status/2110943847706775742) (作者 [@PromptSin](https://x.com/PromptSin))
-
-**透過把意外的交通工具放進日常建築場景，觀察喜劇性的比例反差**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/video-df7aadba33d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/poster-df7aadba33d7.jpg" alt="辦公大廳裡的迷你卡丁車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-15"></a>
-### 案例 15: [男友視角下的夏日散步](https://x.com/agi_aibusi/status/2110924173619138656) (作者 [@agi_aibusi](https://x.com/agi_aibusi))
-
-**複製詳細公開要求，以日常互動規劃三十秒連續敘事**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/video-8bef5187ff5c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/poster-8bef5187ff5c.jpg" alt="男友視角下的夏日散步" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/agi_aibusi/status/2110924176890757483)
-
-```
-Create a 30-second video in 1920×1080, with the realism of an ordinary recording a boyfriend made of his girlfriend during a summer walk in Japan.
-
-The small story:
-They have no particular destination. She has just opened a can of fruit juice, and he starts recording without announcing it. Over the next half-minute, she gradually notices the camera, gets a little embarrassed, and begins including him in the moment. Their familiarity should come through in how she waits for him, looks at him, and closes the distance between them.
-
-The woman:
-A beautiful Japanese woman around 24 years old, with an approachable, individual face rather than a polished model appearance. Dark brown eyes, natural skin texture, light everyday makeup, and straight black hair loosely gathered in a low ponytail. A few short strands around her temples have escaped in the summer humidity.
-
-She wears a faded navy cotton T-shirt, loose ivory trousers, comfortable gray sneakers, and a small rust-colored crossbody bag. A plain elastic hair tie is around one wrist. Keep her facial features, hair, outfit, bag, and proportions consistent in every shot.
-
-Her expressions are understated and responsive. Sometimes she looks distracted or squints in the light. Her smile develops because of something between them, rather than appearing on cue.
-
-The place:
-A residential neighborhood in a regional Japanese city, near a narrow canal. Late afternoon in midsummer, with warm sunlight still reaching the upper parts of the houses.
-
-Use ordinary local details: patched asphalt, short concrete bridges over the canal, metal railings warm from the sun, compact houses with tiled roofs, frosted entrance windows, outdoor air-conditioning units, bicycles tucked beside gates, and plants growing in mismatched pots. Utility wires cross the sky. A striped fabric awning hangs outside a closed shop farther down the street.
-
-Avoid famous landmarks and postcard compositions. The location should feel like somewhere the couple already knows.
-
-How the camera behaves:
-The boyfriend holds a small consumer camera at his own eye or chest level. Most of the time he is beside her or only a step behind. The viewpoint should feel like her companion's attention, with no third-person shots of the couple.
-
-Let framing respond to their interaction. When she suddenly looks at him, he may take a fraction of a second to correct the composition. When he laughs, the camera moves slightly. When they walk, his footsteps create a gentle, uneven rhythm.
-
-Use ordinary consumer-camera rendering: restrained detail, modest dynamic range, occasional clipped highlights, a little shadow noise, and slight focus hesitation when she moves closer. Preserve natural skin color.
-
-Keep the camera's attention on her face, gestures, and shared surroundings. Avoid fashion poses, body-scanning shots, elaborate camera moves, slow motion, or a glossy advertising finish.
-
-Suggested edit — six short memories from the same walk:
-
-0:00–0:05
-She stands beside a low canal railing with a small, unbranded can of mandarin orange juice. The recording begins just as she finishes lifting the pull tab. She takes a sip, lowers the can, and notices that he is filming.
-
-She looks directly at him with a briefly puzzled expression, then gives a small, amused smile, as though silently asking, “Really, you're filming this?”
-
-Begin with a slightly loose frame that includes her hands and the canal, then let the boyfriend adjust it toward her face.
-
-0:05–0:10
-A cut to the two of them walking side by side along the narrow lane. She carries the can naturally in one hand.
-
-She gets half a step ahead, realizes he has slowed down while filming, and turns back. Instead of posing, she waits with a mildly impatient but affectionate look. Once he catches up, she resumes walking beside him.
-
-Her gaze should meet the person holding the camera, not an imaginary audience.
-
-0:10–0:15
-They pause near a house entrance where a small glass wind chime hangs beneath the eaves.
-
-A breeze makes it ring. She glances upward and listens for a moment. Loose strands of hair move against her cheek; she brushes them aside with her free hand.
-
-She notices him still watching her through the camera and suppresses a smile before looking back toward the wind chime.
-
-Keep this moment quiet and unhurried.
-
-0:15–0:20
-On a short concrete bridge, she stops to look down at the canal. The camera first catches the rippling water, then tilts back toward her after she has already turned around.
-
-She leans slightly toward him to see what he is recording. Her face briefly comes too close for the camera's focus, making her laugh softly and step back.
-
-The laugh should feel like a shared interruption, with a small answering movement from the camera.
-
-0:20–0:25
-They rest beside the bridge in the shade. She is closer to the camera now, relaxed enough to stop paying attention to being filmed.
-
-She takes another small sip of juice, then holds the can toward him as an offer. Leave the can clearly visible in the foreground, separate from her face.
-
-He does not take it during the shot. She gives a tiny questioning lift of her eyebrows, then draws it back with an affectionate smile.
-
-0:25–0:30
-She steps toward him and gently touches his free forearm, inviting him to keep walking. Only a small, natural part of his arm may enter the lower edge of the frame.
-
-As they start moving together, he lowers the camera. The view drifts from her smiling face to her bag, their moving shadows, and the sunlit pavement.
-
-Let the last second settle on the overlapping shadows of two people walking close together. End with an ordinary recording stop, without a dramatic transition or title.
-
-Sound:
-Use the sound that would actually reach the camera microphone: cicadas, the juice can opening, a few footsteps, a wind chime, faint canal water, distant tires on the road, and their quiet laughter.
-
-A single softly spoken Japanese remark such as “撮ってたの？” may occur when she first notices the camera, but speech is optional. Do not add explanatory dialogue.
-
-No music, voiceover, or added dramatic sound effects.
-
-Continuity and physical detail:
-There is one juice can, carried by her throughout the sequence. Its color, size, opening, and remaining shape stay consistent. The crossbody strap stays on the same shoulder. Her ponytail remains tied.
-
-Hands should hold objects with believable contact and weight. Walking speed, foot placement, shadows, and reflections must agree with the surroundings. Keep the canal, bridge, houses, sunlight direction, and summer weather coherent between cuts.
-
-Emotional direction:
-The viewer should feel that she knows and trusts the person behind the camera. Build that feeling through small changes in distance and attention: noticing him, waiting for him, leaning in, offering a drink, and asking him to walk beside her.
-
-Let ordinary pauses remain. Her beauty is something her boyfriend happens to notice during their time together.
-
-The finished video should feel like a personal memory he would keep because of the way she looked at him that afternoon.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-16"></a>
-### 案例 16: [車輛、士兵與人物近景合集](https://x.com/jerrod_lew/status/2110911158156931427) (作者 [@jerrod_lew](https://x.com/jerrod_lew))
-
-**瀏覽車輛、戰場與人物近景的不同表現**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/video-7d5e3845dc71.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/poster-7d5e3845dc71.jpg" alt="車輛、士兵與人物近景合集" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-17"></a>
-### 案例 17: [King Cards 的魔術與城市飛行](https://x.com/tphuang/status/2110902762619933119) (作者 [@tphuang](https://x.com/tphuang))
-
-**觀察較長短片如何連線舞臺魔術、紙質載具和反覆出現的紅鳥**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/video-cd1175d34d80.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/poster-cd1175d34d80.jpg" alt="King Cards 的魔術與城市飛行" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-18"></a>
-### 案例 18: [鄉村女性與暴雨前的拖拉機](https://x.com/Bic_Revelation/status/2110847934346489947) (作者 [@Bic_Revelation](https://x.com/Bic_Revelation))
-
-**觀察角色、機器和天氣如何傳達簡短的敘事前提**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/video-6a9f1d8d21de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/poster-6a9f1d8d21de.jpg" alt="鄉村女性與暴雨前的拖拉機" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-19"></a>
-### 案例 19: [恐龍冒險短片與可複用鏡頭要求](https://x.com/techhalla/status/2110806819937378773) (作者 [@techhalla](https://x.com/techhalla))
-
-**對照成片與作者公開的七秒動作、八秒駕車要求進行學習**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/video-9890fdc58895.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/poster-9890fdc58895.jpg" alt="恐龍冒險短片與可複用鏡頭要求" height="280"></a>
-</p>
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg" alt="恐龍冒險短片與可複用鏡頭要求 1" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg" alt="恐龍冒險短片與可複用鏡頭要求 2" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg" alt="恐龍冒險短片與可複用鏡頭要求 3" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg" alt="恐龍冒險短片與可複用鏡頭要求 4" height="280"></a>
-</p>
-
-**提示詞 1** · [公開提示詞來源](https://x.com/techhalla/status/2110806822957273273)
-
-```
-OMNI REFERENCE · 16:9 · 7 s · 1080p · NATIVE AUDIO
-
-A 7-second live-action action sequence with several fast hard cuts, real time speed, no slow
-motion, energetic handheld camera. Location: the secret laboratory from Image1 with aquariums and
-1980s computers, red alarm lights flashing, then a steel side door and the dark jungle outside at
-night. Hannah is the woman in Image2, exactly as on her wardrobe sheet; use that image only for
-her face, hair and costume. The attackers are punk thugs like the man in Image3: mohawks, purple
-leather, studded wristbands. There is only ONE Hannah, never duplicated. 0-2s: tight close-up of
-Hannah's face in the red flashing light as two punks grab her arms from both sides; she grits her
-teeth. 2-3.5s: hard cut, medium shot: she stamps on one punk's foot, elbows the other in the face
-and twists free, both stagger back into a rack of glass jars. 3.5-5s: hard cut: she sprints down
-the lab between the aquariums, punks chasing behind her with flashlights. 5-6s: hard cut: she
-slams through a steel side door marked only by a red bulb, out into the night. 6-7s: hard cut,
-from the jungle looking back: she runs straight toward camera into the dark ferns and trees, the
-lit doorway behind her, flashlight beams sweeping after her. Audio: alarm wailing, grunts, glass
-smashing, footsteps, the door banging, jungle insects.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-**提示詞 2** · [公開提示詞來源](https://x.com/techhalla/status/2110806826350412052)
-
-```
-OMNI REFERENCE · 16:9 · 8 s · 1080p · NATIVE AUDIO
-
-An 8-second live-action sequence with a few hard cuts, real time speed, no slow motion, handheld
-camera. The whole scene is at dawn: low orange sun, pale pink-grey sky, never a blue daytime sky.
-Location: the smoking ruins of the laboratory compound from Image1, small fires still burning, a
-dirt track leading out through a broken gate. The car is the battered black 1953 Cadillac
-convertible from Image2, top down, parked in the smoke. Hannah is the woman in Image3, exactly as
-on her wardrobe sheet. Use the reference images only for her face, costume and the car, never for
-backgrounds. Hannah is completely alone: no other people, no animals, no dinosaurs anywhere in the
-scene. 0-2s: Hannah walks through the smoke to the Cadillac and vaults over the closed driver's
-door into the seat, the door stays shut. 2-4s: hard cut, close on Hannah: she turns the key, the
-engine coughs and roars, she puts on a pair of sunglasses without a word. 4-6s: hard cut, low
-angle by the rear wheel: the tire spins and kicks up dirt and gravel as the car lurches forward.
-6-8s: hard cut, wide from the broken gate: the Cadillac drives away down the dirt track out of the
-ruined compound into the dawn, dust and smoke trailing behind it. Audio: crackling fire, the
-engine starting and revving, tires on gravel.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-20"></a>
-### 案例 20: [快遞員開啟通向異世界的電梯](https://x.com/PromptSin/status/2110790343298023798) (作者 [@PromptSin](https://x.com/PromptSin))
-
-**觀察固定主角如何對同一扇門外不斷變化的環境作出反應**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/video-c385592b815a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/poster-c385592b815a.jpg" alt="快遞員開啟通向異世界的電梯" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-21"></a>
-### 案例 21: [地下烏龜水管工的喜劇場景](https://x.com/Starjupi/status/2110781205415104571) (作者 [@Starjupi](https://x.com/Starjupi))
-
-**用作者的流程說明區分概念、角色設計、指令碼、對白與聲音決策**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/video-80ebae3e19ee.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/poster-80ebae3e19ee.jpg" alt="地下烏龜水管工的喜劇場景" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-22"></a>
-### 案例 22: [以車輛意外收尾的街頭追逐](https://x.com/_3912657840/status/2110778910019559744) (作者 [@_3912657840](https://x.com/_3912657840))
-
-**透過人物動作、構圖和街頭狀況變化觀察喜劇節奏**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/video-32460fac82cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/poster-32460fac82cb.jpg" alt="以車輛意外收尾的街頭追逐" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-23"></a>
-### 案例 23: [少女發現藍龍的奇幻短片](https://x.com/nrqa__/status/2110764587113222208) (作者 [@nrqa__](https://x.com/nrqa__))
-
-**觀察個人奇幻故事如何形成包含固定角色的組合片段**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/video-e7d8328e9da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/poster-e7d8328e9da0.jpg" alt="少女發現藍龍的奇幻短片" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-24"></a>
-### 案例 24: [紙質載具駛入花城](https://x.com/Aiwithkami/status/2111121831528980566) (作者 [@Aiwithkami](https://x.com/Aiwithkami))
-
-**觀察 King Cards 短剪段中的人物、載具與環境變化**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/video-e0abfdd43b76.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/poster-e0abfdd43b76.jpg" alt="紙質載具駛入花城" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-25"></a>
-### 案例 25: [紙質車廂裡的石像變成人](https://x.com/AlexM12jx/status/2111165921364504890) (作者 [@AlexM12jx](https://x.com/AlexM12jx))
-
-**觀察移動載具內的角色位置與短暫形態變化**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/video-00ccb9224112.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/poster-00ccb9224112.jpg" alt="紙質車廂裡的石像變成人" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-26"></a>
-### 案例 26: [魔術師與紙牌環繞的劇場](https://x.com/MelinaVale14/status/2111125493957505478) (作者 [@MelinaVale14](https://x.com/MelinaVale14))
-
-**把中心人物表演、移動道具和周圍觀眾作為同一場景觀察**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/video-b5d7e24dfed1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/poster-b5d7e24dfed1.jpg" alt="魔術師與紙牌環繞的劇場" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-27"></a>
-### 案例 27: [庭院足浴中的女性日常](https://x.com/Naonekozamurai/status/2111231708108575006) (作者 [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**觀察日常手勢、服裝與安靜的庭院環境**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/video-c60960ec9979.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/poster-c60960ec9979.jpg" alt="庭院足浴中的女性日常" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-28"></a>
-### 案例 28: [以獵鷹串聯舉報主題短片](https://x.com/fatoomdes/status/2111180507254042955) (作者 [@fatoomdes](https://x.com/fatoomdes))
-
-**觀察角色意象如何把手機介面鏡頭連線成一個主題表達**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/video-c65afae88005.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/poster-c65afae88005.jpg" alt="以獵鷹串聯舉報主題短片" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-29"></a>
-### 案例 29: [廚房裡躡行的橘貓](https://x.com/magnific/status/2111139954440949990) (作者 [@magnific](https://x.com/magnific))
-
-**觀察日常室內環境中的小動作與鏡頭距離變化**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/video-ff6f8d465033.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/poster-ff6f8d465033.jpg" alt="廚房裡躡行的橘貓" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-30"></a>
-### 案例 30: [兩名男子在街角相見擁抱](https://x.com/leilamakes/status/2111108104452706636) (作者 [@leilamakes](https://x.com/leilamakes))
-
-**觀察簡短社互動動中的接近、身體接觸與角色位置**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/video-57f8a9708fd1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/poster-57f8a9708fd1.jpg" alt="兩名男子在街角相見擁抱" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-86"></a>
-### 案例 86: [八個鏡頭完成廚房坦白](https://x.com/MayorKingAI/status/2111427300533432812) (作者 [@MayorKingAI](https://x.com/MayorKingAI))
-
-**用正反打、明確的視線方向和情緒變化安排雙人對話**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/video-72d0b5366d83.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/poster-72d0b5366d83.jpg" alt="八個鏡頭完成廚房坦白" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/MayorKingAI/status/2111427314248774100)
-
-```
-SCENE CONTEXT
-EXACTLY 2 HUMAN CHARACTERS — NO DUPLICATES, NO EXTRAS. Interior, a small lived-in apartment kitchen, late at night. A husband confesses to his wife that he was fired in June and has been pretending to go to work every day. She did not know; her disbelief turns to hurt, then to unconditional support. Intimate two-person drama, real time. The emotion lives equally in their faces, their words and their voices.
-
-CHARACTERS
-DANIEL: lean man, short dark hair greying at the temples, two days of stubble, deep shadows under the eyes, a small healed nick on his chin. Pale blue cotton office shirt, top button undone, sleeves rolled to the forearm, a loosened dark navy tie, a faint coffee stain on the left cuff. Plain gold wedding ring on his left hand. 180 cm.
-LUCÍA: shoulder-length chestnut hair loosely tied, strands falling over her face, natural skin with faint freckles and slight redness around the nose, no makeup. Oversized oatmeal wool cardigan with a pulled thread at one cuff, over a grey cotton t-shirt. Plain gold wedding ring on her left hand. 165 cm.
-
-LOCATION MAP
-A small square kitchen table with a worn wooden top sits at the center. Daniel sits on the right side of the table (screen-right), facing left. The doorway to a dark hallway is screen-left. On the table: a half-full glass of water between Daniel's hands and a folded, unopened envelope. His laptop bag rests on the chair beside him. The window blind is fully closed. Behind Daniel: a kitchen counter and an old wall clock. The eyeline axis runs left–right across the table; the camera always stays on the same side of it.
-
-FORMAT
-One scene, 8 shots joined by clean hard cuts, classic shot–reverse-shot coverage. Cuts follow the dialogue and also land on the listener's reaction. No fades, no dissolves, no split screens.
-
-SHOTS
-Shot 1 — Wide shot, locked-off, from the corner behind the counter, 63° FOV. Daniel sits alone in the pool of lamplight, both hands around the glass, not drinking, staring at nothing. Lucía walks in through the dark doorway, relaxed and unaware, about to cross the kitchen.
-
-Shot 2 — Medium close-up on Daniel, 47° FOV, eye level, very slow push-in ending on his face. He lifts his eyes to her; his jaw tightens, his nostrils flare with one deep breath, his lips part twice before any sound comes out. Low, slow and hesitant, with a heavy pause before the last three words: "Lucía… I need to tell you something. I got fired. In June."
-
-Shot 3 — Reverse: medium shot of Lucía over Daniel's out-of-focus right shoulder, 47° FOV. She freezes mid-step. Her brow furrows, her mouth falls slightly open, a short incredulous breath escapes her. Quick and confused, almost a half-laugh of disbelief: "What? What do you mean, you got fired?" She walks to the table and grips the back of the chair opposite him, standing, looking down at him, knuckles whitening. Her voice rises with hurt, sharp but never shouting, stressing "hiding" and "nothing": "And you've been hiding it from me this whole time, like nothing happened?"
-
-Shot 4 — Close-up on Daniel, 29° FOV, slightly high angle matching her standing eyeline, handheld with an extremely subtle breath-like float. He looks up at her, then his eyes drop to the glass; his thumb rubs its rim; his eyes turn glassy. Quiet, ashamed, his voice thinning, with a long pause in the middle and a crack on the last word: "I wasn't trying to hide it. Every morning I pretended I was going to work… and I spent the whole day looking for a job."
-
-Shot 5 — Reverse close-up on Lucía, 29° FOV, slightly low angle. No words. Her grip on the chair loosens; her furrowed brow slowly relaxes; her lips press together and tremble; her eyes fill with water. The anger drains from her face and becomes pain. The clock ticks.
-
-Shot 6 — Medium shot of Lucía, 47° FOV. She pulls out the chair and sits down opposite him, now at his eye level, leaning slightly toward him. Softer and wounded, her voice breaking on "trust": "Why didn't you tell me? Don't you trust me?"
-
-Shot 7 — Close-up on Daniel, static, eye level. He opens his mouth to answer but no words come. His chin trembles, his eyes go red, a tear gathers on his lower lid, he swallows hard and gives one small shake of the head. Silence.
-
-Shot 8 — Two-shot in profile across the table, 47° FOV, slow lateral drift of less than half a meter to the right, ending with both faces and the table between them in frame. Lucía reaches across and places her hand over his. A single tear runs down her cheek; she does not wipe it. Quiet, warm and absolutely firm, each word deliberate, stressing "always": "I'm always going to be there for you." Daniel turns his hand over and holds hers tightly, closes his eyes, and lets out a long, shaking exhale. Hold on the two of them in silence.
-
-CHARACTER ACTING
-Restrained, naturalistic film acting; every emotion is visible on the face in close-up. Daniel: guilt and shame — avoids her eyes, then forces himself to hold them; jaw clenched, breath short through the nose, hands restless on the glass; relief only arrives in the final exhale. Lucía: disbelief (frozen, brow furrowed, mouth open) → hurt (knuckles white on the chair, voice rising) → softening (grip loosens, eyes fill) → steady support (still, firm gaze, gentle half-smile through tears in the final shot). Faces show living micro-expressions: trembling chins, glistening eyes, swallowing, natural irregular blinks.
-
-LIGHTING
-One warm 3200K pendant lamp hanging low over the table is the key source: light from above-front, fast falloff, deep shadows in the corners of the room, catchlights visible in both characters' eyes. A faint cold 5600K spill from the hallway behind Lucía outlines her hair. Light direction and color stay identical after every cut.
-
-AUDIO
-All dialogue in natural, clear English with a neutral American accent. Daniel: low, tired baritone, slow, hesitant, with long pauses and an audible tremor when emotion rises. Lucía: warm mid-range voice that moves from confused and fast, to sharp and hurt, to soft and breaking, to quiet and firm. Each has a distinct voice. Only one person speaks at a time, no interruptions or overlapping, about one second of silence between lines. Breaths, swallows and small catches in the voice are audible. Lip movements synchronized with the English dialogue. Ambience: wall clock ticking, refrigerator hum, chair legs scraping on floor tiles, glass touching wood, cardigan rustle. Ambience stays below the dialogue. No background music. No subtitles.
-
-STYLE
-Intimate auteur drama. 35mm film texture with organic grain, shallow depth of field, soft halation around the lamp, no digital sharpening. Palette: 60% warm amber and wood brown, 30% deep shadow, 10% cold blue spill from the hallway.
-
-POSITIVE CONSTRAINTS
-Exactly two people for the entire scene. Same faces, hair, clothing and wedding rings in every shot. Daniel always screen-right looking left; Lucía always screen-left looking right. Exactly 4 dialogue turns: 2 by Daniel, 2 by Lucía. Lucía stands in Shots 3–5 and sits from Shot 6 onward. Hands and fingers anatomically correct when they hold hands. Faces stable. The scene ends in silence with their hands joined on the table; they stay seated.
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-46"></a><a href="usecases/zh-TW/046-a-cat-serves-ramen-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f1b4c38f35b2b12133c.gif" alt="在雨中端拉麵的貓" width="100%"></a><br><a href="https://x.com/minchoi/status/2132517559983276157"><div><b>在雨中端拉麵的貓</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/zh-TW/046-a-cat-serves-ramen-in-the-rain.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-47"></a><a href="usecases/zh-TW/047-a-kitten-steals-a-croquette.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/18c6f8839d0303e261c1.gif" alt="偷走可樂餅的小貓" width="100%"></a><br><a href="https://x.com/keshiAIart/status/2132484829795271035"><div><b>偷走可樂餅的小貓</b></div></a><a href="https://x.com/keshiAIart"><div><sub>@keshiAIart</sub></div></a><a href="usecases/zh-TW/047-a-kitten-steals-a-croquette.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-48"></a><a href="usecases/zh-TW/048-a-body-swap-at-school.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8ba36ce22ebf1d41c826.gif" alt="校園裡的身體互換" width="100%"></a><br><a href="https://x.com/BodySwapX/status/2132542727124394437"><div><b>校園裡的身體互換</b></div></a><a href="https://x.com/BodySwapX"><div><sub>@BodySwapX</sub></div></a><a href="usecases/zh-TW/048-a-body-swap-at-school.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-49"></a><a href="usecases/zh-TW/049-a-portrait-beside-an-office-chair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621cd0e88d1e018012a6.gif" alt="辦公椅旁的雙人肖像" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132163594691526762"><div><b>辦公椅旁的雙人肖像</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/zh-TW/049-a-portrait-beside-an-office-chair.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-50"></a><a href="usecases/zh-TW/050-a-maths-teacher-bends-gravity.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6c1f8e4e7c1e4e909b33.gif" alt="操控重力的數學老師" width="100%"></a><br><a href="https://x.com/CharaspowerAI/status/2132585807454384402"><div><b>操控重力的數學老師</b></div></a><a href="https://x.com/CharaspowerAI"><div><sub>@CharaspowerAI</sub></div></a><a href="usecases/zh-TW/050-a-maths-teacher-bends-gravity.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-51"></a><a href="usecases/zh-TW/051-a-cottage-door-and-a-flooded-dining-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c05ebb9ca1ff5118458b.gif" alt="小屋門前與淹水的餐廳" width="100%"></a><br><a href="https://x.com/BrookeMillerIA/status/2132495665099858321"><div><b>小屋門前與淹水的餐廳</b></div></a><a href="https://x.com/BrookeMillerIA"><div><sub>@BrookeMillerIA</sub></div></a><a href="usecases/zh-TW/051-a-cottage-door-and-a-flooded-dining-room.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-52"></a><a href="usecases/zh-TW/052-a-transformation-on-a-lamplit-path.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/447e299c742d31ee2f77.gif" alt="路燈下的小徑變身" width="100%"></a><br><a href="https://x.com/DTcoporation/status/2132329605268931019"><div><b>路燈下的小徑變身</b></div></a><a href="https://x.com/DTcoporation"><div><sub>@DTcoporation</sub></div></a><a href="usecases/zh-TW/052-a-transformation-on-a-lamplit-path.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-53"></a><a href="usecases/zh-TW/053-a-cat-faces-the-nail-clippers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ce496394dbca2e7ff5a3.gif" alt="貓咪迎戰指甲剪" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132242661440655453"><div><b>貓咪迎戰指甲剪</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/zh-TW/053-a-cat-faces-the-nail-clippers.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-54"></a><a href="usecases/zh-TW/054-a-witch-carries-a-lantern.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/832940bdc9bec6cc8ca3.gif" alt="提燈的女巫" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132617962951467028"><div><b>提燈的女巫</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/zh-TW/054-a-witch-carries-a-lantern.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-55"></a><a href="usecases/zh-TW/055-a-frog-crosses-the-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/da47d6384cea4d0f832e.gif" alt="青蛙過馬路" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132438345762361752"><div><b>青蛙過馬路</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/zh-TW/055-a-frog-crosses-the-road.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-56"></a><a href="usecases/zh-TW/056-a-workout-ends-with-a-sandwich.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/04ad594a975575b3c0c7.gif" alt="用三明治結束健身課" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132194838653395217"><div><b>用三明治結束健身課</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/zh-TW/056-a-workout-ends-with-a-sandwich.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-57"></a><a href="usecases/zh-TW/057-putting-away-a-clay-ghost.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/864474e584d80d7ff3d7.gif" alt="把黏土小幽靈收進箱子" width="100%"></a><br><a href="https://x.com/nbykos/status/2132390922549973382"><div><b>把黏土小幽靈收進箱子</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/zh-TW/057-putting-away-a-clay-ghost.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-58"></a><a href="usecases/zh-TW/058-a-cat-stretches-in-midair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c412f8f8521655d0654.gif" alt="在半空中伸懶腰的貓" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132605552303706208"><div><b>在半空中伸懶腰的貓</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/zh-TW/058-a-cat-stretches-in-midair.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-59"></a><a href="usecases/zh-TW/059-from-morning-light-to-the-seafront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ec025369c674de674fe.gif" alt="從晨光下的窗邊到海濱" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132502638084133265"><div><b>從晨光下的窗邊到海濱</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/zh-TW/059-from-morning-light-to-the-seafront.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-60"></a><a href="usecases/zh-TW/060-dialogue-in-a-monochrome-crowd.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/626ffd82d8a75098cb61.gif" alt="黑白人潮中的對話" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132287912515662115"><div><b>黑白人潮中的對話</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/zh-TW/060-dialogue-in-a-monochrome-crowd.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-61"></a><a href="usecases/zh-TW/061-an-alien-visitor-faces-a-security-team.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d922f40663d600366d4f.gif" alt="外星訪客遇上維安人員" width="100%"></a><br><a href="https://x.com/MayorKingAI/status/2132224524632658042"><div><b>外星訪客遇上維安人員</b></div></a><a href="https://x.com/MayorKingAI"><div><sub>@MayorKingAI</sub></div></a><a href="usecases/zh-TW/061-an-alien-visitor-faces-a-security-team.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-62"></a><a href="usecases/zh-TW/062-hands-meet-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6cf8bec9a65c2bc5657f.gif" alt="在城市上空相觸的手" width="100%"></a><br><a href="https://x.com/urdeaintech/status/2132523566398845429"><div><b>在城市上空相觸的手</b></div></a><a href="https://x.com/urdeaintech"><div><sub>@urdeaintech</sub></div></a><a href="usecases/zh-TW/062-hands-meet-above-the-city.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-63"></a><a href="usecases/zh-TW/063-a-station-cat-stamps-a-ticket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ea7daea8043d6477743.gif" alt="車站貓咪幫車票蓋章" width="100%"></a><br><a href="https://x.com/tsukuyomi2021/status/2132634244094607503"><div><b>車站貓咪幫車票蓋章</b></div></a><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="usecases/zh-TW/063-a-station-cat-stamps-a-ticket.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-64"></a><a href="usecases/zh-TW/064-a-plush-rabbit-under-red-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6cbbb39b166f86dc00.gif" alt="紅燈籠下的兔子玩偶" width="100%"></a><br><a href="https://x.com/PocketScreenAI/status/2132491099260489867"><div><b>紅燈籠下的兔子玩偶</b></div></a><a href="https://x.com/PocketScreenAI"><div><sub>@PocketScreenAI</sub></div></a><a href="usecases/zh-TW/064-a-plush-rabbit-under-red-lanterns.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-65"></a><a href="usecases/zh-TW/065-a-squirrel-in-a-winter-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2088f1bca2ddf4dfeaf0.gif" alt="冬日街頭的松鼠" width="100%"></a><br><a href="https://x.com/punkuma_ai/status/2132355167332769860"><div><b>冬日街頭的松鼠</b></div></a><a href="https://x.com/punkuma_ai"><div><sub>@punkuma_ai</sub></div></a><a href="usecases/zh-TW/065-a-squirrel-in-a-winter-street.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-66"></a><a href="usecases/zh-TW/066-a-dragon-afraid-of-flying.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d484c99d2631e39a1303.gif" alt="害怕飛翔的小龍" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132535163833950619"><div><b>害怕飛翔的小龍</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/zh-TW/066-a-dragon-afraid-of-flying.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-67"></a><a href="usecases/zh-TW/067-a-winter-memory-becomes-a-gift.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/91a2d13a364f1e2a4a14.gif" alt="把冬日回憶變成禮物" width="100%"></a><br><a href="https://x.com/benyuls/status/2132534451678892232"><div><b>把冬日回憶變成禮物</b></div></a><a href="https://x.com/benyuls"><div><sub>@benyuls</sub></div></a><a href="usecases/zh-TW/067-a-winter-memory-becomes-a-gift.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-68"></a><a href="usecases/zh-TW/068-a-waiter-tries-to-catch-a-cake.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b1bdf7800515f4a60be1.gif" alt="服務生搶救掉落的蛋糕" width="100%"></a><br><a href="https://x.com/0X_Vetra/status/2132629875835998520"><div><b>服務生搶救掉落的蛋糕</b></div></a><a href="https://x.com/0X_Vetra"><div><sub>@0X_Vetra</sub></div></a><a href="usecases/zh-TW/068-a-waiter-tries-to-catch-a-cake.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-69"></a><a href="usecases/zh-TW/069-two-roommates-duel-over-pizza.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4f8d86eba21e4381a8f9.gif" alt="室友為了披薩決鬥" width="100%"></a><br><a href="https://x.com/jadeferrara_/status/2132607194965356751"><div><b>室友為了披薩決鬥</b></div></a><a href="https://x.com/jadeferrara_"><div><sub>@jadeferrara_</sub></div></a><a href="usecases/zh-TW/069-two-roommates-duel-over-pizza.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-70"></a><a href="usecases/zh-TW/070-a-violinist-on-the-platform.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d712335ab4705b1f6671.gif" alt="月台上的小提琴手" width="100%"></a><br><a href="https://x.com/kaido_xr/status/2132569870948774330"><div><b>月台上的小提琴手</b></div></a><a href="https://x.com/kaido_xr"><div><sub>@kaido_xr</sub></div></a><a href="usecases/zh-TW/070-a-violinist-on-the-platform.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-71"></a><a href="usecases/zh-TW/071-a-cat-takes-a-rocket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/277afc17db33bf14e4c7.gif" alt="搭火箭上月球的貓" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132535479254073429"><div><b>搭火箭上月球的貓</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/zh-TW/071-a-cat-takes-a-rocket-to-the-moon.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-72"></a><a href="usecases/zh-TW/072-two-friends-chase-a-kite.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e4ad82eb04c4d6d8f97a.gif" alt="兩個朋友追風箏" width="100%"></a><br><a href="https://x.com/karlarboledas/status/2132532490371784715"><div><b>兩個朋友追風箏</b></div></a><a href="https://x.com/karlarboledas"><div><sub>@karlarboledas</sub></div></a><a href="usecases/zh-TW/072-two-friends-chase-a-kite.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-73"></a><a href="usecases/zh-TW/073-a-student-and-a-tabby-asleep-at-a-desk.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9833d02d5d44dffae43e.gif" alt="趴在桌上睡著的學生與虎斑貓" width="100%"></a><br><a href="https://x.com/nereasolenne/status/2132545347519987904"><div><b>趴在桌上睡著的學生與虎斑貓</b></div></a><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="usecases/zh-TW/073-a-student-and-a-tabby-asleep-at-a-desk.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-74"></a><a href="usecases/zh-TW/074-from-planting-a-seedling-to-old-age.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f39c8751f7f8eb59dff2.gif" alt="從種下樹苗到步入老年" width="100%"></a><br><a href="https://x.com/bernirov/status/2132561293668466778"><div><b>從種下樹苗到步入老年</b></div></a><a href="https://x.com/bernirov"><div><sub>@bernirov</sub></div></a><a href="usecases/zh-TW/074-from-planting-a-seedling-to-old-age.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-75"></a><a href="usecases/zh-TW/075-a-drink-beside-a-rain-streaked-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e3819051602c0280b4d1.gif" alt="雨痕斑斑的窗邊飲料" width="100%"></a><br><a href="https://x.com/awesome_visuals/status/2132591178751283606"><div><b>雨痕斑斑的窗邊飲料</b></div></a><a href="https://x.com/awesome_visuals"><div><sub>@awesome_visuals</sub></div></a><a href="usecases/zh-TW/075-a-drink-beside-a-rain-streaked-window.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-76"></a><a href="usecases/zh-TW/076-a-green-suitcase-on-a-coastal-journey.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0dcc8142045e567fa41a.gif" alt="帶著綠色行李箱去海邊旅行" width="100%"></a><br><a href="https://x.com/cleosoleil/status/2132606992459911653"><div><b>帶著綠色行李箱去海邊旅行</b></div></a><a href="https://x.com/cleosoleil"><div><sub>@cleosoleil</sub></div></a><a href="usecases/zh-TW/076-a-green-suitcase-on-a-coastal-journey.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-77"></a><a href="usecases/zh-TW/077-a-child-and-a-copper-robot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d6902961f428e5d53e43.gif" alt="女孩和銅製機器人" width="100%"></a><br><a href="https://x.com/fleyta88/status/2132561950492037557"><div><b>女孩和銅製機器人</b></div></a><a href="https://x.com/fleyta88"><div><sub>@fleyta88</sub></div></a><a href="usecases/zh-TW/077-a-child-and-a-copper-robot.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-78"></a><a href="usecases/zh-TW/078-a-shadow-walks-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ff13898250e7809c86d7.gif" alt="自行離去的影子" width="100%"></a><br><a href="https://x.com/alaiacode/status/2132592334982332615"><div><b>自行離去的影子</b></div></a><a href="https://x.com/alaiacode"><div><sub>@alaiacode</sub></div></a><a href="usecases/zh-TW/078-a-shadow-walks-away.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-79"></a><a href="usecases/zh-TW/079-a-childhood-notebook-revisited.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8002dbc0641d4142d7ff.gif" alt="重翻兒時的筆記本" width="100%"></a><br><a href="https://x.com/bruceradley/status/2132536416991400018"><div><b>重翻兒時的筆記本</b></div></a><a href="https://x.com/bruceradley"><div><sub>@bruceradley</sub></div></a><a href="usecases/zh-TW/079-a-childhood-notebook-revisited.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-80"></a><a href="usecases/zh-TW/080-dialogue-at-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b36416358feea1578dcd.gif" alt="晚餐桌上的對話" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132188893336183266"><div><b>晚餐桌上的對話</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/zh-TW/080-dialogue-at-the-dinner-table.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-81"></a><a href="usecases/zh-TW/081-two-hands-meet-before-the-figures-dissolve.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5a6c6abc7b6bc201fe89.gif" alt="雙手相觸後消散的身影" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132559551576543376"><div><b>雙手相觸後消散的身影</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/zh-TW/081-two-hands-meet-before-the-figures-dissolve.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-82"></a><a href="usecases/zh-TW/082-a-masked-companion-in-a-photo-booth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68bfc2449fead3d4b308.gif" alt="和戴面具的同伴拍大頭貼" width="100%"></a><br><a href="https://x.com/neonnights11_11/status/2132619249026019351"><div><b>和戴面具的同伴拍大頭貼</b></div></a><a href="https://x.com/neonnights11_11"><div><sub>@neonnights11_11</sub></div></a><a href="usecases/zh-TW/082-a-masked-companion-in-a-photo-booth.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-83"></a><a href="usecases/zh-TW/083-a-cat-steals-a-fish.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b5eb0e5bb83327d955d3.gif" alt="貓咪偷魚" width="100%"></a><br><a href="https://x.com/nattcornelis/status/2132592414875689254"><div><b>貓咪偷魚</b></div></a><a href="https://x.com/nattcornelis"><div><sub>@nattcornelis</sub></div></a><a href="usecases/zh-TW/083-a-cat-steals-a-fish.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-84"></a><a href="usecases/zh-TW/084-a-crane-folds-back-into-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f5b79401737a94707b2d.gif" alt="紙鶴變回一張紙" width="100%"></a><br><a href="https://x.com/yarakashiyama_/status/2132585168032407958"><div><b>紙鶴變回一張紙</b></div></a><a href="https://x.com/yarakashiyama_"><div><sub>@yarakashiyama_</sub></div></a><a href="usecases/zh-TW/084-a-crane-folds-back-into-paper.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-85"></a><a href="usecases/zh-TW/085-faces-across-a-dimly-lit-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17bae5ffb83edc724fa3.gif" alt="隔著昏暗桌面的兩張臉" width="100%"></a><br><a href="https://x.com/HowThingsWork_/status/2132506248192893261"><div><b>隔著昏暗桌面的兩張臉</b></div></a><a href="https://x.com/HowThingsWork_"><div><sub>@HowThingsWork_</sub></div></a><a href="usecases/zh-TW/085-faces-across-a-dimly-lit-table.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-86"></a><a href="usecases/zh-TW/086-a-cat-steals-a-fish-shaped-pastry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b51eade8c97192bcee27.gif" alt="貓咪偷走魚形點心" width="100%"></a><br><a href="https://x.com/vert_ink/status/2132567483437793363"><div><b>貓咪偷走魚形點心</b></div></a><a href="https://x.com/vert_ink"><div><sub>@vert_ink</sub></div></a><a href="usecases/zh-TW/086-a-cat-steals-a-fish-shaped-pastry.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-87"></a><a href="usecases/zh-TW/087-a-student-reveals-her-test-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/df908bf3eedb2edfcde0.gif" alt="女學生亮出考試成績" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132267559143842075"><div><b>女學生亮出考試成績</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/zh-TW/087-a-student-reveals-her-test-score.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-88"></a><a href="usecases/zh-TW/088-a-handkerchief-under-a-shared-umbrella.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec705d047e06ddb5cbf9.gif" alt="共撐一把傘時遞出的手帕" width="100%"></a><br><a href="https://x.com/MadMax_Series/status/2132586378949238817"><div><b>共撐一把傘時遞出的手帕</b></div></a><a href="https://x.com/MadMax_Series"><div><sub>@MadMax_Series</sub></div></a><a href="usecases/zh-TW/088-a-handkerchief-under-a-shared-umbrella.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-89"></a><a href="usecases/zh-TW/089-two-friends-flee-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e2acfd835a3f5f437876.gif" alt="在雨中逃跑的兩個朋友" width="100%"></a><br><a href="https://x.com/Aygramm_/status/2132531508749746358"><div><b>在雨中逃跑的兩個朋友</b></div></a><a href="https://x.com/Aygramm_"><div><sub>@Aygramm_</sub></div></a><a href="usecases/zh-TW/089-two-friends-flee-in-the-rain.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-90"></a><a href="usecases/zh-TW/090-a-cat-acting-like-a-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba41dbfe9a9ebed94e04.gif" alt="貓咪最自然的模樣" width="100%"></a><br><a href="https://x.com/ailker/status/2132518481325117926"><div><b>貓咪最自然的模樣</b></div></a><a href="https://x.com/ailker"><div><sub>@ailker</sub></div></a><a href="usecases/zh-TW/090-a-cat-acting-like-a-cat.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-91"></a><a href="usecases/zh-TW/091-rabbits-join-a-year-end-toast.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e36a901e6923bc692611.gif" alt="兔子們在年終聚會乾杯" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132435704206798862"><div><b>兔子們在年終聚會乾杯</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/zh-TW/091-rabbits-join-a-year-end-toast.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-action"></a>
+
 ## ⚔️ 動作與身體互動
 
-<a id="case-31"></a>
-### 案例 31: [月下雲端雙人劍鬥](https://x.com/AiwithAmeliaa/status/2110782285691965754) (作者 [@AiwithAmeliaa](https://x.com/AiwithAmeliaa))
-
-**用這段畫面觀察多人動作、空中排程與服裝輪廓的連續性**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/video-c67c148695e9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/poster-c67c148695e9.jpg" alt="月下雲端雙人劍鬥" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-32"></a>
-### 案例 32: [跆拳道館內的雙人格鬥](https://x.com/Stevemnx3/status/2111039167090016566) (作者 [@Stevemnx3](https://x.com/Stevemnx3))
-
-**對照格鬥過程中的身體接觸、雙方距離與鏡頭位置**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/video-1ef935905f1c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/poster-1ef935905f1c.jpg" alt="跆拳道館內的雙人格鬥" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-33"></a>
-### 案例 33: [兩輛跑車穿越城市追逐](https://x.com/PromptSin/status/2111042013210825211) (作者 [@PromptSin](https://x.com/PromptSin))
-
-**觀察快速切換鏡位時車輛身份和運動方向的延續**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/video-61e7dd165825.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/poster-61e7dd165825.jpg" alt="兩輛跑車穿越城市追逐" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-34"></a>
-### 案例 34: [移動鏡頭下的拳擊交鋒](https://x.com/SirGlavan_/status/2110785627251704302) (作者 [@SirGlavan_](https://x.com/SirGlavan_))
-
-**觀察出拳、防守位移與近身接觸**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/video-0a6d9253b137.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/poster-0a6d9253b137.jpg" alt="移動鏡頭下的拳擊交鋒" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-35"></a>
-### 案例 35: [穿越爆炸街道的女戰士](https://x.com/Lisa__Rodin/status/2110771984024129887) (作者 [@Lisa__Rodin](https://x.com/Lisa__Rodin))
-
-**觀察固定角色與行駛車輛、煙霧及大規模背景特效的關係**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/video-e910366e89fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/poster-e910366e89fb.jpg" alt="穿越爆炸街道的女戰士" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-36"></a>
-### 案例 36: [少女與城市巨獸對峙](https://x.com/torotoromoney/status/2111026942489329670) (作者 [@torotoromoney](https://x.com/torotoromoney))
-
-**跟隨城市中的衝突場景，比較人物和巨獸的體量關係**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/video-699eced69da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/poster-699eced69da0.jpg" alt="少女與城市巨獸對峙" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-37"></a>
-### 案例 37: [穿過外星叢林的機械捕食者](https://x.com/Alin_Reaper05/status/2110996672343917052) (作者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**用公開 Prompt 觀察加速、環境反應和後退的手持視角**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/video-e28f30cd8013.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/poster-e28f30cd8013.jpg" alt="穿過外星叢林的機械捕食者" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/Alin_Reaper05/status/2110996674558530007)
-
-```
-A living mechanical predator with a glowing orange central eye moves through dense alien jungle vegetation, using long metallic limbs wrapped in pulsing flesh to pull itself between trees, organic tendrils grabbing branches while hydraulic joints extend and retract, the creature suddenly notices the camera and rapidly charges forward, handheld tracking camera retreats through foliage, branches break naturally, mud splashes, vines react realistically, intense acceleration, realistic weight and momentum, dark cinematic lighting, high-end creature VFX.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-38"></a>
-### 案例 38: [騎手在戰場上持長槍交鋒](https://x.com/alifcoder/status/2110980799264903190) (作者 [@alifcoder](https://x.com/alifcoder))
-
-**觀察開闊戰場中的騎手互動、馬匹運動與武器接觸**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/video-98d16e333c2b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/poster-98d16e333c2b.jpg" alt="騎手在戰場上持長槍交鋒" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-39"></a>
-### 案例 39: [空手道交手與地墊接觸](https://x.com/WuxiaRocks/status/2110962012100653419) (作者 [@WuxiaRocks](https://x.com/WuxiaRocks))
-
-**觀察格鬥人物與地墊之間的接觸**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/video-0a576d72f135.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/poster-0a576d72f135.jpg" alt="空手道交手與地墊接觸" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-40"></a>
-### 案例 40: [便利店員工與格鬥者交手](https://x.com/seisei_ai_1st/status/2110853231316496547) (作者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**觀察帶日語對白的動作樣例中的近身接觸與場景連續性**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/video-1b049353be78.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/poster-1b049353be78.jpg" alt="便利店員工與格鬥者交手" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-41"></a>
-### 案例 41: [石臺上的鎧甲奇幻格鬥](https://x.com/AIWarper/status/2110833050955526292) (作者 [@AIWarper](https://x.com/AIWarper))
-
-**觀察關鍵幀驅動的風格化戰鬥中的動作排程**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/video-b680150c5bc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/poster-b680150c5bc2.jpg" alt="石臺上的鎧甲奇幻格鬥" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-42"></a>
-### 案例 42: [貓咪穿越夜間城鎮](https://x.com/umesh_ai/status/2110797373584887907) (作者 [@umesh_ai](https://x.com/umesh_ai))
-
-**復製作者的一鏡到底 Prompt，探索相連室內外空間中的快速運動**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/video-074081e6557c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/poster-074081e6557c.jpg" alt="貓咪穿越夜間城鎮" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/umesh_ai/status/2110797376827035806)
-
-```
-An amateur handheld recording in third-person perspective rapidly follows a cat through its nighttime adventures in one continuous shot, with no cuts, no stopping, and no pause. The sequence feels like fast-forward, showing all the curious, mischievous, funny, and chaotic things a cat might do while the town, house, garden, and everything around it are half-asleep.The cat races through about ten places a cat would naturally explore at night, each one flowing into the next in a single continuous chase: a quiet bedroom, a dim hallway, a kitchen, a living room, a backyard garden, a fence line, a garage, a rooftop, a tree, and a sleepy street or alley. The camera is shaky and imperfect, always struggling to keep up as it follows close behind. In every location, the cat causes some kind of chaos. In the bedroom it jumps onto furniture and disturbs sleeping people. In the hallway it sends small objects tumbling. In the kitchen it knocks items off the counter. In the living room it darts across shelves and tips things over. In the garden it rustles plants, digs, or startles birds. On the fence it rattles loose objects. In the garage it weaves through clutter and causes things to wobble or fall. On the rooftop it skids across surfaces and startles other animals. In the tree it shakes branches and scatters leaves. In the street or alley it darts through trash, shadows, and unexpected little messes, always leaving brief chaos behind before sprinting onward.The cat behaves like a restless, curious nighttime troublemaker: climbing, leaping, squeezing through gaps, chasing tiny movements, staring at strange things, swatting objects, knocking things over, and vanishing into corners before bursting back out again. Every scene should contain a clear action, reaction, or small disaster caused by the cat.Everything around it feels sleepy and still, with dark houses, quiet gardens, dim windows, silent rooftops, and empty streets. The contrast is that the cat is pure energy, moving so quickly that the world smears into motion blur and fragmented glimpses of chaos. The overall feeling is funny, lively, mischievous, and cinematic, like a whole secret night of cat behavior compressed into one rapid continuous chase.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-43"></a>
-### 案例 43: [雨中森林裡的武士對決](https://x.com/AI__TSUBAKI/status/2110796958935978171) (作者 [@AI__TSUBAKI](https://x.com/AI__TSUBAKI))
-
-**觀察雨景格鬥中的服裝穩定性與武器接觸**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/video-428a2ca3573f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/poster-428a2ca3573f.jpg" alt="雨中森林裡的武士對決" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-44"></a>
-### 案例 44: [樹林中黑衣女性的動作片段](https://x.com/OxBairan/status/2110785228155560230) (作者 [@OxBairan](https://x.com/OxBairan))
-
-**對照同一林間動作場景的不同編碼版本，觀察姿勢與鏡頭運動**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/video-e86261e950fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/poster-e86261e950fa.jpg" alt="樹林中黑衣女性的動作片段" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-45"></a>
-### 案例 45: [紅紙鳥對抗紫色章魚](https://x.com/AIwithkhan/status/2111128321262276695) (作者 [@AIwithkhan](https://x.com/AIwithkhan))
-
-**觀察小型飛行主體與大型拼裝生物之間的互動**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/video-d6f35850335e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/poster-d6f35850335e.jpg" alt="紅紙鳥對抗紫色章魚" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-46"></a>
-### 案例 46: [籃球運動員飛身扣籃](https://x.com/leilamakes/status/2111108072236060864) (作者 [@leilamakes](https://x.com/leilamakes))
-
-**觀察身體軌跡、籃球位置與籃筐接觸**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/video-d1fcc959cdd5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/poster-d1fcc959cdd5.jpg" alt="籃球運動員飛身扣籃" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-84"></a>
-### 案例 84: [念力走廊對戰：Kling 4.0 Flash](https://x.com/AiwithBloodline/status/2111701480545878026) (作者 [@AiwithBloodline](https://x.com/AiwithBloodline))
-
-**透過懸浮道具、環形衝擊波和主角克制的動作編排走廊打鬥**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/video-3bfa8f39828b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/poster-3bfa8f39828b.jpg" alt="念力走廊對戰：Kling 4.0 Flash" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/AiwithBloodline/status/2111701480545878026)
-
-```
-In a telekinetic action scene, a 17-year-old South Korean high school boy wearing a white short-sleeved school shirt, a loosely fitted dark tie, and gray school trousers stands calmly in the middle of a corridor. He is being attacked from both sides; some attackers, wearing brown school uniform jackets, wield short sticks, while others are dressed as black ninjas, creating a tense standoff in the corridor. As the enemies rush towards him, the boy unleashes a powerful telekinetic attack. Suddenly, everything around him enters a state of weightlessness and time freezes. Dozens of items—open textbooks, notebooks, a red soda can, and a wooden school chair—leave the ground, perfectly suspended in mid-air. The attackers, caught in their lunging movements, are frozen in mid-air by an invisible force. Paper pages, scraps of paper, and dust float and swirl around him weightlessly. The camera slowly zooms in on the boy, perfectly freezing the chaotic corridor in the telekinetic-induced state of stillness and suspension. In the extreme stillness of the slowly zooming-in, frozen image, the boy's calm eyes narrow slightly. Immediately afterward, he calmly raises his right hand, his fingers loosely clenched, and then makes a light yet decisive flick of his sleeve to either side of his body. In an instant, frozen time and gravity seem to explode with this subtle gesture. A low rumble echoes in the air, and dozens of objects that had been suspended in mid-air—a heavy wooden school chair, scattered textbooks, and even the red soda can—transform into a dense projection, carrying powerful air currents, and are precisely launched towards the enemies attacking from both sides. At the same time, an invisible circular psychic shockwave violently spreads out from the boy. The brown-uniformed attackers and black-clad ninjas, who had been frozen in mid-air, are instantly struck by this immense force, their bodies jolted violently, and they are sent flying backward like kites with broken strings to either end of the corridor. As gravity instantly returns, the wooden chairs shatter upon impact, textbooks scatter into a flurry of pages, and with the dull thud of heavy objects hitting the ground, the attackers collapse onto the corridor floor, incapacitated. Silence returns to the corridor, broken only by countless tattered papers and fine dust drifting slowly in the air. The aftershocks of the shockwave ruffle the boy's bangs and black hair. He remains composed, not even glancing at his fallen opponents. The boy slowly lowers his right hand, raises his slender left hand, and gracefully and calmly tucks a strand of black hair behind his ear, revealing his sharp, youthful, and serene profile. The camera freezes on this moment, with white papers falling around him like snowflakes, highlighting his still figure in a white short-sleeved school shirt, dark tie, and gray school trousers. Then, the image slowly fades out.
-```
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-92"></a><a href="usecases/zh-TW/092-a-battle-in-red-and-black.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/555d4880ae37b700d05f.gif" alt="紅與黑的戰鬥" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132211524928508017"><div><b>紅與黑的戰鬥</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/zh-TW/092-a-battle-in-red-and-black.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-93"></a><a href="usecases/zh-TW/093-volleyball-at-the-net.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80c1c6b984239b28912b.gif" alt="排球網前的攻防" width="100%"></a><br><a href="https://x.com/YuchuanAiDir/status/2132440010838417442"><div><b>排球網前的攻防</b></div></a><a href="https://x.com/YuchuanAiDir"><div><sub>@YuchuanAiDir</sub></div></a><a href="usecases/zh-TW/093-volleyball-at-the-net.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-94"></a><a href="usecases/zh-TW/094-a-standoff-above-cracked-stone.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/84017b5ba7ffae7828a0.gif" alt="裂石上的對峙" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132185229800730888"><div><b>裂石上的對峙</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/zh-TW/094-a-standoff-above-cracked-stone.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-95"></a><a href="usecases/zh-TW/095-a-burst-of-light-over-a-white-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/268f73f99e78b149910d.gif" alt="白色大地上的閃光" width="100%"></a><br><a href="https://x.com/tumayouzi2776/status/2132545090480673003"><div><b>白色大地上的閃光</b></div></a><a href="https://x.com/tumayouzi2776"><div><sub>@tumayouzi2776</sub></div></a><a href="usecases/zh-TW/095-a-burst-of-light-over-a-white-landscape.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-96"></a><a href="usecases/zh-TW/096-a-dunk-from-below.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/558725454cd0c6869fc3.gif" alt="從下方仰拍灌籃" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132316492444377377"><div><b>從下方仰拍灌籃</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/zh-TW/096-a-dunk-from-below.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-97"></a><a href="usecases/zh-TW/097-a-clash-among-white-columns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/54ec74ddc6f6f9e432ca.gif" alt="白色廊柱間的交鋒" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132440228300214604"><div><b>白色廊柱間的交鋒</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/zh-TW/097-a-clash-among-white-columns.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-98"></a><a href="usecases/zh-TW/098-an-arm-cannon-against-a-tentacled-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/44ad1f0a709558c5310c.gif" alt="用手臂上的大砲迎戰觸手機械" width="100%"></a><br><a href="https://x.com/suji_pop/status/2132317903064359040"><div><b>用手臂上的大砲迎戰觸手機械</b></div></a><a href="https://x.com/suji_pop"><div><sub>@suji_pop</sub></div></a><a href="usecases/zh-TW/098-an-arm-cannon-against-a-tentacled-machine.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-99"></a><a href="usecases/zh-TW/099-a-red-scarf-in-a-dragons-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f9c1c348f105d56c0f8.gif" alt="龍焰中的紅圍巾" width="100%"></a><br><a href="https://x.com/shishirdotai/status/2132487522102247798"><div><b>龍焰中的紅圍巾</b></div></a><a href="https://x.com/shishirdotai"><div><sub>@shishirdotai</sub></div></a><a href="usecases/zh-TW/099-a-red-scarf-in-a-dragons-fire.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-100"></a><a href="usecases/zh-TW/100-a-fight-in-a-green-stairwell.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5d22f5e7a8145bbca61.gif" alt="綠色樓梯間的打鬥" width="100%"></a><br><a href="https://x.com/lexx_aura/status/2132428294209286212"><div><b>綠色樓梯間的打鬥</b></div></a><a href="https://x.com/lexx_aura"><div><sub>@lexx_aura</sub></div></a><a href="usecases/zh-TW/100-a-fight-in-a-green-stairwell.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-101"></a><a href="usecases/zh-TW/101-a-fight-over-cracked-ground.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6682c86cfcc264f6c99.gif" alt="龜裂大地上的激戰" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132271957051916341"><div><b>龜裂大地上的激戰</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/zh-TW/101-a-fight-over-cracked-ground.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-102"></a><a href="usecases/zh-TW/102-a-duel-at-a-waterfall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0689f7448598a9da304.gif" alt="瀑布前的決鬥" width="100%"></a><br><a href="https://x.com/andy_429z/status/2132452255123329123"><div><b>瀑布前的決鬥</b></div></a><a href="https://x.com/andy_429z"><div><sub>@andy_429z</sub></div></a><a href="usecases/zh-TW/102-a-duel-at-a-waterfall.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-103"></a><a href="usecases/zh-TW/103-a-long-robe-in-a-sword-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64bc680ebd517ef4c308.gif" alt="劍鬥中飄動的長袍" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132458362919157887"><div><b>劍鬥中飄動的長袍</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/zh-TW/103-a-long-robe-in-a-sword-fight.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-104"></a><a href="usecases/zh-TW/104-a-one-on-one-basketball-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dabd81c329f8681c9c11.gif" alt="籃球場上的一對一" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132267015515890149"><div><b>籃球場上的一對一</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/zh-TW/104-a-one-on-one-basketball-game.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-105"></a><a href="usecases/zh-TW/105-a-street-fight-moves-to-the-rooftops.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68c9152778bfa6b984d5.gif" alt="從街頭一路打上屋頂" width="100%"></a><br><a href="https://x.com/saizarkzs/status/2132514488046018661"><div><b>從街頭一路打上屋頂</b></div></a><a href="https://x.com/saizarkzs"><div><sub>@saizarkzs</sub></div></a><a href="usecases/zh-TW/105-a-street-fight-moves-to-the-rooftops.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-106"></a><a href="usecases/zh-TW/106-a-street-crumbles-underfoot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4d84384d59dca5bbd34.gif" alt="在腳下崩塌的街道" width="100%"></a><br><a href="https://x.com/GrandVisionsAI/status/2132541579776741398"><div><b>在腳下崩塌的街道</b></div></a><a href="https://x.com/GrandVisionsAI"><div><sub>@GrandVisionsAI</sub></div></a><a href="usecases/zh-TW/106-a-street-crumbles-underfoot.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-107"></a><a href="usecases/zh-TW/107-nezha-and-wukong-fight-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8a6f250f42992f4825b.gif" alt="哪吒與悟空大戰雲端" width="100%"></a><br><a href="https://x.com/FonBorri/status/2132476285964419182"><div><b>哪吒與悟空大戰雲端</b></div></a><a href="https://x.com/FonBorri"><div><sub>@FonBorri</sub></div></a><a href="usecases/zh-TW/107-nezha-and-wukong-fight-above-the-clouds.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-108"></a><a href="usecases/zh-TW/108-mechs-among-ruined-arches.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3bc78f646551dad971be.gif" alt="斷垣殘拱間的機甲" width="100%"></a><br><a href="https://x.com/n__deborah/status/2132499637143732538"><div><b>斷垣殘拱間的機甲</b></div></a><a href="https://x.com/n__deborah"><div><sub>@n__deborah</sub></div></a><a href="usecases/zh-TW/108-mechs-among-ruined-arches.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-109"></a><a href="usecases/zh-TW/109-a-dogfight-above-a-warship.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6bb16d17576f1b99e1.gif" alt="軍艦上空的纏鬥" width="100%"></a><br><a href="https://x.com/nijokestu/status/2132526349344530564"><div><b>軍艦上空的纏鬥</b></div></a><a href="https://x.com/nijokestu"><div><sub>@nijokestu</sub></div></a><a href="usecases/zh-TW/109-a-dogfight-above-a-warship.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-110"></a><a href="usecases/zh-TW/110-a-dunk-seen-through-the-rim.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7c6d8073379e4b881c20.gif" alt="透過籃框看灌籃" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132435655686869422"><div><b>透過籃框看灌籃</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/zh-TW/110-a-dunk-seen-through-the-rim.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-111"></a><a href="usecases/zh-TW/111-a-duel-in-windblown-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9c6918a4a01439f6e4c1.gif" alt="風起草原的決鬥" width="100%"></a><br><a href="https://x.com/kate_osita_/status/2132496974264111218"><div><b>風起草原的決鬥</b></div></a><a href="https://x.com/kate_osita_"><div><sub>@kate_osita_</sub></div></a><a href="usecases/zh-TW/111-a-duel-in-windblown-grass.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-112"></a><a href="usecases/zh-TW/112-running-along-a-mechanical-dragon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3697dc83c8a16a24a297.gif" alt="沿著機械龍的背奔跑" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132322489770631409"><div><b>沿著機械龍的背奔跑</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/zh-TW/112-running-along-a-mechanical-dragon.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-113"></a><a href="usecases/zh-TW/113-a-fight-inside-a-whirlpool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98e133b44f20ac7be7ec.gif" alt="漩渦裡的戰鬥" width="100%"></a><br><a href="https://x.com/lansenai/status/2132512155547361711"><div><b>漩渦裡的戰鬥</b></div></a><a href="https://x.com/lansenai"><div><sub>@lansenai</sub></div></a><a href="usecases/zh-TW/113-a-fight-inside-a-whirlpool.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-114"></a><a href="usecases/zh-TW/114-a-fighter-enters-a-dim-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/546d3745065367785ae1.gif" alt="走進昏暗競技場的戰士" width="100%"></a><br><a href="https://x.com/00alpius/status/2132553596126515569"><div><b>走進昏暗競技場的戰士</b></div></a><a href="https://x.com/00alpius"><div><sub>@00alpius</sub></div></a><a href="usecases/zh-TW/114-a-fighter-enters-a-dim-arena.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-115"></a><a href="usecases/zh-TW/115-a-glowing-duel-in-a-dark-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bab8570a90bf6c8933e3.gif" alt="暗廳裡迸出強光的決鬥" width="100%"></a><br><a href="https://x.com/kiuzyx/status/2132536879178534923"><div><b>暗廳裡迸出強光的決鬥</b></div></a><a href="https://x.com/kiuzyx"><div><sub>@kiuzyx</sub></div></a><a href="usecases/zh-TW/115-a-glowing-duel-in-a-dark-hall.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-116"></a><a href="usecases/zh-TW/116-circling-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ae6209cbac68d47f038.gif" alt="繞著交手的兩人運鏡" width="100%"></a><br><a href="https://x.com/WuxiaRocks/status/2132318536609702377"><div><b>繞著交手的兩人運鏡</b></div></a><a href="https://x.com/WuxiaRocks"><div><sub>@WuxiaRocks</sub></div></a><a href="usecases/zh-TW/116-circling-two-fighters.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-117"></a><a href="usecases/zh-TW/117-a-chef-wields-a-flaming-wok.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/74050c1d949916209a4f.gif" alt="揮舞火焰炒鍋的廚師" width="100%"></a><br><a href="https://x.com/TechieBySA/status/2132584999790735855"><div><b>揮舞火焰炒鍋的廚師</b></div></a><a href="https://x.com/TechieBySA"><div><sub>@TechieBySA</sub></div></a><a href="usecases/zh-TW/117-a-chef-wields-a-flaming-wok.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-118"></a><a href="usecases/zh-TW/118-a-clock-staff-against-stone-fists.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/222cc00c0070faf6d1fa.gif" alt="時鐘法杖對上石拳" width="100%"></a><br><a href="https://x.com/RowanKloos/status/2132562104724946969"><div><b>時鐘法杖對上石拳</b></div></a><a href="https://x.com/RowanKloos"><div><sub>@RowanKloos</sub></div></a><a href="usecases/zh-TW/118-a-clock-staff-against-stone-fists.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-119"></a><a href="usecases/zh-TW/119-a-desert-fight-against-machines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22a30062184efd4d3049.gif" alt="在沙漠迎戰機械" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132604541275414867"><div><b>在沙漠迎戰機械</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/zh-TW/119-a-desert-fight-against-machines.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-120"></a><a href="usecases/zh-TW/120-a-fight-in-a-hotel-corridor.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6f95af970bbecc07bdd8.gif" alt="飯店走廊的打鬥" width="100%"></a><br><a href="https://x.com/DataChaz/status/2132573568601133361"><div><b>飯店走廊的打鬥</b></div></a><a href="https://x.com/DataChaz"><div><sub>@DataChaz</sub></div></a><a href="usecases/zh-TW/120-a-fight-in-a-hotel-corridor.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-121"></a><a href="usecases/zh-TW/121-a-wooden-floor-breaks-in-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/154ca50d98a7cc8bb743.gif" alt="決鬥時碎裂的木地板" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132371890203513311"><div><b>決鬥時碎裂的木地板</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/zh-TW/121-a-wooden-floor-breaks-in-a-duel.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-122"></a><a href="usecases/zh-TW/122-a-blast-cuts-from-ink-to-orbit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76f6a73ad57605554fe1.gif" alt="從墨線切到軌道上的爆炸" width="100%"></a><br><a href="https://x.com/nanyuan0412/status/2132500804649271638"><div><b>從墨線切到軌道上的爆炸</b></div></a><a href="https://x.com/nanyuan0412"><div><sub>@nanyuan0412</sub></div></a><a href="usecases/zh-TW/122-a-blast-cuts-from-ink-to-orbit.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-123"></a><a href="usecases/zh-TW/123-a-badminton-rally.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34d394ee04dae3b29d5f.gif" alt="羽球場上的來回對打" width="100%"></a><br><a href="https://x.com/TechTalkNAVI/status/2132321309770256653"><div><b>羽球場上的來回對打</b></div></a><a href="https://x.com/TechTalkNAVI"><div><sub>@TechTalkNAVI</sub></div></a><a href="usecases/zh-TW/123-a-badminton-rally.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-124"></a><a href="usecases/zh-TW/124-a-fight-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/505c817b803608ce5b05.gif" alt="雨中激戰" width="100%"></a><br><a href="https://x.com/hazemoriartyy/status/2132583557944213704"><div><b>雨中激戰</b></div></a><a href="https://x.com/hazemoriartyy"><div><sub>@hazemoriartyy</sub></div></a><a href="usecases/zh-TW/124-a-fight-in-the-rain.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-125"></a><a href="usecases/zh-TW/125-a-continuous-take-in-a-boathouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbf439fd3615889e8f68.gif" alt="從船屋出發的長鏡頭" width="100%"></a><br><a href="https://x.com/HBCoop_/status/2132219829042258103"><div><b>從船屋出發的長鏡頭</b></div></a><a href="https://x.com/HBCoop_"><div><sub>@HBCoop_</sub></div></a><a href="usecases/zh-TW/125-a-continuous-take-in-a-boathouse.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-126"></a><a href="usecases/zh-TW/126-two-fights-in-drawn-and-rendered-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f3e4cfa45e814434d3fe.gif" alt="線稿和立體算圖的兩場打鬥" width="100%"></a><br><a href="https://x.com/Ryan_blake_ai/status/2132507278687584681"><div><b>線稿和立體算圖的兩場打鬥</b></div></a><a href="https://x.com/Ryan_blake_ai"><div><sub>@Ryan_blake_ai</sub></div></a><a href="usecases/zh-TW/126-two-fights-in-drawn-and-rendered-styles.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-127"></a><a href="usecases/zh-TW/127-a-ninja-runs-through-flames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8231922ef38b8aa34a5.gif" alt="穿越火焰的忍者" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132309609742483939"><div><b>穿越火焰的忍者</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/zh-TW/127-a-ninja-runs-through-flames.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-128"></a><a href="usecases/zh-TW/128-a-duel-on-a-flooded-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a8f40ff930c70931e09.gif" alt="積水屋頂上的決鬥" width="100%"></a><br><a href="https://x.com/minchoi/status/2132570813274771690"><div><b>積水屋頂上的決鬥</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/zh-TW/128-a-duel-on-a-flooded-rooftop.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-129"></a><a href="usecases/zh-TW/129-chasing-a-ball-without-a-cut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f20fa763ea5e35cc8b33.gif" alt="一鏡到底追著球跑" width="100%"></a><br><a href="https://x.com/whorange__/status/2132542835513864408"><div><b>一鏡到底追著球跑</b></div></a><a href="https://x.com/whorange__"><div><sub>@whorange__</sub></div></a><a href="usecases/zh-TW/129-chasing-a-ball-without-a-cut.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-130"></a><a href="usecases/zh-TW/130-a-server-dodges-blows-with-a-bowl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01c1880bc9666013b7b6.gif" alt="端著碗閃躲攻擊的服務生" width="100%"></a><br><a href="https://x.com/plusxbt/status/2132628169283010602"><div><b>端著碗閃躲攻擊的服務生</b></div></a><a href="https://x.com/plusxbt"><div><sub>@plusxbt</sub></div></a><a href="usecases/zh-TW/130-a-server-dodges-blows-with-a-bowl.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-131"></a><a href="usecases/zh-TW/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0998bb8edfcaa81cd892.gif" alt="夕陽下的屋頂女劍士" width="100%"></a><br><a href="https://x.com/SteticIA/status/2132563187778068758"><div><b>夕陽下的屋頂女劍士</b></div></a><a href="https://x.com/SteticIA"><div><sub>@SteticIA</sub></div></a><a href="usecases/zh-TW/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-132"></a><a href="usecases/zh-TW/132-a-stone-shell-forms-around-a-boy.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/526bb0ad54b79689ca61.gif" alt="男孩身邊逐漸合攏的石殼" width="100%"></a><br><a href="https://x.com/dinggenius2202/status/2132525496625983970"><div><b>男孩身邊逐漸合攏的石殼</b></div></a><a href="https://x.com/dinggenius2202"><div><sub>@dinggenius2202</sub></div></a><a href="usecases/zh-TW/132-a-stone-shell-forms-around-a-boy.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-133"></a><a href="usecases/zh-TW/133-red-gloves-in-the-ring.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/47dde4a4b12e5dd9d151.gif" alt="擂台上的紅拳套" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132629367369204014"><div><b>擂台上的紅拳套</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/zh-TW/133-red-gloves-in-the-ring.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-134"></a><a href="usecases/zh-TW/134-a-witch-fights-a-giant-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/eaf46336ecd4694e433e.gif" alt="女巫在雨中迎戰巨人" width="100%"></a><br><a href="https://x.com/Genzoh1/status/2132622044114395180"><div><b>女巫在雨中迎戰巨人</b></div></a><a href="https://x.com/Genzoh1"><div><sub>@Genzoh1</sub></div></a><a href="usecases/zh-TW/134-a-witch-fights-a-giant-in-the-rain.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-135"></a><a href="usecases/zh-TW/135-a-motorbike-squeezes-past-a-tram.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/51214e41698243504d84.gif" alt="擦著電車駛過的機車" width="100%"></a><br><a href="https://x.com/soniacuts/status/2132595388356153442"><div><b>擦著電車駛過的機車</b></div></a><a href="https://x.com/soniacuts"><div><sub>@soniacuts</sub></div></a><a href="usecases/zh-TW/135-a-motorbike-squeezes-past-a-tram.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-136"></a><a href="usecases/zh-TW/136-tracking-a-skater-downhill.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa25fe2342928853a976.gif" alt="跟拍下坡的滑板玩家" width="100%"></a><br><a href="https://x.com/Thiagorguez/status/2132560431034360000"><div><b>跟拍下坡的滑板玩家</b></div></a><a href="https://x.com/Thiagorguez"><div><sub>@Thiagorguez</sub></div></a><a href="usecases/zh-TW/136-tracking-a-skater-downhill.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-137"></a><a href="usecases/zh-TW/137-a-chase-through-a-noodle-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6145e8ecee23d8dc5705.gif" alt="穿梭麵店的追逐戲" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132494095604166842"><div><b>穿梭麵店的追逐戲</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/zh-TW/137-a-chase-through-a-noodle-shop.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-138"></a><a href="usecases/zh-TW/138-a-forest-creature-faces-a-knife.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d56bb56a9a96053652cf.gif" alt="森林生物遇上刀鋒" width="100%"></a><br><a href="https://x.com/wakawakkachan/status/2132444075131609189"><div><b>森林生物遇上刀鋒</b></div></a><a href="https://x.com/wakawakkachan"><div><sub>@wakawakkachan</sub></div></a><a href="usecases/zh-TW/138-a-forest-creature-faces-a-knife.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-139"></a><a href="usecases/zh-TW/139-a-sword-arc-through-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ad9bf4df1227ba46b569.gif" alt="劍光劃過廢墟之城" width="100%"></a><br><a href="https://x.com/morpphhhaw/status/2132539905318305944"><div><b>劍光劃過廢墟之城</b></div></a><a href="https://x.com/morpphhhaw"><div><sub>@morpphhhaw</sub></div></a><a href="usecases/zh-TW/139-a-sword-arc-through-a-ruined-city.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-140"></a><a href="usecases/zh-TW/140-flaming-fists-against-black-claws.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/60b356e313d166088644.gif" alt="火焰雙拳對上黑色利爪" width="100%"></a><br><a href="https://x.com/naoyuki_okada/status/2132385705469129187"><div><b>火焰雙拳對上黑色利爪</b></div></a><a href="https://x.com/naoyuki_okada"><div><sub>@naoyuki_okada</sub></div></a><a href="usecases/zh-TW/140-flaming-fists-against-black-claws.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-141"></a><a href="usecases/zh-TW/141-a-rooftop-duel-from-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34e5fb886b49331adc40.gif" alt="從漫畫分格走出的屋頂決鬥" width="100%"></a><br><a href="https://x.com/wandermist/status/2132584862657736997"><div><b>從漫畫分格走出的屋頂決鬥</b></div></a><a href="https://x.com/wandermist"><div><sub>@wandermist</sub></div></a><a href="usecases/zh-TW/141-a-rooftop-duel-from-manga-panels.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-142"></a><a href="usecases/zh-TW/142-a-white-creature-on-the-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10de8c4e38b61e06978c.gif" alt="草地上的白色生物" width="100%"></a><br><a href="https://x.com/YapayZekaSerisi/status/2132564960748433773"><div><b>草地上的白色生物</b></div></a><a href="https://x.com/YapayZekaSerisi"><div><sub>@YapayZekaSerisi</sub></div></a><a href="usecases/zh-TW/142-a-white-creature-on-the-grass.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-143"></a><a href="usecases/zh-TW/143-a-clash-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2cafe864d9d6eb0103f7.gif" alt="高樓之間的激戰" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132559928028287035"><div><b>高樓之間的激戰</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/zh-TW/143-a-clash-between-high-rise-buildings.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-game"></a>
+
 ## 🎮 遊戲與載具概念
 
-<a id="case-47"></a>
-### 案例 47: [賞金獵人風格的遊戲概念](https://x.com/NyaiiBubu/status/2111040233387200905) (作者 [@NyaiiBubu](https://x.com/NyaiiBubu))
-
-**將片段作為結合人物動作和對白的遊戲預告場景參考**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/video-96e6493c7d87.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/poster-96e6493c7d87.jpg" alt="賞金獵人風格的遊戲概念" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-48"></a>
-### 案例 48: [飛車衝上夜間巨型坡道](https://x.com/higgsfield_ai/status/2110937478492479783) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察巨型坡道上的車輛運動與鏡頭構圖**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/video-9f0ea0939850.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/poster-9f0ea0939850.jpg" alt="飛車衝上夜間巨型坡道" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-49"></a>
-### 案例 49: [日落海岸公路上的跑車競速](https://x.com/higgsfield_ai/status/2110928479734964409) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察競速影片概念中的追逐鏡頭、光線和儀表式疊層**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/video-94729ec66a60.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/poster-94729ec66a60.jpg" alt="日落海岸公路上的跑車競速" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-50"></a>
-### 案例 50: [戰鬥機飛越海島環境](https://x.com/higgsfield_ai/status/2110925937634410612) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**用樣片觀察飛行鏡頭的運動和遊戲介面構圖**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/video-06b6b22e3e0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/poster-06b6b22e3e0e.jpg" alt="戰鬥機飛越海島環境" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-51"></a>
-### 案例 51: [角色在浮空島之間滑翔](https://x.com/higgsfield_ai/status/2110922885141606859) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察第三人稱影片概念從狹窄空間轉入寬闊空景的方式**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/video-41fca9f81d16.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/poster-41fca9f81d16.jpg" alt="角色在浮空島之間滑翔" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-52"></a>
-### 案例 52: [跟隨騎手的摩托競速概念](https://x.com/higgsfield_ai/status/2110915957833248859) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察遊戲式影片中的摩托動作、追逐鏡頭距離與賽道照明**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/video-6fbf86005055.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/poster-6fbf86005055.jpg" alt="跟隨騎手的摩托競速概念" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-53"></a>
-### 案例 53: [第一人稱港口射擊場景](https://x.com/higgsfield_ai/status/2110905436371370009) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**復製作者按時間分段的戰術射擊要求，定義十五秒視覺目標**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/video-d66668c4a4fe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/poster-d66668c4a4fe.jpg" alt="第一人稱港口射擊場景" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/higgsfield_ai/status/2110906696851955916)
-
-```
-15-second horizontal 16:9 1080p first-person gameplay recording of a competitive 5v5 tactical shooter in team elimination mode, captured straight from a PC screen. Modern next-gen competitive shooter graphics: bright, clean, readable daylight, crisp PBR materials, high frame rate, sharp image. Pure first-person view: the player's hands in purple tactical gloves hold an original assault rifle with a flashy custom skin of hot-pink and teal graffiti patterns, positioned in the lower right of the frame. Clean screen with the HUD turned off: the only on-screen element is a small green crosshair in the center. There is no minimap, no kill feed, no health, ammo or money counters, no timer and no banners. Snappy competitive movement with quick peeks, crouching, strafing and precise flicks. The whole video is one continuous round with no cinematic cuts.
-
-Setting: a sunny Asian harbor market district at midday, an original competitive map. There are narrow alleys between stacked, faded red, blue and yellow shipping containers, sun-bleached concrete, stalls with colorful canvas tarps and hanging paper lanterns, food carts, wooden crates and fish barrels, metal stairs and catwalks, corrugated metal walls, an open harbor basin of deep blue-green water with moored wooden fishing boats and floating pontoons, cranes on the docks in the background, and colorful painted shop signs made of abstract shapes, not letters. Bright high sun, clear blue sky with a few clouds, hard crisp shadows, seagulls in the distance and sunlight glittering on the water.
-
-[00:00–00:02] The player strafes out from behind a shipping container, flicks onto an enemy soldier at the alley entrance and drops him with a short burst. The enemy ragdolls onto the concrete.
-[00:02–00:04] He sprints along the containers, wide-swings around a stack of crates and drops an enemy hiding behind them with a quick two-shot tap.
-[00:04–00:06] He jiggle-peeks the corner of a market stall and lands a clean headshot on an enemy on the catwalk.
-[00:06–00:08] He hops down from the pier onto a floating wooden pontoon at the edge of the harbor basin and casually reloads with a fast magazine swap while moving along the planks.
-[00:08–00:10] He advances along the pontoons between moored wooden fishing boats and taps an enemy standing on a boat deck. The body ragdolls off the deck and drops into the water with a splash.
-[00:10–00:11] He throws a smoke grenade ahead onto the dock. It bounces across the wooden planks, then pops, and thick grey smoke spreads over the pier in the sunlight.
-[00:11–00:13] Two enemies push out of the smoke along the dock. He sprays and taps them down; bullet impacts kick up wood splinters from the planks and small splashes in the water. Both enemies ragdoll onto the dock.
-[00:13–00:15] The round is won. Standing alone on the pontoon in the middle of the harbor, he glances down at the sunlit water lapping against the boards, then looks back up and inspects his rifle with a stylish flip animation.
-
-Style: authentic competitive esports gameplay footage that looks like a real ranked match caught on stream, with confident, clean play. Readable action, stable first-person camera with natural view bob and recoil, sharp, high detail, bright saturated daylight colors. No real-world text, no words, no brand logos, no watermark, no IP characters or maps.
-
-Audio: competitive shooter sound design, with punchy rifle bursts with echo off the containers, shell casings clinking on concrete and wood, footsteps on concrete and hollow wooden planks, bullet impacts on wood and metal with small water splashes, a smoke grenade hiss, a crisp magazine reload, seagulls, lapping water against the boats, distant harbor horns and a short round-win sting at the end. No dialogue.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-54"></a>
-### 案例 54: [未來城市中的飛行汽車](https://x.com/YapayZekaSerisi/status/2111104253817155607) (作者 [@YapayZekaSerisi](https://x.com/YapayZekaSerisi))
-
-**透過概念畫面觀察街面駕駛、飛行和城市地標之間的轉換**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/video-78d337068f01.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/poster-78d337068f01.jpg" alt="未來城市中的飛行汽車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-55"></a>
-### 案例 55: [警車追逐穿城飛車](https://x.com/higgsfield_ai/status/2111235977406763103) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察追逐鏡頭概念如何結合地面車流與騰空動作**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/video-d291f74977e7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/poster-d291f74977e7.jpg" alt="警車追逐穿城飛車" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-56"></a>
-### 案例 56: [海濱駕駛轉入直升機飛行](https://x.com/frameo_ai/status/2111097408633639000) (作者 [@frameo_ai](https://x.com/frameo_ai))
-
-**觀察跑車、步行人物和空中鏡頭之間的轉換**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/video-31d433ad4429.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/poster-31d433ad4429.jpg" alt="海濱駕駛轉入直升機飛行" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-91"></a>
-### 案例 91: [LEGO 風格的方程式賽車](https://x.com/YaseenK7212/status/2111543022001279047) (作者 [@YaseenK7212](https://x.com/YaseenK7212))
-
-**透過積木車手、賽道機位和賽車近景安排競速鏡頭**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/video-a4735e7348c9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/poster-a4735e7348c9.jpg" alt="LEGO 風格的方程式賽車" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-144"></a><a href="usecases/zh-TW/144-an-earthworm-in-a-helmet.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71fc6e17733424f893c7.gif" alt="戴頭盔的蚯蚓" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132172065528828033"><div><b>戴頭盔的蚯蚓</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/zh-TW/144-an-earthworm-in-a-helmet.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-145"></a><a href="usecases/zh-TW/145-movement-in-a-miniature-game-world.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7060a3fe07f855a24a0c.gif" alt="走進微縮的遊戲世界" width="100%"></a><br><a href="https://x.com/Kashiko_AIart/status/2132237124632215938"><div><b>走進微縮的遊戲世界</b></div></a><a href="https://x.com/Kashiko_AIart"><div><sub>@Kashiko_AIart</sub></div></a><a href="usecases/zh-TW/145-movement-in-a-miniature-game-world.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-146"></a><a href="usecases/zh-TW/146-dialogue-in-a-moonlit-forest-cutscene.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80f360eb949654c1adac.gif" alt="月光森林裡的過場對話" width="100%"></a><br><a href="https://x.com/nova_bugapuga/status/2132305458228777437"><div><b>月光森林裡的過場對話</b></div></a><a href="https://x.com/nova_bugapuga"><div><sub>@nova_bugapuga</sub></div></a><a href="usecases/zh-TW/146-dialogue-in-a-moonlit-forest-cutscene.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-147"></a><a href="usecases/zh-TW/147-an-unarmoured-player-meets-the-boss.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/643b1926ef3010474af5.gif" alt="沒穿盔甲就去打王" width="100%"></a><br><a href="https://x.com/yuliaisc/status/2132610037788934479"><div><b>沒穿盔甲就去打王</b></div></a><a href="https://x.com/yuliaisc"><div><sub>@yuliaisc</sub></div></a><a href="usecases/zh-TW/147-an-unarmoured-player-meets-the-boss.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-animation"></a>
+
 ## 🎨 動畫與風格化角色
 
-<a id="case-57"></a>
-### 案例 57: [插畫與實拍風格交織的音樂影片](https://x.com/IntLab0000/status/2111016713869463957) (作者 [@IntLab0000](https://x.com/IntLab0000))
-
-**觀察完整 MV 如何結合不同風格和反覆出現的情緒意象**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/video-32d9ded7f2d0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/poster-32d9ded7f2d0.jpg" alt="插畫與實拍風格交織的音樂影片" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-58"></a>
-### 案例 58: [廚房裡的奶奶與迷你黏土龍](https://x.com/higgsfield_ai/status/2110927330390790226) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察緊湊廚房動畫中的角色互動與材質風格**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/video-1098bee49c56.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/poster-1098bee49c56.jpg" alt="廚房裡的奶奶與迷你黏土龍" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-59"></a>
-### 案例 59: [夜市攤位上的動漫廚師](https://x.com/higgsfield_ai/status/2110922265340891255) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察短篇烹飪動畫中的手部動作、道具與照明**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/video-a89dc333a50c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/poster-a89dc333a50c.jpg" alt="夜市攤位上的動漫廚師" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-60"></a>
-### 案例 60: [微縮人物的定格風格戰鬥](https://x.com/higgsfield_ai/status/2110910617574121905) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**觀察微縮比例和定格風格如何塑造短動作片段**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/video-0096a333b2d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/poster-0096a333b2d9.jpg" alt="微縮人物的定格風格戰鬥" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-61"></a>
-### 案例 61: [發光月牙座椅上的睡眠場景](https://x.com/minuitIA/status/2110823653336027226) (作者 [@minuitIA](https://x.com/minuitIA))
-
-**用場景觀察裝飾性光線主題與輕微人物動作**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/video-cadca8a36e4a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/poster-cadca8a36e4a.jpg" alt="發光月牙座椅上的睡眠場景" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-62"></a>
-### 案例 62: [城市路口的快閃群舞](https://x.com/seisei_ai_1st/status/2110790316584562789) (作者 [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**觀察街舞片段中的群體動作、空間排列與視角變化**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/video-0f0e0bc769b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/poster-0f0e0bc769b1.jpg" alt="城市路口的快閃群舞" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-63"></a>
-### 案例 63: [暴風雲下的動漫劍客對決](https://x.com/Dani__oros/status/2110790297458544971) (作者 [@Dani__oros](https://x.com/Dani__oros))
-
-**觀察風格化格鬥中清晰的人物輪廓與兵刃互動**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/video-28acdf9e07a3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/poster-28acdf9e07a3.jpg" alt="暴風雲下的動漫劍客對決" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-64"></a>
-### 案例 64: [黑白舞臺上的多人舞蹈](https://x.com/MO_IAI/status/2110784427408105640) (作者 [@MO_IAI](https://x.com/MO_IAI))
-
-**在去除色彩的條件下觀察編舞與燈光**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/video-0bf2843739e2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/poster-0bf2843739e2.jpg" alt="黑白舞臺上的多人舞蹈" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-65"></a>
-### 案例 65: [森林裡玩雪的松鼠](https://x.com/fAIkout/status/2110768302851342454) (作者 [@fAIkout](https://x.com/fAIkout))
-
-**觀察富於表情的動物動作與統一的柔和動畫風格**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/video-c2c730ddad9a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/poster-c2c730ddad9a.jpg" alt="森林裡玩雪的松鼠" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-66"></a>
-### 案例 66: [紅衣人物穿過糖果世界](https://x.com/jji1jj/status/2111165487648301173) (作者 [@jji1jj](https://x.com/jji1jj))
-
-**觀察風格化人物動作與由甜點構成的環境**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/video-f533cc90221d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/poster-f533cc90221d.jpg" alt="紅衣人物穿過糖果世界" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-67"></a>
-### 案例 67: [戴王冠的白貓吃咖哩](https://x.com/craftcapitallab/status/2111200513924731150) (作者 [@craftcapitallab](https://x.com/craftcapitallab))
-
-**觀察服裝、食物道具與表情如何支撐動物角色短故事**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/video-0c65da3cad85.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/poster-0c65da3cad85.jpg" alt="戴王冠的白貓吃咖哩" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-89"></a>
-### 案例 89: [紅傘、雨水與彩虹的動畫場景](https://x.com/mito_ai_la/status/2111725893022572806) (作者 [@mito_ai_la](https://x.com/mito_ai_la))
-
-**用雨傘的移動、水窪和顯現的彩虹串聯角色動作**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/video-ad1e13af43ce.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/poster-ad1e13af43ce.jpg" alt="紅傘、雨水與彩虹的動畫場景" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
-<a id="case-90"></a>
-### 案例 90: [繪畫夜空中捧星的孩子](https://x.com/soulful__ai/status/2111402558329880874) (作者 [@soulful__ai](https://x.com/soulful__ai))
-
-**圍繞發光星星和旋轉的夜空紋理，安排風格化的角色畫面**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/video-4d7f692d1753.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/poster-4d7f692d1753.jpg" alt="繪畫夜空中捧星的孩子" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-148"></a><a href="usecases/zh-TW/148-a-romantic-comedy-from-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd16da0aa70338f54167.gif" alt="從漫畫走出來的愛情喜劇" width="100%"></a><br><a href="https://x.com/axultan/status/2132441935650672660"><div><b>從漫畫走出來的愛情喜劇</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/zh-TW/148-a-romantic-comedy-from-manga.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-149"></a><a href="usecases/zh-TW/149-drawing-a-jump-with-motion-smears.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a2b233ef04ec60e4275f.gif" alt="用殘影畫出跳躍動作" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132286174949695669"><div><b>用殘影畫出跳躍動作</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/zh-TW/149-drawing-a-jump-with-motion-smears.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-150"></a><a href="usecases/zh-TW/150-a-schoolboy-lifts-off-his-own-head.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42403a57eb07a5afb250.gif" alt="男學生把自己的頭拿起來" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132536691261120653"><div><b>男學生把自己的頭拿起來</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/zh-TW/150-a-schoolboy-lifts-off-his-own-head.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-151"></a><a href="usecases/zh-TW/151-neon-headlights-after-dark.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d64b4f4d0616007146de.gif" alt="夜裡的霓虹車燈" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132509583394656572"><div><b>夜裡的霓虹車燈</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/zh-TW/151-neon-headlights-after-dark.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-152"></a><a href="usecases/zh-TW/152-a-surreal-haircut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87caf30cba73feb129c8.gif" alt="一場超現實的理髮" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132568781553615057"><div><b>一場超現實的理髮</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/zh-TW/152-a-surreal-haircut.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-153"></a><a href="usecases/zh-TW/153-a-punch-scatters-a-rocky-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cadeb7886d84ed8717ca.gif" alt="一拳打飛滿地岩石" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132493513162182793"><div><b>一拳打飛滿地岩石</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/zh-TW/153-a-punch-scatters-a-rocky-landscape.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-154"></a><a href="usecases/zh-TW/154-a-shield-against-a-horned-fighter.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/475bca499c47f4cb9fae.gif" alt="舉盾對抗長角的戰士" width="100%"></a><br><a href="https://x.com/SarcasticAnnabe/status/2132531434661585395"><div><b>舉盾對抗長角的戰士</b></div></a><a href="https://x.com/SarcasticAnnabe"><div><sub>@SarcasticAnnabe</sub></div></a><a href="usecases/zh-TW/154-a-shield-against-a-horned-fighter.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-155"></a><a href="usecases/zh-TW/155-a-paper-dragon-in-a-library.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cd7e94ef9ea70a6a1d1a.gif" alt="圖書館裡的紙龍" width="100%"></a><br><a href="https://x.com/maarcoofdezz/status/2132527869117288738"><div><b>圖書館裡的紙龍</b></div></a><a href="https://x.com/maarcoofdezz"><div><sub>@maarcoofdezz</sub></div></a><a href="usecases/zh-TW/155-a-paper-dragon-in-a-library.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-156"></a><a href="usecases/zh-TW/156-a-skateboard-flies-into-space.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e90d0c6c64de86c74625.gif" alt="飛上太空的滑板" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132508682747261372"><div><b>飛上太空的滑板</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/zh-TW/156-a-skateboard-flies-into-space.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-157"></a><a href="usecases/zh-TW/157-one-fight-in-four-art-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0aa2f62c854b5bb226d9.gif" alt="同一場戰鬥的四種畫風" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132283942942490890"><div><b>同一場戰鬥的四種畫風</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/zh-TW/157-one-fight-in-four-art-styles.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-158"></a><a href="usecases/zh-TW/158-a-sword-fight-against-a-round-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ee8927e2330cd595d448.gif" alt="圓窗前的劍鬥" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132493524759392746"><div><b>圓窗前的劍鬥</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/zh-TW/158-a-sword-fight-against-a-round-window.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-159"></a><a href="usecases/zh-TW/159-a-tennis-rally-in-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30cdced1d77b16fc12aa.gif" alt="漫畫分格裡的網球對抽" width="100%"></a><br><a href="https://x.com/NiphermeDave/status/2132540356860239877"><div><b>漫畫分格裡的網球對抽</b></div></a><a href="https://x.com/NiphermeDave"><div><sub>@NiphermeDave</sub></div></a><a href="usecases/zh-TW/159-a-tennis-rally-in-panels.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-160"></a><a href="usecases/zh-TW/160-a-girl-and-a-moss-covered-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/03589a9aa6e806c7d987.gif" alt="女孩與長滿青苔的巨人" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132275829933748474"><div><b>女孩與長滿青苔的巨人</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/zh-TW/160-a-girl-and-a-moss-covered-giant.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-161"></a><a href="usecases/zh-TW/161-a-cartoon-leap-through-spirals-of-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/010e214e8e49b3824125.gif" alt="跳進彩色漩渦的卡通人物" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132524307993804834"><div><b>跳進彩色漩渦的卡通人物</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/zh-TW/161-a-cartoon-leap-through-spirals-of-colour.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-162"></a><a href="usecases/zh-TW/162-a-skater-delivers-a-present.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbe154a16b0c34072610.gif" alt="滑著滑板送禮物" width="100%"></a><br><a href="https://x.com/xmliisu/status/2132537708069503259"><div><b>滑著滑板送禮物</b></div></a><a href="https://x.com/xmliisu"><div><sub>@xmliisu</sub></div></a><a href="usecases/zh-TW/162-a-skater-delivers-a-present.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-163"></a><a href="usecases/zh-TW/163-a-fight-in-a-swimming-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e19dd50bbcf70ebe866f.gif" alt="游泳池裡的打鬥" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132459490075164842"><div><b>游泳池裡的打鬥</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/zh-TW/163-a-fight-in-a-swimming-pool.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-164"></a><a href="usecases/zh-TW/164-a-sketch-meets-an-eraser.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1751a680dee31eca477.gif" alt="素描碰上橡皮擦" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132188550330474760"><div><b>素描碰上橡皮擦</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/zh-TW/164-a-sketch-meets-an-eraser.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-165"></a><a href="usecases/zh-TW/165-an-underwater-battle-set-to-music.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17b3b2c56e71289bbdda.gif" alt="配著音樂的水下戰鬥" width="100%"></a><br><a href="https://x.com/Timeless_aiart/status/2132557376536625293"><div><b>配著音樂的水下戰鬥</b></div></a><a href="https://x.com/Timeless_aiart"><div><sub>@Timeless_aiart</sub></div></a><a href="usecases/zh-TW/165-an-underwater-battle-set-to-music.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-166"></a><a href="usecases/zh-TW/166-a-giant-creature-against-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b95784ed0ca1eaaacec1.gif" alt="月亮前的巨大生物" width="100%"></a><br><a href="https://x.com/axultan/status/2132595875264487821"><div><b>月亮前的巨大生物</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/zh-TW/166-a-giant-creature-against-the-moon.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-167"></a><a href="usecases/zh-TW/167-a-rock-band-in-red-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5f5e3c0e8e04f559d12.gif" alt="紅光下的搖滾樂團" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132400205072875944"><div><b>紅光下的搖滾樂團</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/zh-TW/167-a-rock-band-in-red-light.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-168"></a><a href="usecases/zh-TW/168-a-chequered-arena-folds-into-a-spiral.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7a151f1fc894abbc1932.gif" alt="棋盤格競技場扭成螺旋" width="100%"></a><br><a href="https://x.com/HAL2400_AI/status/2132376756342677575"><div><b>棋盤格競技場扭成螺旋</b></div></a><a href="https://x.com/HAL2400_AI"><div><sub>@HAL2400_AI</sub></div></a><a href="usecases/zh-TW/168-a-chequered-arena-folds-into-a-spiral.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-169"></a><a href="usecases/zh-TW/169-from-a-supermarket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d8f2b15ff3cf1cbb9c9c.gif" alt="從超市前往月球" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132616929206755554"><div><b>從超市前往月球</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/zh-TW/169-from-a-supermarket-to-the-moon.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-170"></a><a href="usecases/zh-TW/170-a-cat-and-a-flying-plate-of-noodles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/70eaf15dcc71d9e2447c.gif" alt="貓咪與飛起來的一盤麵" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132308542375837805"><div><b>貓咪與飛起來的一盤麵</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/zh-TW/170-a-cat-and-a-flying-plate-of-noodles.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-171"></a><a href="usecases/zh-TW/171-a-yellow-jacket-in-a-dark-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7207e483557f4ac1bcd.gif" alt="暗巷裡的黃色外套" width="100%"></a><br><a href="https://x.com/maxescu/status/2132501630784569854"><div><b>暗巷裡的黃色外套</b></div></a><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="usecases/zh-TW/171-a-yellow-jacket-in-a-dark-alley.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-172"></a><a href="usecases/zh-TW/172-a-floral-horror-portrait.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bbcc5df560c45d26476.gif" alt="繁花簇擁的恐怖肖像" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132412001888657708"><div><b>繁花簇擁的恐怖肖像</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/zh-TW/172-a-floral-horror-portrait.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-173"></a><a href="usecases/zh-TW/173-a-paper-figure-discovers-depth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98620f6d70c7ac0d3757.gif" alt="紙片人發現深度" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132192164897796275"><div><b>紙片人發現深度</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/zh-TW/173-a-paper-figure-discovers-depth.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-174"></a><a href="usecases/zh-TW/174-a-race-to-catch-a-strawberry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/170e006848eb36115115.gif" alt="搶著接住草莓" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132551195759951931"><div><b>搶著接住草莓</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/zh-TW/174-a-race-to-catch-a-strawberry.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-175"></a><a href="usecases/zh-TW/175-a-cartoon-fight-on-a-coastal-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cc2aa178e38090cde7e1.gif" alt="海岸公路上的卡通打鬥" width="100%"></a><br><a href="https://x.com/Qzoomer1/status/2132630438279573764"><div><b>海岸公路上的卡通打鬥</b></div></a><a href="https://x.com/Qzoomer1"><div><sub>@Qzoomer1</sub></div></a><a href="usecases/zh-TW/175-a-cartoon-fight-on-a-coastal-road.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-176"></a><a href="usecases/zh-TW/176-a-landscape-painted-by-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/23dcbacce888539c557d.gif" alt="一路追逐畫出風景" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132607355749601280"><div><b>一路追逐畫出風景</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/zh-TW/176-a-landscape-painted-by-a-chase.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-177"></a><a href="usecases/zh-TW/177-a-cherry-falls-past-the-city-lights.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/995218b9de0ccc8a564b.gif" alt="從城市燈火間落下的櫻桃" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132367872697795009"><div><b>從城市燈火間落下的櫻桃</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/zh-TW/177-a-cherry-falls-past-the-city-lights.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-178"></a><a href="usecases/zh-TW/178-an-ink-dragon-leaves-the-drawing.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65e7e88099976af8e8e4.gif" alt="水墨龍躍出畫紙" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2132511152617775115"><div><b>水墨龍躍出畫紙</b></div></a><a href="https://x.com/0xRhinoX"><div><sub>@0xRhinoX</sub></div></a><a href="usecases/zh-TW/178-an-ink-dragon-leaves-the-drawing.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-179"></a><a href="usecases/zh-TW/179-a-little-witch-and-a-black-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/48f14a7274e6198a35a4.gif" alt="小女巫與黑貓" width="100%"></a><br><a href="https://x.com/vmontsur/status/2132535351151345714"><div><b>小女巫與黑貓</b></div></a><a href="https://x.com/vmontsur"><div><sub>@vmontsur</sub></div></a><a href="usecases/zh-TW/179-a-little-witch-and-a-black-cat.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-180"></a><a href="usecases/zh-TW/180-a-dive-into-a-sunlit-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/905564562ffab17e98bd.gif" alt="躍入陽光下的泳池" width="100%"></a><br><a href="https://x.com/ponzponz15/status/2132335026973077788"><div><b>躍入陽光下的泳池</b></div></a><a href="https://x.com/ponzponz15"><div><sub>@ponzponz15</sub></div></a><a href="usecases/zh-TW/180-a-dive-into-a-sunlit-pool.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-181"></a><a href="usecases/zh-TW/181-a-robot-eye-lights-up-in-the-sand.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3810e7a33a260c1bb35b.gif" alt="在沙中亮起的機器人眼睛" width="100%"></a><br><a href="https://x.com/mattknowsai/status/2132596002020565474"><div><b>在沙中亮起的機器人眼睛</b></div></a><a href="https://x.com/mattknowsai"><div><sub>@mattknowsai</sub></div></a><a href="usecases/zh-TW/181-a-robot-eye-lights-up-in-the-sand.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-182"></a><a href="usecases/zh-TW/182-a-fox-on-a-watercolour-pier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/20e8bbb48845232bdaa3.gif" alt="水彩碼頭上的狐狸" width="100%"></a><br><a href="https://x.com/TheKathAI/status/2132563678910374065"><div><b>水彩碼頭上的狐狸</b></div></a><a href="https://x.com/TheKathAI"><div><sub>@TheKathAI</sub></div></a><a href="usecases/zh-TW/182-a-fox-on-a-watercolour-pier.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-183"></a><a href="usecases/zh-TW/183-a-staff-cracks-the-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2470b7b05564b5ccf5bb.gif" alt="一杖打裂屋頂" width="100%"></a><br><a href="https://x.com/gippp69/status/2132544114314842586"><div><b>一杖打裂屋頂</b></div></a><a href="https://x.com/gippp69"><div><sub>@gippp69</sub></div></a><a href="usecases/zh-TW/183-a-staff-cracks-the-rooftop.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-184"></a><a href="usecases/zh-TW/184-a-swordsman-faces-a-boar-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/261346105a4788b4ece9.gif" alt="劍士在雪地對上野豬" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132504297367548300"><div><b>劍士在雪地對上野豬</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/zh-TW/184-a-swordsman-faces-a-boar-in-the-snow.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-185"></a><a href="usecases/zh-TW/185-a-rolling-sprint-on-the-track.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88f60e1968dfb4e84e11.gif" alt="在跑道上翻滾衝刺" width="100%"></a><br><a href="https://x.com/dwlsdigital/status/2132590017495323097"><div><b>在跑道上翻滾衝刺</b></div></a><a href="https://x.com/dwlsdigital"><div><sub>@dwlsdigital</sub></div></a><a href="usecases/zh-TW/185-a-rolling-sprint-on-the-track.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-186"></a><a href="usecases/zh-TW/186-boxing-on-a-rooftop-court.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/af49d794725669b9b116.gif" alt="屋頂球場上的拳擊賽" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132319321284387221"><div><b>屋頂球場上的拳擊賽</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/zh-TW/186-boxing-on-a-rooftop-court.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-187"></a><a href="usecases/zh-TW/187-a-dj-battle-at-the-turntable.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1437553d6ee1c0047d7.gif" alt="唱盤上的 DJ 對決" width="100%"></a><br><a href="https://x.com/jboogx_creative/status/2132592613282959508"><div><b>唱盤上的 DJ 對決</b></div></a><a href="https://x.com/jboogx_creative"><div><sub>@jboogx_creative</sub></div></a><a href="usecases/zh-TW/187-a-dj-battle-at-the-turntable.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-188"></a><a href="usecases/zh-TW/188-two-fighters-in-blocks-of-red-and-blue.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/259735d99776ff480a92.gif" alt="紅藍色塊中的兩名戰士" width="100%"></a><br><a href="https://x.com/luxaios/status/2132424594573390113"><div><b>紅藍色塊中的兩名戰士</b></div></a><a href="https://x.com/luxaios"><div><sub>@luxaios</sub></div></a><a href="usecases/zh-TW/188-two-fighters-in-blocks-of-red-and-blue.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-189"></a><a href="usecases/zh-TW/189-ramen-and-a-cat-under-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/766522024102e4d4e026.gif" alt="燈籠下的拉麵與貓" width="100%"></a><br><a href="https://x.com/beamnxw/status/2132570109768081464"><div><b>燈籠下的拉麵與貓</b></div></a><a href="https://x.com/beamnxw"><div><sub>@beamnxw</sub></div></a><a href="usecases/zh-TW/189-ramen-and-a-cat-under-lanterns.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-190"></a><a href="usecases/zh-TW/190-from-sketched-combat-to-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93683797cce9c4aeefeb.gif" alt="戰鬥草圖變成彩色動畫" width="100%"></a><br><a href="https://x.com/N01ennn/status/2132539624979378490"><div><b>戰鬥草圖變成彩色動畫</b></div></a><a href="https://x.com/N01ennn"><div><sub>@N01ennn</sub></div></a><a href="usecases/zh-TW/190-from-sketched-combat-to-colour.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-191"></a><a href="usecases/zh-TW/191-red-against-flowing-ink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/287aa912dd363244787d.gif" alt="流動墨色中的一抹紅" width="100%"></a><br><a href="https://x.com/HiromasaRanku/status/2132528044418253251"><div><b>流動墨色中的一抹紅</b></div></a><a href="https://x.com/HiromasaRanku"><div><sub>@HiromasaRanku</sub></div></a><a href="usecases/zh-TW/191-red-against-flowing-ink.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-192"></a><a href="usecases/zh-TW/192-a-shrine-maiden-faces-a-snowman.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ae0a52f48bb5bd5c9ebf.gif" alt="巫女對上雪人" width="100%"></a><br><a href="https://x.com/xc5_/status/2132615740662620219"><div><b>巫女對上雪人</b></div></a><a href="https://x.com/xc5_"><div><sub>@xc5_</sub></div></a><a href="usecases/zh-TW/192-a-shrine-maiden-faces-a-snowman.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-193"></a><a href="usecases/zh-TW/193-the-alarm-clock-runs-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b029cb4ca88ea704ff00.gif" alt="拔腿就跑的鬧鐘" width="100%"></a><br><a href="https://x.com/aialecs/status/2132606679674220551"><div><b>拔腿就跑的鬧鐘</b></div></a><a href="https://x.com/aialecs"><div><sub>@aialecs</sub></div></a><a href="usecases/zh-TW/193-the-alarm-clock-runs-away.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-194"></a><a href="usecases/zh-TW/194-a-dragon-dives-through-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5933d0c6f3879780ad5c.gif" alt="巨龍穿雲入海" width="100%"></a><br><a href="https://x.com/999toba/status/2132524187700941053"><div><b>巨龍穿雲入海</b></div></a><a href="https://x.com/999toba"><div><sub>@999toba</sub></div></a><a href="usecases/zh-TW/194-a-dragon-dives-through-the-clouds.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-195"></a><a href="usecases/zh-TW/195-a-rooftop-drum-solo-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7f3ae76bd2b3348c53c8.gif" alt="日落時分的屋頂爵士鼓獨奏" width="100%"></a><br><a href="https://x.com/naldzyul/status/2132517041269875128"><div><b>日落時分的屋頂爵士鼓獨奏</b></div></a><a href="https://x.com/naldzyul"><div><sub>@naldzyul</sub></div></a><a href="usecases/zh-TW/195-a-rooftop-drum-solo-at-sunset.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-196"></a><a href="usecases/zh-TW/196-a-whip-draws-a-circle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01f4567031c5156a6ba6.gif" alt="長鞭畫出的圓" width="100%"></a><br><a href="https://x.com/RockzAiLab/status/2132199275396464848"><div><b>長鞭畫出的圓</b></div></a><a href="https://x.com/RockzAiLab"><div><sub>@RockzAiLab</sub></div></a><a href="usecases/zh-TW/196-a-whip-draws-a-circle.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-197"></a><a href="usecases/zh-TW/197-a-scarf-trails-through-a-toy-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/90e14ec84491af99932d.gif" alt="玩具店裡飄動的圍巾" width="100%"></a><br><a href="https://x.com/birmeya/status/2132593736668569717"><div><b>玩具店裡飄動的圍巾</b></div></a><a href="https://x.com/birmeya"><div><sub>@birmeya</sub></div></a><a href="usecases/zh-TW/197-a-scarf-trails-through-a-toy-shop.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-198"></a><a href="usecases/zh-TW/198-a-cosmic-battle-in-ink-and-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4dc0c0a9ed36cff16fb4.gif" alt="水墨與色彩交織的宇宙戰" width="100%"></a><br><a href="https://x.com/alextalksai/status/2132566868363776301"><div><b>水墨與色彩交織的宇宙戰</b></div></a><a href="https://x.com/alextalksai"><div><sub>@alextalksai</sub></div></a><a href="usecases/zh-TW/198-a-cosmic-battle-in-ink-and-colour.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-199"></a><a href="usecases/zh-TW/199-a-rooftop-dance-battle-in-four-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/716deb7bb18c123ae338.gif" alt="四格漫畫裡的屋頂尬舞" width="100%"></a><br><a href="https://x.com/bobaaa_ai/status/2132535373053956259"><div><b>四格漫畫裡的屋頂尬舞</b></div></a><a href="https://x.com/bobaaa_ai"><div><sub>@bobaaa_ai</sub></div></a><a href="usecases/zh-TW/199-a-rooftop-dance-battle-in-four-panels.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-200"></a><a href="usecases/zh-TW/200-a-cook-serves-a-giant-boar.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec21c943cba6c58a196b.gif" alt="廚師招待巨型野豬" width="100%"></a><br><a href="https://x.com/deanwperkins/status/2132519964590678322"><div><b>廚師招待巨型野豬</b></div></a><a href="https://x.com/deanwperkins"><div><sub>@deanwperkins</sub></div></a><a href="usecases/zh-TW/200-a-cook-serves-a-giant-boar.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-201"></a><a href="usecases/zh-TW/201-a-whale-above-a-town-in-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/53aa65fc34fc6ec857b0.gif" alt="雲中小鎮上空的鯨魚" width="100%"></a><br><a href="https://x.com/gusmoliner/status/2132563113568534800"><div><b>雲中小鎮上空的鯨魚</b></div></a><a href="https://x.com/gusmoliner"><div><sub>@gusmoliner</sub></div></a><a href="usecases/zh-TW/201-a-whale-above-a-town-in-the-clouds.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-202"></a><a href="usecases/zh-TW/202-a-white-cat-climbs-a-lighthouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/95957393977862cb7a06.gif" alt="爬上燈塔的白貓" width="100%"></a><br><a href="https://x.com/charlenehtz/status/2132513931407065197"><div><b>爬上燈塔的白貓</b></div></a><a href="https://x.com/charlenehtz"><div><sub>@charlenehtz</sub></div></a><a href="usecases/zh-TW/202-a-white-cat-climbs-a-lighthouse.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-203"></a><a href="usecases/zh-TW/203-a-driver-accelerates-into-the-night.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/757619ba1b2528c6c864.gif" alt="駕車加速駛入夜色" width="100%"></a><br><a href="https://x.com/chesny/status/2132560260673962161"><div><b>駕車加速駛入夜色</b></div></a><a href="https://x.com/chesny"><div><sub>@chesny</sub></div></a><a href="usecases/zh-TW/203-a-driver-accelerates-into-the-night.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-204"></a><a href="usecases/zh-TW/204-catching-bowls-with-chopsticks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/640f4dfa3e4007794df2.gif" alt="用筷子接碗" width="100%"></a><br><a href="https://x.com/0xAIlabs/status/2132570629794578767"><div><b>用筷子接碗</b></div></a><a href="https://x.com/0xAIlabs"><div><sub>@0xAIlabs</sub></div></a><a href="usecases/zh-TW/204-catching-bowls-with-chopsticks.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-205"></a><a href="usecases/zh-TW/205-a-gravity-defying-noodle-delivery.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3cf98e1c9b8c28680589.gif" alt="不受重力影響的外送麵" width="100%"></a><br><a href="https://x.com/kicknost/status/2132533383389724775"><div><b>不受重力影響的外送麵</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/zh-TW/205-a-gravity-defying-noodle-delivery.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-206"></a><a href="usecases/zh-TW/206-a-girl-beneath-a-flying-saucer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/13632e9154c5e592b13a.gif" alt="飛碟下的女孩" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132609767919210582"><div><b>飛碟下的女孩</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/zh-TW/206-a-girl-beneath-a-flying-saucer.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-207"></a><a href="usecases/zh-TW/207-a-shock-wave-parts-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dccdebcd8a45cbd07cb6.gif" alt="衝擊波劈開雨幕" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2132564896222998646"><div><b>衝擊波劈開雨幕</b></div></a><a href="https://x.com/Cranefomo"><div><sub>@Cranefomo</sub></div></a><a href="usecases/zh-TW/207-a-shock-wave-parts-the-rain.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-208"></a><a href="usecases/zh-TW/208-an-ink-bridge-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1787692471596aa70279.gif" alt="水墨筆下的雨中橋梁" width="100%"></a><br><a href="https://x.com/sunra_ai/status/2132501655837188390"><div><b>水墨筆下的雨中橋梁</b></div></a><a href="https://x.com/sunra_ai"><div><sub>@sunra_ai</sub></div></a><a href="usecases/zh-TW/208-an-ink-bridge-in-the-rain.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-209"></a><a href="usecases/zh-TW/209-two-blades-meet-above-the-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71e086b1cb6c4f8a7ddf.gif" alt="兩把利刃在分格上方交鋒" width="100%"></a><br><a href="https://x.com/insomnia_vip/status/2132569187155652617"><div><b>兩把利刃在分格上方交鋒</b></div></a><a href="https://x.com/insomnia_vip"><div><sub>@insomnia_vip</sub></div></a><a href="usecases/zh-TW/209-two-blades-meet-above-the-panels.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-210"></a><a href="usecases/zh-TW/210-a-cartoon-band-in-pop-art-colours.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92d4beb3db475d1d04b0.gif" alt="普普藝術配色的卡通樂團" width="100%"></a><br><a href="https://x.com/tebasaki3D/status/2132459296697069778"><div><b>普普藝術配色的卡通樂團</b></div></a><a href="https://x.com/tebasaki3D"><div><sub>@tebasaki3D</sub></div></a><a href="usecases/zh-TW/210-a-cartoon-band-in-pop-art-colours.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-211"></a><a href="usecases/zh-TW/211-a-glowing-parcel-in-a-bicycle-basket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f2037400b50b37cb328.gif" alt="腳踏車籃裡發亮的包裹" width="100%"></a><br><a href="https://x.com/aresotik/status/2132535768623276469"><div><b>腳踏車籃裡發亮的包裹</b></div></a><a href="https://x.com/aresotik"><div><sub>@aresotik</sub></div></a><a href="usecases/zh-TW/211-a-glowing-parcel-in-a-bicycle-basket.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-212"></a><a href="usecases/zh-TW/212-an-armoured-duel-above-a-manga-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f661bd94d753eb250573.gif" alt="漫畫上方的盔甲決鬥" width="100%"></a><br><a href="https://x.com/itsshara_ai/status/2132648957352595919"><div><b>漫畫上方的盔甲決鬥</b></div></a><a href="https://x.com/itsshara_ai"><div><sub>@itsshara_ai</sub></div></a><a href="usecases/zh-TW/212-an-armoured-duel-above-a-manga-page.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-213"></a><a href="usecases/zh-TW/213-a-duel-in-black-and-white-silhouettes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/697ba3d7b9f0689284dd.gif" alt="黑白剪影的決鬥" width="100%"></a><br><a href="https://x.com/Octoberry/status/2132629075940557137"><div><b>黑白剪影的決鬥</b></div></a><a href="https://x.com/Octoberry"><div><sub>@Octoberry</sub></div></a><a href="usecases/zh-TW/213-a-duel-in-black-and-white-silhouettes.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-214"></a><a href="usecases/zh-TW/214-a-fish-kite-carries-a-boy-out-to-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a04db26284d5a4465c19.gif" alt="魚形風箏帶著男孩出海" width="100%"></a><br><a href="https://x.com/Ovrento/status/2132572496100569224"><div><b>魚形風箏帶著男孩出海</b></div></a><a href="https://x.com/Ovrento"><div><sub>@Ovrento</sub></div></a><a href="usecases/zh-TW/214-a-fish-kite-carries-a-boy-out-to-sea.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-215"></a><a href="usecases/zh-TW/215-a-briefcase-in-a-retro-cartoon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d4fbe9d1f38c4e9a027f.gif" alt="復古卡通裡的公事包" width="100%"></a><br><a href="https://x.com/steftranquillin/status/2132457444760498502"><div><b>復古卡通裡的公事包</b></div></a><a href="https://x.com/steftranquillin"><div><sub>@steftranquillin</sub></div></a><a href="usecases/zh-TW/215-a-briefcase-in-a-retro-cartoon.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-216"></a><a href="usecases/zh-TW/216-brushstrokes-leave-the-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cb2326a8c926c63cdd15.gif" alt="躍出紙面的筆觸" width="100%"></a><br><a href="https://x.com/Ryorugg/status/2132593493759709282"><div><b>躍出紙面的筆觸</b></div></a><a href="https://x.com/Ryorugg"><div><sub>@Ryorugg</sub></div></a><a href="usecases/zh-TW/216-brushstrokes-leave-the-paper.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-217"></a><a href="usecases/zh-TW/217-a-skateboarder-in-pink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8e72f9adc4c7ee218f5b.gif" alt="粉紅衣裝的滑板玩家" width="100%"></a><br><a href="https://x.com/TrishaCode/status/2132525236247470535"><div><b>粉紅衣裝的滑板玩家</b></div></a><a href="https://x.com/TrishaCode"><div><sub>@TrishaCode</sub></div></a><a href="usecases/zh-TW/217-a-skateboarder-in-pink.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-218"></a><a href="usecases/zh-TW/218-a-black-cat-in-a-straw-hat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93df6d95cc9a66e075ee.gif" alt="戴草帽的黑貓" width="100%"></a><br><a href="https://x.com/gnzzalo_/status/2132519728002240706"><div><b>戴草帽的黑貓</b></div></a><a href="https://x.com/gnzzalo_"><div><sub>@gnzzalo_</sub></div></a><a href="usecases/zh-TW/218-a-black-cat-in-a-straw-hat.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-219"></a><a href="usecases/zh-TW/219-a-hand-reaches-out-of-a-storm.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/034292012ffd8e51151f.gif" alt="從風暴中伸出的手" width="100%"></a><br><a href="https://x.com/angeldot_/status/2132567107967832373"><div><b>從風暴中伸出的手</b></div></a><a href="https://x.com/angeldot_"><div><sub>@angeldot_</sub></div></a><a href="usecases/zh-TW/219-a-hand-reaches-out-of-a-storm.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-220"></a><a href="usecases/zh-TW/220-a-mechanical-beast-on-a-neon-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c1acfbeb35d05b93aba3.gif" alt="霓虹街頭的機械巨獸" width="100%"></a><br><a href="https://x.com/heyfredds/status/2132549952282997138"><div><b>霓虹街頭的機械巨獸</b></div></a><a href="https://x.com/heyfredds"><div><sub>@heyfredds</sub></div></a><a href="usecases/zh-TW/220-a-mechanical-beast-on-a-neon-street.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-221"></a><a href="usecases/zh-TW/221-turning-gears-inside-a-clock-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/456c820695a4593b420c.gif" alt="鐘塔裡轉動的齒輪" width="100%"></a><br><a href="https://x.com/growthjmz/status/2132522411799036290"><div><b>鐘塔裡轉動的齒輪</b></div></a><a href="https://x.com/growthjmz"><div><sub>@growthjmz</sub></div></a><a href="usecases/zh-TW/221-turning-gears-inside-a-clock-tower.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-222"></a><a href="usecases/zh-TW/222-a-transformation-among-ruins-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/86067efd5dc95b736498.gif" alt="暮色廢墟中的變身" width="100%"></a><br><a href="https://x.com/dyfwsammy/status/2132520949283184941"><div><b>暮色廢墟中的變身</b></div></a><a href="https://x.com/dyfwsammy"><div><sub>@dyfwsammy</sub></div></a><a href="usecases/zh-TW/222-a-transformation-among-ruins-at-sunset.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-223"></a><a href="usecases/zh-TW/223-a-late-shift-ends-at-a-laptop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/469cbd8ab74a0fcfe7da.gif" alt="深夜下班後回到筆電前" width="100%"></a><br><a href="https://x.com/zaynmcps/status/2132551745653854698"><div><b>深夜下班後回到筆電前</b></div></a><a href="https://x.com/zaynmcps"><div><sub>@zaynmcps</sub></div></a><a href="usecases/zh-TW/223-a-late-shift-ends-at-a-laptop.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-224"></a><a href="usecases/zh-TW/224-a-contest-across-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76332c91fbb56c55ae36.gif" alt="隔著餐桌的較勁" width="100%"></a><br><a href="https://x.com/jdmarten/status/2132538011812311253"><div><b>隔著餐桌的較勁</b></div></a><a href="https://x.com/jdmarten"><div><sub>@jdmarten</sub></div></a><a href="usecases/zh-TW/224-a-contest-across-the-dinner-table.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-225"></a><a href="usecases/zh-TW/225-a-phone-releases-sparks-on-a-crowded-ride.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8585f29507d1c8419c6.gif" alt="擁擠車廂裡迸出火花的手機" width="100%"></a><br><a href="https://x.com/usercris11111/status/2132533697312080087"><div><b>擁擠車廂裡迸出火花的手機</b></div></a><a href="https://x.com/usercris11111"><div><sub>@usercris11111</sub></div></a><a href="usecases/zh-TW/225-a-phone-releases-sparks-on-a-crowded-ride.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-226"></a><a href="usecases/zh-TW/226-a-sprint-through-a-red-doorway.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5e9344544ca6d2b8403.gif" alt="衝過紅色門口" width="100%"></a><br><a href="https://x.com/nagin2ko/status/2132575045960814941"><div><b>衝過紅色門口</b></div></a><a href="https://x.com/nagin2ko"><div><sub>@nagin2ko</sub></div></a><a href="usecases/zh-TW/226-a-sprint-through-a-red-doorway.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-227"></a><a href="usecases/zh-TW/227-a-burnt-biscuit-comes-to-life.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cab9a26a4690568f76be.gif" alt="烤焦的餅乾活過來了" width="100%"></a><br><a href="https://x.com/fAIkout/status/2132323186071224519"><div><b>烤焦的餅乾活過來了</b></div></a><a href="https://x.com/fAIkout"><div><sub>@fAIkout</sub></div></a><a href="usecases/zh-TW/227-a-burnt-biscuit-comes-to-life.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-228"></a><a href="usecases/zh-TW/228-a-schoolboy-fights-his-shadow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e14b9ec2bfc55ff79d86.gif" alt="男學生迎戰自己的影子" width="100%"></a><br><a href="https://x.com/alannnfx/status/2132644054857044417"><div><b>男學生迎戰自己的影子</b></div></a><a href="https://x.com/alannnfx"><div><sub>@alannnfx</sub></div></a><a href="usecases/zh-TW/228-a-schoolboy-fights-his-shadow.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-229"></a><a href="usecases/zh-TW/229-a-phone-lights-up-a-dark-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/28fc0c3a9803ad293e00.gif" alt="手機照亮黑暗的房間" width="100%"></a><br><a href="https://x.com/viktorcarterr/status/2132531537937637642"><div><b>手機照亮黑暗的房間</b></div></a><a href="https://x.com/viktorcarterr"><div><sub>@viktorcarterr</sub></div></a><a href="usecases/zh-TW/229-a-phone-lights-up-a-dark-room.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-230"></a><a href="usecases/zh-TW/230-a-yellow-eyed-girl-in-a-sketchbook.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/459edc8ca1a381b4e65d.gif" alt="素描本裡的黃眼睛女孩" width="100%"></a><br><a href="https://x.com/Ayu_AI_0912/status/2132336405632471425"><div><b>素描本裡的黃眼睛女孩</b></div></a><a href="https://x.com/Ayu_AI_0912"><div><sub>@Ayu_AI_0912</sub></div></a><a href="usecases/zh-TW/230-a-yellow-eyed-girl-in-a-sketchbook.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-231"></a><a href="usecases/zh-TW/231-a-glowing-blade-on-a-wet-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d0c3d370c0fe92902a3.gif" alt="濕滑屋頂上的發光刀刃" width="100%"></a><br><a href="https://x.com/zodchiii/status/2132518452141416514"><div><b>濕滑屋頂上的發光刀刃</b></div></a><a href="https://x.com/zodchiii"><div><sub>@zodchiii</sub></div></a><a href="usecases/zh-TW/231-a-glowing-blade-on-a-wet-rooftop.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-232"></a><a href="usecases/zh-TW/232-a-moustache-becomes-a-hairstyle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b137c350b5a7b8db5e52.gif" alt="小鬍子變成新髮型" width="100%"></a><br><a href="https://x.com/kicknost/status/2132575149077762265"><div><b>小鬍子變成新髮型</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/zh-TW/232-a-moustache-becomes-a-hairstyle.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-233"></a><a href="usecases/zh-TW/233-a-runner-passes-through-sunflowers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/25624b1ab2817e4a11ca.gif" alt="穿過向日葵田的少年" width="100%"></a><br><a href="https://x.com/0xWast3/status/2132560620306485382"><div><b>穿過向日葵田的少年</b></div></a><a href="https://x.com/0xWast3"><div><sub>@0xWast3</sub></div></a><a href="usecases/zh-TW/233-a-runner-passes-through-sunflowers.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-234"></a><a href="usecases/zh-TW/234-a-smile-during-a-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0d2916f2430625cf8f31.gif" alt="打鬥中的一抹微笑" width="100%"></a><br><a href="https://x.com/exploraX_/status/2132540981383774612"><div><b>打鬥中的一抹微笑</b></div></a><a href="https://x.com/exploraX_"><div><sub>@exploraX_</sub></div></a><a href="usecases/zh-TW/234-a-smile-during-a-fight.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-235"></a><a href="usecases/zh-TW/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d4e6da736107cc069d6.gif" alt="小老鼠在黏土廚房烤麵包" width="100%"></a><br><a href="https://x.com/nbykos/status/2132585191768232394"><div><b>小老鼠在黏土廚房烤麵包</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/zh-TW/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-world"></a>
+
 ## 🌍 世界場景與生物
 
-<a id="case-68"></a>
-### 案例 68: [從森林旅程轉入騎龍飛行](https://x.com/Lianaalane/status/2110953699250151850) (作者 [@Lianaalane](https://x.com/Lianaalane))
-
-**觀察畫面如何從封閉樹林逐步展開為空中遠景**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/video-ea2c6c571381.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/poster-ea2c6c571381.jpg" alt="從森林旅程轉入騎龍飛行" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-69"></a>
-### 案例 69: [恐怖蒙太奇中的無麵人形](https://x.com/h_ashizawaJP/status/2110999675709034742) (作者 [@h_ashizawaJP](https://x.com/h_ashizawaJP))
-
-**觀察怪物形象的連續性及不同詭異意象之間的轉場**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/video-f97b54673926.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/poster-f97b54673926.jpg" alt="恐怖蒙太奇中的無麵人形" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-70"></a>
-### 案例 70: [甦醒的球形外星聚落](https://x.com/Alin_Reaper05/status/2110997688682770563) (作者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**復製作者公開的 Prompt，探索虛構小鎮中多種環境運動的配合**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/video-0727879b80e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/poster-0727879b80e3.jpg" alt="甦醒的球形外星聚落" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/Alin_Reaper05/status/2110997691274580344)
-
-```
-A colorful alien settlement filled with enormous spherical buildings and bizarre organic machines comes alive at sunrise, round red mechanical houses rotate their giant lens-like windows, pipes expand and contract like breathing organs, small robotic creatures run through shallow water, flying vehicles weave between towers, camera glides smoothly through the town at ground level before rising above the rooftops, puddles reflecting neon lights and clouds, natural vegetation moving in the wind, playful but believable extraterrestrial world, cinematic photorealism.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-71"></a>
-### 案例 71: [外星巨獸涉過淺水湖](https://x.com/Alin_Reaper05/status/2110982741491904596) (作者 [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**復製作者的 Prompt，探索體重、水面反應和緩慢升鏡**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/video-51289a03af36.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/poster-51289a03af36.jpg" alt="外星巨獸涉過淺水湖" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/Alin_Reaper05/status/2110982744247353611)
-
-```
-Two enormous long-necked alien animals slowly walk through a shallow turquoise lagoon surrounded by bright red grass and exotic palm forests. Their massive bodies create realistic waves and splashes with every step while smaller creatures flee along the shoreline. The camera begins low near the water and smoothly cranes upward, revealing the gigantic animals against a glowing yellow-green sky and distant mountains. Realistic weight and inertia, detailed skin movement, volumetric mist, natural vegetation motion, cinematic alien wildlife documentary, smooth continuous camera movement, highly coherent anatomy.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-72"></a>
-### 案例 72: [巨型機甲從甲板起飛](https://x.com/PDyv9gdatT4132/status/2110948121295696380) (作者 [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132))
-
-**觀察機械關節、體量與從站立轉入飛行的過程**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/video-621b9b81c745.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/poster-621b9b81c745.jpg" alt="巨型機甲從甲板起飛" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-73"></a>
-### 案例 73: [巨獸逼近擁堵的懸索橋](https://x.com/jji1jj/status/2110775129043320994) (作者 [@jji1jj](https://x.com/jji1jj))
-
-**觀察暴雨環境中巨獸、車輛和人群之間的比例關係**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/video-cdf43480c9f5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/poster-cdf43480c9f5.jpg" alt="巨獸逼近擁堵的懸索橋" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-74"></a>
-### 案例 74: [報紙載具穿越紙質城市](https://x.com/Gemalpha_88/status/2111113629919854891) (作者 [@Gemalpha_88](https://x.com/Gemalpha_88))
-
-**觀察摺紙風城市中的環境材質一致性與跟隨鏡頭**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/video-692aeb10394f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/poster-692aeb10394f.jpg" alt="報紙載具穿越紙質城市" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-75"></a>
-### 案例 75: [山坡上的重型步行機甲](https://x.com/ojiji2025/status/2111218605069365688) (作者 [@ojiji2025](https://x.com/ojiji2025))
-
-**觀察機械運動、地面接觸與超大武器之間的關係**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/video-dd1ae88aa463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/poster-dd1ae88aa463.jpg" alt="山坡上的重型步行機甲" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-76"></a>
-### 案例 76: [哥特人物穿行雨夜](https://x.com/fabulatenebris/status/2111183079955951804) (作者 [@fabulatenebris](https://x.com/fabulatenebris))
-
-**觀察氛圍、輪廓和反覆出現的視覺主題**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/video-6a014db111fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/poster-6a014db111fa.jpg" alt="哥特人物穿行雨夜" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-77"></a>
-### 案例 77: [紙質車廂進入發光菌菇隧道](https://x.com/Hope_Ai01/status/2111146114972058097) (作者 [@Hope_Ai01](https://x.com/Hope_Ai01))
-
-**觀察畫面如何從受限的車廂視角轉入明亮環境**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/video-9d22c4d4055d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/poster-9d22c4d4055d.jpg" alt="紙質車廂進入發光菌菇隧道" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-87"></a>
-### 案例 87: [從客廳穿越奇幻世界](https://x.com/TheRogueA1/status/2111424869430648844) (作者 [@TheRogueA1](https://x.com/TheRogueA1))
-
-**用角色變身串聯客廳對話與奇幻動作，最後回到起始場景**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/video-68d0474926fd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/poster-68d0474926fd.jpg" alt="從客廳穿越奇幻世界" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/TheRogueA1/status/2111424984631460196)
-
-```
-26-second continuous cinematic sequence, photoreal, film grain, dynamic camera, seamless magical transitions between worlds. Dialogue in English, lip-synced.
-
-CHARACTERS: Eve @Image1, dark brown shoulder-length hair, mustard cable-knit jumper, blue jeans, brown Chelsea boots. Demon Eve @Image2, red-skinned demon with black curved horns, leathery wings folded behind her, spiked tail, black leather armour. Eve's voice: low, dry, deadpan female voice with a natural British accent. Demon Eve's voice: husky, gravelly, slightly resonant female voice, unimpressed.
-
-0-6s: LIVING ROOM @Image3, cosy late-afternoon lamplight, Halloween pumpkin glowing on the windowsill. Medium-wide shot facing the sofa. Eve sits on the left of the sofa with a silver MacBook Pro on her lap, typing. Demon Eve sits on the right, wings tucked, tail curled over the armrest, staring blankly ahead at a TV just off camera, its flicker on her face. Eve suddenly stops typing, gasps, eyes wide at the screen, and says: "Eve, Kling 4.0 just came out." Demon Eve slowly turns her head towards her, deadpan, and says: "Do it."
-
-6-8s: Close on Eve's hands typing fast and hitting enter. The laptop screen erupts with bright light, a swirling vortex pulls Eve forward, her hair whipping, and she is sucked headfirst into the screen. Camera pushes through the screen after her.
-
-8-13s: DARK FANTASY BATTLEFIELD, ash and embers, stormy sky. Eve is now the necromancer @Image4: black hooded cloak, dark plate armour with bone details and skulls, holding a staff topped with a skull with glowing blue eyes. Horned demon monsters charge in. She slams the staff into the ground, releasing a huge circular shockwave of blue spectral energy that blasts the demons off their feet. Beside her, her skeleton minion @Image5, bronze skeleton in a tattered coat and boots, swings a rusty sword and cuts down demons one after another. The last demon collapses into ash.
-
-13-18s: A beam of light yanks Eve straight up into the sky; mid-air she transforms in a burst of light into the caped hero suit from @Image6, long blonde hair, blue suit, red cape, red skirt, red boots. She flies fast above a modern high-rise city at golden hour, banking left and right between glass skyscrapers, cape snapping, camera chasing behind her. She pitches downward and dives towards the ground.
-
-18-22s: She slams down in a ruined war zone, dust and debris blasting outward, and in the impact flash transforms into the futuristic soldier @Image7: white-silver ponytail, dark tactical armour, cargo trousers, combat boots. She raises a futuristic rifle and fires bright bursts at armoured enemy soldiers advancing through smoke, dropping them one by one. Behind her, on a crumbling window ledge, a tiny potted cactus sits untouched in the chaos.
-
-22-23s: The last enemy falls. The light vortex grabs her again and pulls her up and away, blur of colour.
-
-23-26s: BACK IN THE LIVING ROOM @Image3. Eve @Image1, back in her mustard jumper, is shot out of the laptop screen and thumps back onto the sofa, hair messy, laptop on her lap. She stares straight ahead, completely stunned, eyes wide, mouth slightly open. Demon Eve looks at her with a raised eyebrow and says: "So?" Eve slowly turns her head to Demon Eve and says: "That was fucking awesome." Hold on the two of them.
-
-NEGATIVE: extra limbs, morphing faces, identity drift between characters, Demon Eve losing horns or wings, logos or text on screen, subtitles, watermark, blurry faces, duplicate characters, laptop disappearing, cartoon style
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-236"></a><a href="usecases/zh-TW/236-a-ball-of-paint-restores-a-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d20d57330cb0ecadce1d.gif" alt="顏料球讓風景重拾色彩" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132439989971460118"><div><b>顏料球讓風景重拾色彩</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/zh-TW/236-a-ball-of-paint-restores-a-landscape.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-237"></a><a href="usecases/zh-TW/237-a-space-battle-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01316ff41c7e464c2833.gif" alt="雲層上方的太空戰" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132334738216296730"><div><b>雲層上方的太空戰</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/zh-TW/237-a-space-battle-above-the-clouds.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-238"></a><a href="usecases/zh-TW/238-a-journey-from-mountains-to-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9072b7af11da8eca9cb7.gif" alt="從群山走到冰原" width="100%"></a><br><a href="https://x.com/The_3spy_Studio/status/2132577110619463729"><div><b>從群山走到冰原</b></div></a><a href="https://x.com/The_3spy_Studio"><div><sub>@The_3spy_Studio</sub></div></a><a href="usecases/zh-TW/238-a-journey-from-mountains-to-ice.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-239"></a><a href="usecases/zh-TW/239-a-wave-closes-in-on-a-battlefield.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d58187846bab6670ed8f.gif" alt="逼近戰場的巨浪" width="100%"></a><br><a href="https://x.com/patrickassale/status/2132415891757236635"><div><b>逼近戰場的巨浪</b></div></a><a href="https://x.com/patrickassale"><div><sub>@patrickassale</sub></div></a><a href="usecases/zh-TW/239-a-wave-closes-in-on-a-battlefield.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-240"></a><a href="usecases/zh-TW/240-driving-under-a-violet-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87ad629a433aaae2fa80.gif" alt="紫月下的夜間行車" width="100%"></a><br><a href="https://x.com/axultan/status/2132319416348197248"><div><b>紫月下的夜間行車</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/zh-TW/240-driving-under-a-violet-moon.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-241"></a><a href="usecases/zh-TW/241-mechs-tear-through-a-city-block.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/260f1a83b48d8f0c006d.gif" alt="機甲衝過街區" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132243128476426499"><div><b>機甲衝過街區</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/zh-TW/241-mechs-tear-through-a-city-block.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-242"></a><a href="usecases/zh-TW/242-faces-behind-a-visor-and-underwater.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5db0a90f9d1c1e5e98c.gif" alt="面罩後方和水面下的臉" width="100%"></a><br><a href="https://x.com/Diptish09/status/2132436277819740238"><div><b>面罩後方和水面下的臉</b></div></a><a href="https://x.com/Diptish09"><div><sub>@Diptish09</sub></div></a><a href="usecases/zh-TW/242-faces-behind-a-visor-and-underwater.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-243"></a><a href="usecases/zh-TW/243-a-paper-plane-tours-a-town.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a3dcdf8967dabbc795b5.gif" alt="紙飛機飛越小鎮" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132511396319404219"><div><b>紙飛機飛越小鎮</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/zh-TW/243-a-paper-plane-tours-a-town.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-244"></a><a href="usecases/zh-TW/244-a-spell-scatters-papers-across-a-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81b8d325a81a37edce1c.gif" alt="魔法讓紙張飛散在大廳裡" width="100%"></a><br><a href="https://x.com/ivnways/status/2132502651413938526"><div><b>魔法讓紙張飛散在大廳裡</b></div></a><a href="https://x.com/ivnways"><div><sub>@ivnways</sub></div></a><a href="usecases/zh-TW/244-a-spell-scatters-papers-across-a-hall.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-245"></a><a href="usecases/zh-TW/245-armoured-combat-inside-a-metal-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ca7397a5217ed2c7aafa.gif" alt="金屬高塔內的裝甲戰" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132298635987808754"><div><b>金屬高塔內的裝甲戰</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/zh-TW/245-armoured-combat-inside-a-metal-tower.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-246"></a><a href="usecases/zh-TW/246-a-creature-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0510e47de23e15560d0.gif" alt="近看生物的臉" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132402015917711494"><div><b>近看生物的臉</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/zh-TW/246-a-creature-in-close-up.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-247"></a><a href="usecases/zh-TW/247-red-and-green-spells-spiral-together.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a35d9c29160c6d0ba97a.gif" alt="交纏成螺旋的紅綠魔法" width="100%"></a><br><a href="https://x.com/musisemot/status/2132504820057842157"><div><b>交纏成螺旋的紅綠魔法</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/zh-TW/247-red-and-green-spells-spiral-together.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-248"></a><a href="usecases/zh-TW/248-dancers-form-rings-in-a-stadium.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ece93f7649a20d60cd3e.gif" alt="體育場裡圍成一圈圈的舞者" width="100%"></a><br><a href="https://x.com/musisemot/status/2132535397565739172"><div><b>體育場裡圍成一圈圈的舞者</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/zh-TW/248-dancers-form-rings-in-a-stadium.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-249"></a><a href="usecases/zh-TW/249-two-mechs-duel-in-a-burning-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d11f215d0a2bd9f20c2a.gif" alt="兩台機甲在燃燒的城市決鬥" width="100%"></a><br><a href="https://x.com/dee_naliaks/status/2132498622650671365"><div><b>兩台機甲在燃燒的城市決鬥</b></div></a><a href="https://x.com/dee_naliaks"><div><sub>@dee_naliaks</sub></div></a><a href="usecases/zh-TW/249-two-mechs-duel-in-a-burning-city.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-250"></a><a href="usecases/zh-TW/250-visitors-on-mars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42491ea674d000f0e546.gif" alt="火星上的訪客" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132458613843345474"><div><b>火星上的訪客</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/zh-TW/250-visitors-on-mars.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-251"></a><a href="usecases/zh-TW/251-mechs-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1e411a0bcdd035a94b8.gif" alt="穿梭高樓間的機甲" width="100%"></a><br><a href="https://x.com/FellMentKE/status/2132497216862663077"><div><b>穿梭高樓間的機甲</b></div></a><a href="https://x.com/FellMentKE"><div><sub>@FellMentKE</sub></div></a><a href="usecases/zh-TW/251-mechs-between-high-rise-buildings.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-252"></a><a href="usecases/zh-TW/252-a-fight-inside-a-green-train-carriage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3ebe7db2d3773093fd49.gif" alt="綠色列車車廂裡的格鬥" width="100%"></a><br><a href="https://x.com/Sofey_AI/status/2132449140449906998"><div><b>綠色列車車廂裡的格鬥</b></div></a><a href="https://x.com/Sofey_AI"><div><sub>@Sofey_AI</sub></div></a><a href="usecases/zh-TW/252-a-fight-inside-a-green-train-carriage.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-253"></a><a href="usecases/zh-TW/253-a-duel-beneath-a-red-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ed162371ecfc2e3b5e5.gif" alt="紅月下的決鬥" width="100%"></a><br><a href="https://x.com/monokern/status/2132526034407030985"><div><b>紅月下的決鬥</b></div></a><a href="https://x.com/monokern"><div><sub>@monokern</sub></div></a><a href="usecases/zh-TW/253-a-duel-beneath-a-red-moon.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-254"></a><a href="usecases/zh-TW/254-from-the-crowd-to-the-singer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/187db41a92ae9ed9464c.gif" alt="從觀眾席到歌手身邊" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132497958528786626"><div><b>從觀眾席到歌手身邊</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/zh-TW/254-from-the-crowd-to-the-singer.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-255"></a><a href="usecases/zh-TW/255-a-ring-of-storm-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ecd77723c6566b8544a.gif" alt="圍成一圈的暴風雲" width="100%"></a><br><a href="https://x.com/OchoaLabs/status/2132526434690244822"><div><b>圍成一圈的暴風雲</b></div></a><a href="https://x.com/OchoaLabs"><div><sub>@OchoaLabs</sub></div></a><a href="usecases/zh-TW/255-a-ring-of-storm-clouds.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-256"></a><a href="usecases/zh-TW/256-a-night-walk-through-rainy-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8c59a86b55104c7ee76.gif" alt="漫步雨夜街頭" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132441537543815294"><div><b>漫步雨夜街頭</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/zh-TW/256-a-night-walk-through-rainy-streets.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-257"></a><a href="usecases/zh-TW/257-a-monster-and-a-mech-in-one-tracking-shot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1057ce5c7592b0d4019e.gif" alt="一個跟拍鏡頭裡的怪獸與機甲" width="100%"></a><br><a href="https://x.com/Kling_ai/status/2132628290359742484"><div><b>一個跟拍鏡頭裡的怪獸與機甲</b></div></a><a href="https://x.com/Kling_ai"><div><sub>@Kling_ai</sub></div></a><a href="usecases/zh-TW/257-a-monster-and-a-mech-in-one-tracking-shot.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-258"></a><a href="usecases/zh-TW/258-testing-the-parting-of-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/adf6291158a9f807ecec.gif" alt="測試海水分開的動態" width="100%"></a><br><a href="https://x.com/chrishardman/status/2132526060952826303"><div><b>測試海水分開的動態</b></div></a><a href="https://x.com/chrishardman"><div><sub>@chrishardman</sub></div></a><a href="usecases/zh-TW/258-testing-the-parting-of-the-sea.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-259"></a><a href="usecases/zh-TW/259-a-dog-jumps-over-a-stream.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/991bc27d099b730dbcce.gif" alt="跳過小溪的狗狗" width="100%"></a><br><a href="https://x.com/jessicaonweb/status/2132563790793212287"><div><b>跳過小溪的狗狗</b></div></a><a href="https://x.com/jessicaonweb"><div><sub>@jessicaonweb</sub></div></a><a href="usecases/zh-TW/259-a-dog-jumps-over-a-stream.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-260"></a><a href="usecases/zh-TW/260-a-diver-meets-a-shark-on-a-reef.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f74a2627fd9a0278e1bb.gif" alt="潛水員在珊瑚礁遇見鯊魚" width="100%"></a><br><a href="https://x.com/DerwinPrieto/status/2132537714239299983"><div><b>潛水員在珊瑚礁遇見鯊魚</b></div></a><a href="https://x.com/DerwinPrieto"><div><sub>@DerwinPrieto</sub></div></a><a href="usecases/zh-TW/260-a-diver-meets-a-shark-on-a-reef.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-261"></a><a href="usecases/zh-TW/261-a-creature-in-an-underground-tunnel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e860b13c109c7bfd9a00.gif" alt="地下隧道裡的生物" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132551658794074185"><div><b>地下隧道裡的生物</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/zh-TW/261-a-creature-in-an-underground-tunnel.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-262"></a><a href="usecases/zh-TW/262-a-flying-whale-dwarfs-a-girl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7dd189273b6ba01ccf4.gif" alt="飛天巨鯨下的小女孩" width="100%"></a><br><a href="https://x.com/averix_official/status/2132570032685322498"><div><b>飛天巨鯨下的小女孩</b></div></a><a href="https://x.com/averix_official"><div><sub>@averix_official</sub></div></a><a href="usecases/zh-TW/262-a-flying-whale-dwarfs-a-girl.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-263"></a><a href="usecases/zh-TW/263-waking-the-core-of-a-citadel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd2cd1527e664e762132.gif" alt="喚醒堡壘的核心" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132230329825914972"><div><b>喚醒堡壘的核心</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/zh-TW/263-waking-the-core-of-a-citadel.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-264"></a><a href="usecases/zh-TW/264-a-piano-falls-during-a-skydive.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f737c7e8e74f76103c7.gif" alt="跳傘時從天而降的鋼琴" width="100%"></a><br><a href="https://x.com/gelorria/status/2132579379473723537"><div><b>跳傘時從天而降的鋼琴</b></div></a><a href="https://x.com/gelorria"><div><sub>@gelorria</sub></div></a><a href="usecases/zh-TW/264-a-piano-falls-during-a-skydive.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-265"></a><a href="usecases/zh-TW/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621c09f710454583705a.gif" alt="太空船裡身穿白衣的訪客" width="100%"></a><br><a href="https://x.com/cosmicpaletteai/status/2132567201316270143"><div><b>太空船裡身穿白衣的訪客</b></div></a><a href="https://x.com/cosmicpaletteai"><div><sub>@cosmicpaletteai</sub></div></a><a href="usecases/zh-TW/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-266"></a><a href="usecases/zh-TW/266-from-an-eye-to-a-galaxy-and-back.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2da5f13fafbf98e7783b.gif" alt="從眼睛到星系再返回" width="100%"></a><br><a href="https://x.com/maddieworks/status/2132593377946353749"><div><b>從眼睛到星系再返回</b></div></a><a href="https://x.com/maddieworks"><div><sub>@maddieworks</sub></div></a><a href="usecases/zh-TW/266-from-an-eye-to-a-galaxy-and-back.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-267"></a><a href="usecases/zh-TW/267-water-and-fire-against-a-stone-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e20f5f27d3794d37c410.gif" alt="水火聯手對抗石巨人" width="100%"></a><br><a href="https://x.com/Cia0_exe/status/2132535527861813690"><div><b>水火聯手對抗石巨人</b></div></a><a href="https://x.com/Cia0_exe"><div><sub>@Cia0_exe</sub></div></a><a href="usecases/zh-TW/267-water-and-fire-against-a-stone-giant.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-268"></a><a href="usecases/zh-TW/268-faces-on-screens-surround-a-man.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c3ade93c0f79f5f8fd3e.gif" alt="被螢幕裡一張張臉包圍的男子" width="100%"></a><br><a href="https://x.com/AIFrontliner/status/2132523547650109881"><div><b>被螢幕裡一張張臉包圍的男子</b></div></a><a href="https://x.com/AIFrontliner"><div><sub>@AIFrontliner</sub></div></a><a href="usecases/zh-TW/268-faces-on-screens-surround-a-man.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-269"></a><a href="usecases/zh-TW/269-a-girl-runs-alongside-white-horses.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3413a32eafbf15f5f8db.gif" alt="跟白馬並肩奔跑的女孩" width="100%"></a><br><a href="https://x.com/techhalla/status/2132623978258923588"><div><b>跟白馬並肩奔跑的女孩</b></div></a><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="usecases/zh-TW/269-a-girl-runs-alongside-white-horses.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-270"></a><a href="usecases/zh-TW/270-a-frost-giant-wakes-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7df0864a7d95df5c894d.gif" alt="冰霜巨人甦醒" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132513449150173410"><div><b>冰霜巨人甦醒</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/zh-TW/270-a-frost-giant-wakes-up.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-271"></a><a href="usecases/zh-TW/271-two-battles-among-ruined-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/959d0a832a16087b1c89.gif" alt="斷垣殘壁間的兩場戰鬥" width="100%"></a><br><a href="https://x.com/AIBuzzNews/status/2132492190572061176"><div><b>斷垣殘壁間的兩場戰鬥</b></div></a><a href="https://x.com/AIBuzzNews"><div><sub>@AIBuzzNews</sub></div></a><a href="usecases/zh-TW/271-two-battles-among-ruined-buildings.md"><div><sub>應用案例</sub></div></a></td></tr>
+</table>
 
 <a id="category-evaluation"></a>
+
 ## 🔬 對比與評測
 
-<a id="case-78"></a>
-### 案例 78: [同一森林格鬥 Prompt 的雙模型對比](https://x.com/AibeginnerR8/status/2110935157503041672) (作者 [@AibeginnerR8](https://x.com/AibeginnerR8))
+<table>
+<tr><td width="33%" valign="top"><a id="case-272"></a><a href="usecases/zh-TW/272-sharing-a-bun-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e9c7cdcb76a8a855b770.gif" alt="雪地裡分著吃包子" width="100%"></a><br><a href="https://x.com/wtry1102/status/2132395163838541876"><div><b>雪地裡分著吃包子</b></div></a><a href="https://x.com/wtry1102"><div><sub>@wtry1102</sub></div></a><a href="usecases/zh-TW/272-sharing-a-bun-in-the-snow.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-273"></a><a href="usecases/zh-TW/273-rough-lines-at-two-resolutions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1d598fb920ae79f85a9.gif" alt="兩種解析度下的草稿線條" width="100%"></a><br><a href="https://x.com/nbykos/status/2132388725539893539"><div><b>兩種解析度下的草稿線條</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/zh-TW/273-rough-lines-at-two-resolutions.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-274"></a><a href="usecases/zh-TW/274-a-snowy-duel-between-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/130df819c476172f638f.gif" alt="雪地裡的雙人決鬥" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132570693879672922"><div><b>雪地裡的雙人決鬥</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/zh-TW/274-a-snowy-duel-between-two-fighters.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-275"></a><a href="usecases/zh-TW/275-a-fight-in-an-open-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b4d933caef3c51b2ba75.gif" alt="開闊競技場裡的戰鬥" width="100%"></a><br><a href="https://x.com/maxjean__/status/2132513363091476708"><div><b>開闊競技場裡的戰鬥</b></div></a><a href="https://x.com/maxjean__"><div><sub>@maxjean__</sub></div></a><a href="usecases/zh-TW/275-a-fight-in-an-open-arena.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-276"></a><a href="usecases/zh-TW/276-a-conversation-on-the-move.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4d41139a1660c08ff69c.gif" alt="邊走邊聊的一場戲" width="100%"></a><br><a href="https://x.com/seisei_ai_1st/status/2132296850141007900"><div><b>邊走邊聊的一場戲</b></div></a><a href="https://x.com/seisei_ai_1st"><div><sub>@seisei_ai_1st</sub></div></a><a href="usecases/zh-TW/276-a-conversation-on-the-move.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-277"></a><a href="usecases/zh-TW/277-a-diner-moves-against-time.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a901726acaafec737a07.gif" alt="逆著時間行動的用餐客人" width="100%"></a><br><a href="https://x.com/plasm0/status/2132448231963664885"><div><b>逆著時間行動的用餐客人</b></div></a><a href="https://x.com/plasm0"><div><sub>@plasm0</sub></div></a><a href="usecases/zh-TW/277-a-diner-moves-against-time.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-278"></a><a href="usecases/zh-TW/278-a-face-among-leaves.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bc6c300844ee1427d54.gif" alt="樹葉間的一張臉" width="100%"></a><br><a href="https://x.com/nbykos/status/2132295216824721850"><div><b>樹葉間的一張臉</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/zh-TW/278-a-face-among-leaves.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-279"></a><a href="usecases/zh-TW/279-a-duel-on-a-dam.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/461f86036e9892a31bc8.gif" alt="水壩上的決鬥" width="100%"></a><br><a href="https://x.com/qavhel/status/2132540001959501993"><div><b>水壩上的決鬥</b></div></a><a href="https://x.com/qavhel"><div><sub>@qavhel</sub></div></a><a href="usecases/zh-TW/279-a-duel-on-a-dam.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-280"></a><a href="usecases/zh-TW/280-an-ice-fist-hits-a-giant-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7145ea9057e2f7a6a8ef.gif" alt="冰拳擊中巨型機械" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132525281907036310"><div><b>冰拳擊中巨型機械</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/zh-TW/280-an-ice-fist-hits-a-giant-machine.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-281"></a><a href="usecases/zh-TW/281-a-motorcycle-race-through-neon-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30def59e8de16223c28a.gif" alt="穿越霓虹街頭的機車賽" width="100%"></a><br><a href="https://x.com/axultan/status/2132499438736470358"><div><b>穿越霓虹街頭的機車賽</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/zh-TW/281-a-motorcycle-race-through-neon-streets.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-282"></a><a href="usecases/zh-TW/282-reading-a-boxing-exchange.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba2e2680e47bdc465290.gif" alt="逐格拆解拳擊攻防" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132277919460495847"><div><b>逐格拆解拳擊攻防</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/zh-TW/282-reading-a-boxing-exchange.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-283"></a><a href="usecases/zh-TW/283-two-ways-to-tell-a-sushi-chefs-story.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5010161c498181a666f1.gif" alt="壽司師傅的故事，兩種說法" width="100%"></a><br><a href="https://x.com/thewahkeen/status/2132502253424554180"><div><b>壽司師傅的故事，兩種說法</b></div></a><a href="https://x.com/thewahkeen"><div><sub>@thewahkeen</sub></div></a><a href="usecases/zh-TW/283-two-ways-to-tell-a-sushi-chefs-story.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-284"></a><a href="usecases/zh-TW/284-a-shadow-punch-in-a-tiled-passage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc8d67f14aa683ef254a.gif" alt="磁磚走道上的拳影" width="100%"></a><br><a href="https://x.com/nrqa__/status/2132518032576758163"><div><b>磁磚走道上的拳影</b></div></a><a href="https://x.com/nrqa__"><div><sub>@nrqa__</sub></div></a><a href="usecases/zh-TW/284-a-shadow-punch-in-a-tiled-passage.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-285"></a><a href="usecases/zh-TW/285-a-spell-lights-up-the-railway-tracks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0e3533b12b3e86ec426.gif" alt="照亮鐵軌的魔法" width="100%"></a><br><a href="https://x.com/xIrissy/status/2132540988963062106"><div><b>照亮鐵軌的魔法</b></div></a><a href="https://x.com/xIrissy"><div><sub>@xIrissy</sub></div></a><a href="usecases/zh-TW/285-a-spell-lights-up-the-railway-tracks.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-286"></a><a href="usecases/zh-TW/286-a-circular-arena-cracks-under-a-blow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22cc12ec2ae4ba1750a9.gif" alt="一擊打裂圓形競技場" width="100%"></a><br><a href="https://x.com/wiliam_web3/status/2132525743003353496"><div><b>一擊打裂圓形競技場</b></div></a><a href="https://x.com/wiliam_web3"><div><sub>@wiliam_web3</sub></div></a><a href="usecases/zh-TW/286-a-circular-arena-cracks-under-a-blow.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-287"></a><a href="usecases/zh-TW/287-a-fight-in-a-lift-from-two-models.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6c9d352e579c88c74df.gif" alt="兩個模型的電梯打鬥戲" width="100%"></a><br><a href="https://x.com/aytyen/status/2132507886777676095"><div><b>兩個模型的電梯打鬥戲</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/zh-TW/287-a-fight-in-a-lift-from-two-models.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-288"></a><a href="usecases/zh-TW/288-fire-and-ice-in-an-empty-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1979a16e5dbb36b672f.gif" alt="空泳池裡的冰火交鋒" width="100%"></a><br><a href="https://x.com/bozurik/status/2132545757114699901"><div><b>空泳池裡的冰火交鋒</b></div></a><a href="https://x.com/bozurik"><div><sub>@bozurik</sub></div></a><a href="usecases/zh-TW/288-fire-and-ice-in-an-empty-pool.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-289"></a><a href="usecases/zh-TW/289-a-motorcycle-chase-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42aa7323e579d5742e4e.gif" alt="黑白機車追逐戲" width="100%"></a><br><a href="https://x.com/Omaofweb3/status/2132585580663919057"><div><b>黑白機車追逐戲</b></div></a><a href="https://x.com/Omaofweb3"><div><sub>@Omaofweb3</sub></div></a><a href="usecases/zh-TW/289-a-motorcycle-chase-in-monochrome.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-290"></a><a href="usecases/zh-TW/290-waves-of-ice-and-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b879104c0ccc57c48021.gif" alt="冰與火的浪潮" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132550822080942153"><div><b>冰與火的浪潮</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/zh-TW/290-waves-of-ice-and-fire.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-291"></a><a href="usecases/zh-TW/291-manhole-covers-fly-above-the-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1a37c810003c36b56761.gif" alt="飛上半空的人孔蓋" width="100%"></a><br><a href="https://x.com/Xmbluee/status/2132543561639899528"><div><b>飛上半空的人孔蓋</b></div></a><a href="https://x.com/Xmbluee"><div><sub>@Xmbluee</sub></div></a><a href="usecases/zh-TW/291-manhole-covers-fly-above-the-street.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-292"></a><a href="usecases/zh-TW/292-a-space-battle-seen-from-the-cockpit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cf43b3e4cc416c33b268.gif" alt="從駕駛艙看太空戰" width="100%"></a><br><a href="https://x.com/aytyen/status/2132543836908130619"><div><b>從駕駛艙看太空戰</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/zh-TW/292-a-space-battle-seen-from-the-cockpit.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-293"></a><a href="usecases/zh-TW/293-a-station-platform-turns-red-and-white.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fc2093aa11cd0ed3b638.gif" alt="月台染上紅與白" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132543978134196431"><div><b>月台染上紅與白</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/zh-TW/293-a-station-platform-turns-red-and-white.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-294"></a><a href="usecases/zh-TW/294-two-versions-of-a-table-football-match.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34ae22c91e441c6db8a1.gif" alt="兩版桌上足球賽" width="100%"></a><br><a href="https://x.com/maxxmalist/status/2132527129053008337"><div><b>兩版桌上足球賽</b></div></a><a href="https://x.com/maxxmalist"><div><sub>@maxxmalist</sub></div></a><a href="usecases/zh-TW/294-two-versions-of-a-table-football-match.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-295"></a><a href="usecases/zh-TW/295-a-hammer-and-a-bear-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e53298379b7720aee6a1.gif" alt="黑白畫面裡的鐵鎚與熊" width="100%"></a><br><a href="https://x.com/finnardley/status/2132533889423814730"><div><b>黑白畫面裡的鐵鎚與熊</b></div></a><a href="https://x.com/finnardley"><div><sub>@finnardley</sub></div></a><a href="usecases/zh-TW/295-a-hammer-and-a-bear-in-monochrome.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-296"></a><a href="usecases/zh-TW/296-a-rooftop-run-in-loose-pencil-lines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b93e2517e765ebd3a183.gif" alt="鉛筆速寫裡的屋頂奔跑" width="100%"></a><br><a href="https://x.com/CuiMao/status/2132569283519742094"><div><b>鉛筆速寫裡的屋頂奔跑</b></div></a><a href="https://x.com/CuiMao"><div><sub>@CuiMao</sub></div></a><a href="usecases/zh-TW/296-a-rooftop-run-in-loose-pencil-lines.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-297"></a><a href="usecases/zh-TW/297-a-fighter-traverses-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a1b373a66cff64ecd497.gif" alt="戰士穿越廢墟之城" width="100%"></a><br><a href="https://x.com/mi7_crypto/status/2132248313370230797"><div><b>戰士穿越廢墟之城</b></div></a><a href="https://x.com/mi7_crypto"><div><sub>@mi7_crypto</sub></div></a><a href="usecases/zh-TW/297-a-fighter-traverses-a-ruined-city.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-298"></a><a href="usecases/zh-TW/298-wolves-chase-a-masked-snowboarder.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64b3865fd9593d07507b.gif" alt="狼群追逐蒙面單板滑雪者" width="100%"></a><br><a href="https://x.com/0xbisc/status/2132522675558113306"><div><b>狼群追逐蒙面單板滑雪者</b></div></a><a href="https://x.com/0xbisc"><div><sub>@0xbisc</sub></div></a><a href="usecases/zh-TW/298-wolves-chase-a-masked-snowboarder.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-299"></a><a href="usecases/zh-TW/299-a-schoolboy-races-home.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/793e3eb3cf31b3763977.gif" alt="男學生一路跑回家" width="100%"></a><br><a href="https://x.com/yuuuki_ai/status/2132449544701186158"><div><b>男學生一路跑回家</b></div></a><a href="https://x.com/yuuuki_ai"><div><sub>@yuuuki_ai</sub></div></a><a href="usecases/zh-TW/299-a-schoolboy-races-home.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-300"></a><a href="usecases/zh-TW/300-three-trials-across-animation-and-acting.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cabdc3d6928aad3838bf.gif" alt="動畫與表演的三項測試" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><div><b>動畫與表演的三項測試</b></div></a><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="usecases/zh-TW/300-three-trials-across-animation-and-acting.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-301"></a><a href="usecases/zh-TW/301-a-match-lights-a-face-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8764fd6650fb1bb24a53.gif" alt="火柴照亮臉龐的特寫" width="100%"></a><br><a href="https://x.com/onofumi_AI/status/2132608461305467182"><div><b>火柴照亮臉龐的特寫</b></div></a><a href="https://x.com/onofumi_AI"><div><sub>@onofumi_AI</sub></div></a><a href="usecases/zh-TW/301-a-match-lights-a-face-in-close-up.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-302"></a><a href="usecases/zh-TW/302-a-red-scooter-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92face5b1af3a6080901.gif" alt="紅色速克達衝出紙面" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2132569826673766787"><div><b>紅色速克達衝出紙面</b></div></a><a href="https://x.com/Saccc_c"><div><sub>@Saccc_c</sub></div></a><a href="usecases/zh-TW/302-a-red-scooter-leaves-the-page.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-303"></a><a href="usecases/zh-TW/303-a-painted-sky-in-violet-and-gold.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f79e13dbe70fa26188ac.gif" alt="紫色與金色交織的彩繪天空" width="100%"></a><br><a href="https://x.com/yachimat_manga/status/2132609768653033921"><div><b>紫色與金色交織的彩繪天空</b></div></a><a href="https://x.com/yachimat_manga"><div><sub>@yachimat_manga</sub></div></a><a href="usecases/zh-TW/303-a-painted-sky-in-violet-and-gold.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-304"></a><a href="usecases/zh-TW/304-two-rooftop-pursuits-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5dc81a448ad51d3c225e.gif" alt="城市屋頂上的兩場追逐" width="100%"></a><br><a href="https://x.com/Arminn_Ai/status/2132546549733306523"><div><b>城市屋頂上的兩場追逐</b></div></a><a href="https://x.com/Arminn_Ai"><div><sub>@Arminn_Ai</sub></div></a><a href="usecases/zh-TW/304-two-rooftop-pursuits-above-the-city.md"><div><sub>應用案例</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-305"></a><a href="usecases/zh-TW/305-fire-and-petals-from-the-same-prompt.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0edb2e7edc5fd0112ae.gif" alt="同一段提示詞生成的火焰與花瓣" width="100%"></a><br><a href="https://x.com/HeyGenMCP/status/2132586343855452554"><div><b>同一段提示詞生成的火焰與花瓣</b></div></a><a href="https://x.com/HeyGenMCP"><div><sub>@HeyGenMCP</sub></div></a><a href="usecases/zh-TW/305-fire-and-petals-from-the-same-prompt.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"><a id="case-306"></a><a href="usecases/zh-TW/306-a-rooftop-run-in-retro-anime-style.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/41af8d5e0eb59a6e6035.gif" alt="復古動畫風格的屋頂奔跑" width="100%"></a><br><a href="https://x.com/knightama/status/2132550589968220514"><div><b>復古動畫風格的屋頂奔跑</b></div></a><a href="https://x.com/knightama"><div><sub>@knightama</sub></div></a><a href="usecases/zh-TW/306-a-rooftop-run-in-retro-anime-style.md"><div><sub>應用案例</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
-**比較兩種模型的森林格鬥動作與鏡頭切換**
+<a id="related-repositories"></a>
+## 相關儲存庫
 
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/video-a0590043e48c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/poster-a0590043e48c.jpg" alt="同一森林格鬥 Prompt 的雙模型對比" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/AibeginnerR8/status/2110935160434610592)
-
-```
-参照素材
-参照画像1 ：兜なしのドワーフA。顔、体格、髭、髪、衣服の基準。
-参照画像2 ：角兜のドワーフB。顔、体格、髭、髪、衣服、兜の基準。
-参照画像3 ：森の景観、植生、色、光、雰囲気の基準。
-人物写真は同一性と衣装に使う。最初から森にいるAのアップで始め、写真の白背景や直立ポーズは引き継がない。
-
-実写映画調、30秒、全8ショット。2人の重く頑丈なドワーフが、速い拳と脚の攻防を連続させる。4秒以降は、攻撃を受け流す動きが反撃になり、蹴りを外す踏み替えが次の接近になる。打った側もかわした側も足を動かし続け、相手の反応を次の攻撃へつなぐ。顔だけの反応カットや、腕を触れ合わせて待つ時間を挟まず、手足と相手の応答が読める距離から撮る。短い踏ん張りの間にも、拳、肩、足運びのいずれかが次の攻防へ動き続ける。通常速度。
-
-薄暗い針葉樹の森。高い幹、深緑のシダ、苔むした根、落ち葉の地面。戦う通路の脇に太い幹と露出した根がある。前半と後半で同じ根を使う。自然な皮膚、革と布、重い髭の揺れ、柔らかな森の光。
-開始時はAが画面左、Bが画面右で向かい合い、それぞれ相手を見る。カメラは2人を結ぶ軸の同じ側を保つ。以後の手足の左右は、その人物自身の身体を基準にする。
-
-SHOT 1｜0〜2秒：Aの挑発
-顔と右手が入る胸上のアップ。AはBを見て、掌を上に向け、指を小さく2回曲げて招く。口元に薄い笑み。手招きしながら、かすれた軽い声で「グラ・ドゥン！」と短く言う。発声は約0.6〜1.4秒。2秒でBのアップへ切り替える。
-
-SHOT 2｜2〜4秒：Bの返答と加速
-角兜と顔が入るBの胸上のアップ。Aを見て、口の片側を上げてにやりと笑う。低く太い声で「バル・ガッ！」。発声は約2.5〜3.3秒。語尾に肩を前へ倒して地面を蹴り、Aへ踏み出す。その加速の途中で4秒の全身アクションへ切る。
-
-SHOT 3｜4〜8秒：拳のラリーから低い蹴り
-Aの肩越しに、Bが同じ突進の続きで奥から急接近。カメラが両者の足まで入る画へ広がる。
-Bの左の短い拳をAが右手で外へ払い、続くBの右ストレートをAが左前腕で逸らす。Aは空いた右拳をBの胴へ返し、Bが左肘を締めて受ける。Bの右フックをAが低くくぐり、抜ける勢いでAが右の低い蹴りを出す。Bは狙われた前足を引いて外し、蹴りの通過とともに踏み直して再接近。拳、低い回避、蹴り、踏み直しを一続きに見せる。
-
-SHOT 4｜8〜12秒：押されながらも打ち返す
-斜め横からの全身追従。8〜10秒、Bが左の拳から右の胴打ちへつなぎ、Aが左右の前腕で処理しながら下がる。Aは受けた直後に左拳をBの脇腹へ返し、Bが肘を下げて遮る。
-10〜12秒、Bが低い蹴りを出す。Aは狙われた足を引いて外すが、Bは蹴った足の着地から肩を押し込む。Aは一歩滑り、後ろ足の踵を露出した根に当てて支える。足が止まる短い瞬間にも、AはBの押す腕を外へずらし、反撃を始める。Aの眉と口元が力み、Bは息を吐いて圧力をかける。接触点、双方の足、根を同じ画面に入れる。
-
-SHOT 5｜12〜17秒：攻防しながら幹の脇へ移動
-斜め前から下がりながら捉える。Aは根を蹴り、左前腕でBの右腕を外へ押し、右拳で胴へ反撃。Bは左腕で受け、右肘を返す。Aは左前腕で遮りながら頭を攻撃線の外へ移す。Aが続けて左の前蹴りを出すと、Bは胴を引いて半歩下がる。Aが蹴り脚を下ろすのに合わせ、Bが右拳で追い、Aはその外を抜けて幹の脇へ進む。Bも追い、左手をAの右前腕へ伸ばす。
-カメラはこの移動中に緩やかに腰の高さへ下がり、2人の全身を保つ。
-17秒前後、既にある手前の太い幹のすぐ脇をカメラが滑らかに通過する。樹皮が画面左から右へ素早く流れ、画面全体を約0.1秒だけ覆う。全体の通過は約0.3秒。全面が樹皮に覆われた中で、1回だけマスクカットする。遮蔽前後でカメラの高さ、人物の大きさ、幹の流れる方向と速度をそろえる。2人は移動を続け、Bの手はまだAをつかまない。
-
-SHOT 6｜17〜22秒：つかみをほどき、立ったまま反撃
-同じ方向へ流れる幹の縁が抜け、同じ軸側、同じ高さの低い斜め前の全身画へつながる。Aが先、Bが追う位置、身体の向き、歩幅、勢いを継続。画面が開くと同時に攻防が続き、見せ直しの静止を挟まない。
-17〜19秒、Bの左手がAの右前腕をつかむ。Aは踏み込みながら右肘を返してつかみを外し、空いている左拳をBの胴へ返す。Bが右前腕で遮り、すぐ右の短いアッパーを返す。Aは後ろ足で支えて上体を外し、その戻る勢いで左膝をBの腹へ突き上げる。Bは腰を引いて外す。
-19〜22秒、Aが左脚を下ろした瞬間、Bがその前足へ低い足払い。Aは前足を引いて空振りさせ、反対の足で身体を支える。引いた足を斜め前へ踏み直し、Aが右拳を返す。Bは左前腕で受け、さらに踏み込む。Aは立ったまま相手を見て後退し、同じ根の位置へ誘う。両者の手は相手への打撃、防御、短いつかみに使う。この区間は脚を引く回避と踏み替えでつなぎ、地面を叩く動作を入れない。
-
-SHOT 7｜22〜27秒：連打の圧力を投げへ変える
-斜め横の全身ショット。Bが左右の短い拳で押し込み、Aは受け流しながら一歩ずつ根へ下がる。Aが身体を少し開くと、Bが肩から再突進。
-Aは後ろ足で根を押し、左手でBの右前腕を取り、右腕でBの上体を制御する。根に当てた踵から支持を移し、Bの進路へ腰を入れて回る。Bの前進が横方向の投げへ変わり、落ち葉の上へ落下する。Aは着地に合わせて腕を解放し、そのまま足を運んで追う。踏ん張り、支持の移動、腰の回転、Bの落下と着地を同じショットで見せ切る。
-
-SHOT 8｜27〜30秒：倒れたBから即座に反撃
-Bの低い後方斜めからAを見る。Bは着地の勢いで転がり、片手と片膝で身体を起こしながら、詰めてきたAへ低い足払いを返す。Aは小さく跳び越え、脚の軌道の外へ着地。着地からAが右拳を出し、Bが立ち上がりながら左前腕で受ける。Bの目に警戒と闘志。カメラはBとともに上がり、互いが次の一歩を踏み込むところで終了。
-
-音声・BGM
-セリフは意味を定めない短いドワーフ語風の創作音。AとBの声を区別し、発声する本人の口と合わせる。セリフは冒頭の各ひと言だけ。
-約144 BPMの荒々しいファンタジー戦闘のインストゥルメンタル。低いフレームドラム、乾いた木製打楽器、短く刻む低弦。0〜4秒は薄く敷いて声を前に出し、4秒の突進から速い刻みを立ち上げる。12〜22秒は低弦の反復を重ね、マスクカットでも拍を途切れさせない。投げで打楽器を厚くし、Bの着地に低いアクセント。最後まで進行中のリズムを保って30秒で切る。歌声なし。
-重い足音、衣服と革の軋み、息、前腕で受ける音、打撃、シダと落ち葉、投げの着地音。SHOT 2→3と幹の遮蔽前後で足音と呼吸を連続させる。BGMは声と動作音より下。
-
-連続性
-2人の顔、体格、髭、衣服、Bの角兜を維持。髭と衣服は加速に遅れて揺れる。攻撃線から外れた回避、接触による反動、足の支持と蹴りの回収を見せる。マスクカットはSHOT 5→6の1回、それ以外は通常のカット。字幕や画面内文字なし。
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-79"></a>
-### 案例 79: [咖啡館裡的固定雙人對白](https://x.com/tanabe_fragm/status/2110887676832543125) (作者 [@tanabe_fragm](https://x.com/tanabe_fragm))
-
-**用公開對白 Prompt 測試輪流說話與側臉口型同步**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/video-293ead53e5df.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/poster-293ead53e5df.jpg" alt="咖啡館裡的固定雙人對白" height="280"></a>
-</p>
-
-**提示詞** · [公開提示詞來源](https://x.com/tanabe_fragm/status/2110887676832543125)
-
-```
-A fixed, locked-off medium two-shot in a bright café at midday, horizontal 16:9 cinematic framing. Two young Japanese women in their early twenties sit facing each other across a small wooden table. The camera is at table height beside the table, so both women are seen in three-quarter view from the waist up — Misaki on the left of frame, Yui on the right — with their faces large and clearly lit. A large window runs along the background; soft natural daylight falls on their faces from the side, not from behind. Two iced lattes sit on the table between them. Photorealistic, natural skin texture, gentle background blur.
-
-Misaki (left): 22, cheerful and talkative, black chin-length bob, white knit sweater, expressive hand gestures.
-Yui (right): 23, gentle and easygoing, long brown hair, beige cardigan, laughs easily.
-
-The camera does not move or cut. Exactly four lines of dialogue, in natural Tokyo-standard Japanese, in this order. While one speaks, the other listens with her mouth closed, reacting only with nods and smiles.
-
-0–4s: Misaki leans forward toward Yui, eyes bright, excited:「ねえ聞いて！ 昨日ね、駅前のパン屋さん、やっと行けたの」
-4–7s: Yui's eyes widen, surprised, quick:「え、まって、あの毎朝並んでるとこ？」
-7–11s: Misaki nods hard, hands miming something crispy, delighted:「そうそう！ メロンパン、ぱりっぱりで…もう最高だった」
-11–15s: Yui bursts out laughing and speaks through the laugh, playfully envious:「ずるい！ 今度ぜったい一緒に行こうね」
-
-Precise lip sync: lips fully close on ま, ぱ, め, ば sounds; mouth shapes follow each vowel. No extra lines, no ad-libs, no narration. Audio is only the two voices and soft café ambience — no background music. No subtitles, no on-screen text. Single continuous horizontal shot, same framing from start to end.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-80"></a>
-### 案例 80: [標準版與 Flash 的五人對白](https://x.com/onofumi_AI/status/2110866433198702728) (作者 [@onofumi_AI](https://x.com/onofumi_AI))
-
-**比較作者展示的兩路結果中的角色位置與場景構圖**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/video-1007d8f82463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/poster-1007d8f82463.jpg" alt="標準版與 Flash 的五人對白" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-81"></a>
-### 案例 81: [虎頭人物測試近身動作](https://x.com/ozansihay/status/2110763522099474800) (作者 [@ozansihay](https://x.com/ozansihay))
-
-**用創作者的格鬥片段觀察高接觸動作與角色參考圖的作用**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/video-e99a824137b0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/poster-e99a824137b0.jpg" alt="虎頭人物測試近身動作" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-82"></a>
-### 案例 82: [音畫漂移測試中的變化主持人](https://x.com/plasm0/status/2110763509307064539) (作者 [@plasm0](https://x.com/plasm0))
-
-**觀察主持人外觀變化時的連續性**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/video-285b037dd41e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/poster-285b037dd41e.jpg" alt="音畫漂移測試中的變化主持人" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-83"></a>
-### 案例 83: [同一飛車概念的雙模型對比](https://x.com/itsPolloAI/status/2111097887656726915) (作者 [@itsPolloAI](https://x.com/itsPolloAI))
-
-**比較 Kling 與 Seedance 對同一飛車場景的呈現**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/video-f8698ad3f5cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/poster-f8698ad3f5cb.jpg" alt="同一飛車概念的雙模型對比" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-93"></a>
-### 案例 93: [Kling 4.0 與 Kling 4.0 Flash 的角色參考對比](https://x.com/HBCoop_/status/2111547077050372466) (作者 [@HBCoop_](https://x.com/HBCoop_))
-
-**用相同的角色元素、場景參考和定時多鏡頭設定對照兩個版本**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/video-0aeb1ce77732.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/poster-0aeb1ce77732.jpg" alt="Kling 4.0 與 Kling 4.0 Flash 的角色參考對比" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
-## 相關倉庫
-
-- [Seedance 2.5 指南](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide)
+- [MAGI-2 影片案例](https://github.com/cheercheung/awesome-magi-2-usecases)
+- [Seedance 2.6 使用指南](https://github.com/Evolink-AI/awesome-seedance-2.6-guides)
 
 <a id="acknowledge"></a>
 ## 🙏 致謝
 
-感謝本資料集中公開分享內容的賬號：
+以下帳號分享了這份案例集收錄的作品。
 
-[@_3912657840](https://x.com/_3912657840), [@_lexers](https://x.com/_lexers), [@agi_aibusi](https://x.com/agi_aibusi), [@AI__TSUBAKI](https://x.com/AI__TSUBAKI), [@AibeginnerR8](https://x.com/AibeginnerR8), [@AIWarper](https://x.com/AIWarper), [@AiwithAmeliaa](https://x.com/AiwithAmeliaa), [@AiwithBloodline](https://x.com/AiwithBloodline), [@Aiwithkami](https://x.com/Aiwithkami), [@AIwithkhan](https://x.com/AIwithkhan), [@AlexM12jx](https://x.com/AlexM12jx), [@alifcoder](https://x.com/alifcoder), [@Alin_Reaper05](https://x.com/Alin_Reaper05), [@Bic_Revelation](https://x.com/Bic_Revelation), [@craftcapitallab](https://x.com/craftcapitallab), [@Dani__oros](https://x.com/Dani__oros), [@Diplomeme](https://x.com/Diplomeme), [@dylannknox](https://x.com/dylannknox), [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE), [@fabulatenebris](https://x.com/fabulatenebris), [@fAIkout](https://x.com/fAIkout), [@fatoomdes](https://x.com/fatoomdes), [@frameo_ai](https://x.com/frameo_ai), [@Gemalpha_88](https://x.com/Gemalpha_88), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@HBCoop_](https://x.com/HBCoop_), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Hope_Ai01](https://x.com/Hope_Ai01), [@iam_mian7](https://x.com/iam_mian7), [@IntLab0000](https://x.com/IntLab0000), [@itsPolloAI](https://x.com/itsPolloAI), [@jerrod_lew](https://x.com/jerrod_lew), [@jji1jj](https://x.com/jji1jj), [@leilamakes](https://x.com/leilamakes), [@lexx_aura](https://x.com/lexx_aura), [@Lianaalane](https://x.com/Lianaalane), [@liluocheng13](https://x.com/liluocheng13), [@Lisa__Rodin](https://x.com/Lisa__Rodin), [@magnific](https://x.com/magnific), [@MayorKingAI](https://x.com/MayorKingAI), [@MelinaVale14](https://x.com/MelinaVale14), [@minchoi](https://x.com/minchoi), [@minuitIA](https://x.com/minuitIA), [@mito_ai_la](https://x.com/mito_ai_la), [@MO_IAI](https://x.com/MO_IAI), [@Naonekozamurai](https://x.com/Naonekozamurai), [@nrqa__](https://x.com/nrqa__), [@NyaiiBubu](https://x.com/NyaiiBubu), [@ojiji2025](https://x.com/ojiji2025), [@onofumi_AI](https://x.com/onofumi_AI), [@OxBairan](https://x.com/OxBairan), [@ozansihay](https://x.com/ozansihay), [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132), [@plasm0](https://x.com/plasm0), [@PromptSin](https://x.com/PromptSin), [@roco_kn_roco](https://x.com/roco_kn_roco), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@SirGlavan_](https://x.com/SirGlavan_), [@sophiaparkerr_](https://x.com/sophiaparkerr_), [@soulful__ai](https://x.com/soulful__ai), [@Starjupi](https://x.com/Starjupi), [@Stevemnx3](https://x.com/Stevemnx3), [@tanabe_fragm](https://x.com/tanabe_fragm), [@techhalla](https://x.com/techhalla), [@TheRogueA1](https://x.com/TheRogueA1), [@torotoromoney](https://x.com/torotoromoney), [@tphuang](https://x.com/tphuang), [@umesh_ai](https://x.com/umesh_ai), [@WuxiaRocks](https://x.com/WuxiaRocks), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@YaseenK7212](https://x.com/YaseenK7212), [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc)
+[@adilinthewild](https://x.com/adilinthewild), [@IntLab0000](https://x.com/IntLab0000), [@madmadhere](https://x.com/madmadhere), [@akuai33](https://x.com/akuai33), [@neviannn](https://x.com/neviannn), [@axultan](https://x.com/axultan), [@sulfursz](https://x.com/sulfursz), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@studio_oneroom](https://x.com/studio_oneroom), [@TapNow_AI](https://x.com/TapNow_AI), [@anglina0514](https://x.com/anglina0514), [@magnific](https://x.com/magnific), [@roco_kn_roco](https://x.com/roco_kn_roco), [@0xOrionVega](https://x.com/0xOrionVega), [@hiromi_sound](https://x.com/hiromi_sound), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@ai_nove](https://x.com/ai_nove), [@LudovicCreator](https://x.com/LudovicCreator), [@liambraus](https://x.com/liambraus), [@ICO_AIvideo](https://x.com/ICO_AIvideo), [@AngryTomtweets](https://x.com/AngryTomtweets), [@ai_animer](https://x.com/ai_animer), [@Feeblemindx](https://x.com/Feeblemindx), [@yzr_koba](https://x.com/yzr_koba), [@kraqvoid](https://x.com/kraqvoid), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@poruru_ai](https://x.com/poruru_ai), [@boke_ai](https://x.com/boke_ai), [@liliacyber](https://x.com/liliacyber), [@starmexxx](https://x.com/starmexxx), [@hmmmmmm1458](https://x.com/hmmmmmm1458), [@jerrod_lew](https://x.com/jerrod_lew), [@glitter_11924](https://x.com/glitter_11924), [@azed_ai](https://x.com/azed_ai), [@GlitterPixely](https://x.com/GlitterPixely), [@simonecanciello](https://x.com/simonecanciello), [@aoki_tosh](https://x.com/aoki_tosh), [@nbykos](https://x.com/nbykos), [@eva_morgan_ai](https://x.com/eva_morgan_ai), [@forcemis](https://x.com/forcemis), [@mariwyul](https://x.com/mariwyul), [@minchoi](https://x.com/minchoi), [@keshiAIart](https://x.com/keshiAIart), [@BodySwapX](https://x.com/BodySwapX), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@CharaspowerAI](https://x.com/CharaspowerAI), [@BrookeMillerIA](https://x.com/BrookeMillerIA), [@DTcoporation](https://x.com/DTcoporation), [@pan_soramame_da](https://x.com/pan_soramame_da), [@felixsanzm](https://x.com/felixsanzm), [@zentalksai](https://x.com/zentalksai), [@MayorKingAI](https://x.com/MayorKingAI), [@urdeaintech](https://x.com/urdeaintech), [@tsukuyomi2021](https://x.com/tsukuyomi2021), [@PocketScreenAI](https://x.com/PocketScreenAI), [@punkuma_ai](https://x.com/punkuma_ai), [@benyuls](https://x.com/benyuls), [@0X_Vetra](https://x.com/0X_Vetra), [@jadeferrara_](https://x.com/jadeferrara_), [@kaido_xr](https://x.com/kaido_xr), [@marcusyul](https://x.com/marcusyul), [@karlarboledas](https://x.com/karlarboledas), [@nereasolenne](https://x.com/nereasolenne), [@bernirov](https://x.com/bernirov), [@awesome_visuals](https://x.com/awesome_visuals), [@cleosoleil](https://x.com/cleosoleil), [@fleyta88](https://x.com/fleyta88), [@alaiacode](https://x.com/alaiacode), [@bruceradley](https://x.com/bruceradley), [@NACHOS2D_](https://x.com/NACHOS2D_), [@neonnights11_11](https://x.com/neonnights11_11), [@nattcornelis](https://x.com/nattcornelis), [@yarakashiyama_](https://x.com/yarakashiyama_), [@HowThingsWork_](https://x.com/HowThingsWork_), [@vert_ink](https://x.com/vert_ink), [@MadMax_Series](https://x.com/MadMax_Series), [@Aygramm_](https://x.com/Aygramm_), [@ailker](https://x.com/ailker), [@masukarasulove](https://x.com/masukarasulove), [@Dani__oros](https://x.com/Dani__oros), [@YuchuanAiDir](https://x.com/YuchuanAiDir), [@Artsvisiongb](https://x.com/Artsvisiongb), [@tumayouzi2776](https://x.com/tumayouzi2776), [@0xInk_](https://x.com/0xInk_), [@YaseenK7212](https://x.com/YaseenK7212), [@suji_pop](https://x.com/suji_pop), [@shishirdotai](https://x.com/shishirdotai), [@lexx_aura](https://x.com/lexx_aura), [@andy_429z](https://x.com/andy_429z), [@Ryuki_Yano](https://x.com/Ryuki_Yano), [@saizarkzs](https://x.com/saizarkzs), [@GrandVisionsAI](https://x.com/GrandVisionsAI), [@FonBorri](https://x.com/FonBorri), [@n__deborah](https://x.com/n__deborah), [@nijokestu](https://x.com/nijokestu), [@kate_osita_](https://x.com/kate_osita_), [@lansenai](https://x.com/lansenai), [@00alpius](https://x.com/00alpius), [@kiuzyx](https://x.com/kiuzyx), [@WuxiaRocks](https://x.com/WuxiaRocks), [@TechieBySA](https://x.com/TechieBySA), [@RowanKloos](https://x.com/RowanKloos), [@ojiji2025](https://x.com/ojiji2025), [@DataChaz](https://x.com/DataChaz), [@nanyuan0412](https://x.com/nanyuan0412), [@TechTalkNAVI](https://x.com/TechTalkNAVI), [@hazemoriartyy](https://x.com/hazemoriartyy), [@HBCoop_](https://x.com/HBCoop_), [@Ryan_blake_ai](https://x.com/Ryan_blake_ai), [@_3912657840](https://x.com/_3912657840), [@whorange__](https://x.com/whorange__), [@plusxbt](https://x.com/plusxbt), [@SteticIA](https://x.com/SteticIA), [@dinggenius2202](https://x.com/dinggenius2202), [@AIWarper](https://x.com/AIWarper), [@Genzoh1](https://x.com/Genzoh1), [@soniacuts](https://x.com/soniacuts), [@Thiagorguez](https://x.com/Thiagorguez), [@wakawakkachan](https://x.com/wakawakkachan), [@morpphhhaw](https://x.com/morpphhhaw), [@naoyuki_okada](https://x.com/naoyuki_okada), [@wandermist](https://x.com/wandermist), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@nova_bugapuga](https://x.com/nova_bugapuga), [@yuliaisc](https://x.com/yuliaisc), [@Agonyframe](https://x.com/Agonyframe), [@SarcasticAnnabe](https://x.com/SarcasticAnnabe), [@maarcoofdezz](https://x.com/maarcoofdezz), [@tessmoro](https://x.com/tessmoro), [@NiphermeDave](https://x.com/NiphermeDave), [@xmliisu](https://x.com/xmliisu), [@opener_ai](https://x.com/opener_ai), [@koldo2k](https://x.com/koldo2k), [@Timeless_aiart](https://x.com/Timeless_aiart), [@HAL2400_AI](https://x.com/HAL2400_AI), [@maxescu](https://x.com/maxescu), [@ozansihay](https://x.com/ozansihay), [@Qzoomer1](https://x.com/Qzoomer1), [@0xRhinoX](https://x.com/0xRhinoX), [@vmontsur](https://x.com/vmontsur), [@ponzponz15](https://x.com/ponzponz15), [@mattknowsai](https://x.com/mattknowsai), [@TheKathAI](https://x.com/TheKathAI), [@gippp69](https://x.com/gippp69), [@dwlsdigital](https://x.com/dwlsdigital), [@jboogx_creative](https://x.com/jboogx_creative), [@luxaios](https://x.com/luxaios), [@beamnxw](https://x.com/beamnxw), [@N01ennn](https://x.com/N01ennn), [@HiromasaRanku](https://x.com/HiromasaRanku), [@xc5_](https://x.com/xc5_), [@aialecs](https://x.com/aialecs), [@999toba](https://x.com/999toba), [@naldzyul](https://x.com/naldzyul), [@RockzAiLab](https://x.com/RockzAiLab), [@birmeya](https://x.com/birmeya), [@alextalksai](https://x.com/alextalksai), [@bobaaa_ai](https://x.com/bobaaa_ai), [@deanwperkins](https://x.com/deanwperkins), [@gusmoliner](https://x.com/gusmoliner), [@charlenehtz](https://x.com/charlenehtz), [@chesny](https://x.com/chesny), [@0xAIlabs](https://x.com/0xAIlabs), [@kicknost](https://x.com/kicknost), [@Cranefomo](https://x.com/Cranefomo), [@sunra_ai](https://x.com/sunra_ai), [@insomnia_vip](https://x.com/insomnia_vip), [@tebasaki3D](https://x.com/tebasaki3D), [@aresotik](https://x.com/aresotik), [@itsshara_ai](https://x.com/itsshara_ai), [@Octoberry](https://x.com/Octoberry), [@Ovrento](https://x.com/Ovrento), [@steftranquillin](https://x.com/steftranquillin), [@Ryorugg](https://x.com/Ryorugg), [@TrishaCode](https://x.com/TrishaCode), [@gnzzalo_](https://x.com/gnzzalo_), [@angeldot_](https://x.com/angeldot_), [@heyfredds](https://x.com/heyfredds), [@growthjmz](https://x.com/growthjmz), [@dyfwsammy](https://x.com/dyfwsammy), [@zaynmcps](https://x.com/zaynmcps), [@jdmarten](https://x.com/jdmarten), [@usercris11111](https://x.com/usercris11111), [@nagin2ko](https://x.com/nagin2ko), [@fAIkout](https://x.com/fAIkout), [@alannnfx](https://x.com/alannnfx), [@viktorcarterr](https://x.com/viktorcarterr), [@Ayu_AI_0912](https://x.com/Ayu_AI_0912), [@zodchiii](https://x.com/zodchiii), [@0xWast3](https://x.com/0xWast3), [@exploraX_](https://x.com/exploraX_), [@niulaibaola](https://x.com/niulaibaola), [@The_3spy_Studio](https://x.com/The_3spy_Studio), [@patrickassale](https://x.com/patrickassale), [@Diptish09](https://x.com/Diptish09), [@ivnways](https://x.com/ivnways), [@musisemot](https://x.com/musisemot), [@dee_naliaks](https://x.com/dee_naliaks), [@FellMentKE](https://x.com/FellMentKE), [@Sofey_AI](https://x.com/Sofey_AI), [@monokern](https://x.com/monokern), [@OchoaLabs](https://x.com/OchoaLabs), [@Kling_ai](https://x.com/Kling_ai), [@chrishardman](https://x.com/chrishardman), [@jessicaonweb](https://x.com/jessicaonweb), [@DerwinPrieto](https://x.com/DerwinPrieto), [@averix_official](https://x.com/averix_official), [@os_orabi](https://x.com/os_orabi), [@gelorria](https://x.com/gelorria), [@cosmicpaletteai](https://x.com/cosmicpaletteai), [@maddieworks](https://x.com/maddieworks), [@Cia0_exe](https://x.com/Cia0_exe), [@AIFrontliner](https://x.com/AIFrontliner), [@techhalla](https://x.com/techhalla), [@AIBuzzNews](https://x.com/AIBuzzNews), [@wtry1102](https://x.com/wtry1102), [@maxjean__](https://x.com/maxjean__), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@plasm0](https://x.com/plasm0), [@qavhel](https://x.com/qavhel), [@thewahkeen](https://x.com/thewahkeen), [@nrqa__](https://x.com/nrqa__), [@xIrissy](https://x.com/xIrissy), [@wiliam_web3](https://x.com/wiliam_web3), [@aytyen](https://x.com/aytyen), [@bozurik](https://x.com/bozurik), [@Omaofweb3](https://x.com/Omaofweb3), [@Xmbluee](https://x.com/Xmbluee), [@maxxmalist](https://x.com/maxxmalist), [@finnardley](https://x.com/finnardley), [@CuiMao](https://x.com/CuiMao), [@mi7_crypto](https://x.com/mi7_crypto), [@0xbisc](https://x.com/0xbisc), [@yuuuki_ai](https://x.com/yuuuki_ai), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@onofumi_AI](https://x.com/onofumi_AI), [@Saccc_c](https://x.com/Saccc_c), [@yachimat_manga](https://x.com/yachimat_manga), [@Arminn_Ai](https://x.com/Arminn_Ai), [@HeyGenMCP](https://x.com/HeyGenMCP), [@knightama](https://x.com/knightama)
 
-第三方影片、圖片和提示詞仍受各自權利約束，倉庫編輯文字與結構採用 [CC BY 4.0](LICENSE)，這不代表重新授權第三方素材；如需更正署名、權屬或轉載，請[提交 Issue](https://github.com/cheercheung/awesome-kling-4-usecases/issues)，並參閱[媒體政策](docs/media-policy.md)與[貢獻說明](CONTRIBUTING.md)
+*分享影片的人未必是原創作者。若發現署名有誤，請告訴我們。*
+
+第三方影片、圖片及提示詞的權利歸各自的權利人所有。編輯團隊撰寫的文字採用 [CC BY 4.0](LICENSE)。
+
+[推薦案例或提出更正](CONTRIBUTING.md)

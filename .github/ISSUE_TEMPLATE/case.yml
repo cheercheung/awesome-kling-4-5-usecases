@@ -1,5 +1,5 @@
 name: Suggest a case
-description: Share a concrete public Kling 4 example
+description: Share a concrete public Kling 4.5 example
 title: "Case suggestion: "
 body:
   - type: input

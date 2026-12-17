@@ -1,13 +1,11 @@
-# Media and attribution policy
+# Media and attribution
 
-This repository presents source-backed video use cases. A case is a distinct scene, comparison, or documented workflow; several cases may refer to excerpts from the same longer film.
+A moving thumbnail opens the local case page. Select the poster or the link beside it for the complete MP4. Some pages contain multiple videos or additional reference images. The public collection retains the original video files and stills, including the sound present in the source.
 
-Every case retains the original public post, posting account, source date, and a playable source-derived video. The posting account is attribution for the cited post and is not a guarantee of original authorship or independent model execution.
+Short looping GIFs and JPEG posters are excerpts from the corresponding videos. They help readers locate a scene. The shared cover is an illustration made for the collection. The image above the gallery links to the Kling 4.5 Preview overview.
 
-README videos use a poster image linked to a playable HTTPS video. Public display and playback media are hosted in this repository's Cloudflare R2 namespace. Local working downloads and credentials are excluded from Git.
+## Source and rights
 
-The two author replies containing shot-planning material retain all four original photos: two storyboard cards and two Prompt cards. Reference-image thumbnails inside a card are not represented as separately acquired original input images.
+The post title links to the account’s original post. Attribution identifies the account that published the material. Multi-tool workflows, other models and edits are credited where the source establishes them. A visible result alone cannot establish which settings produced it.
 
-Third-party videos, images, prompts, product names and characters remain subject to their respective creators' rights. The repository's editorial license does not relicense those materials. Attribution, correction or removal requests can be filed as an issue in this repository with the relevant source and case number.
-
-A visible clip establishes an output artifact, not a verified API invocation, a playable game, a production-cost comparison, or an advertising result. Any such additional claim requires its own evidence.
+Editorial text uses [CC BY 4.0](../LICENSE). Third-party videos, images, instructions, marks and other works retain their original rights. Check the original terms before reuse. Please follow the [correction and removal process](../CONTRIBUTING.md#corrections-and-rights) if something needs attention.

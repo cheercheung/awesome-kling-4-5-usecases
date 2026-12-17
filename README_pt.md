@@ -1,1643 +1,229 @@
 <div align="center">
 
-# Kling 4 Use Cases
+# Casos de uso do Kling 4.5
 
-<a href="https://evolink.ai/kling-4?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/images/en.png" alt="Casos de uso de Kling 4" width="760"></a>
+<a href="https://evolink.ai/kling-4-5-preview?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png" alt="Casos de uso do Kling 4.5 · Uma baleia sobre um trem no litoral" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Abrir no navegador](https://img.shields.io/badge/Abrir_no_navegador-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-## 🍌 Introdução
+## 🎥 Introdução
 
-**Explore Kling 4 / 4.0 por vídeos públicos, processos de criadores e Prompts publicados.** Esta coleção ajuda cineastas, desenvolvedores criativos e avaliadores a escolher cenas concretas para estudar ou testar. Cada caso leva à publicação e à conta que a compartilhou.
+**Explore 306 exemplos do Kling 4.5 Preview publicados por 242 contas.** Selecione um GIF para ver o vídeo completo e ler as notas. O título leva à publicação original e o nome de usuário abre o perfil de quem compartilhou o vídeo.
 
 ## 📊 Visão geral
 
-**93 casos selecionados · 15 Prompts públicos em 14 casos · 8 categorias.**
+- 319 vídeos em oito categorias, da animação de storyboards aos movimentos de câmera e diálogos.
+- Das 24 comparações entre modelos, oito relatam o uso de algum material ou instrução em comum. As outras 16 não esclarecem esse ponto.
+- Cinco instruções nas palavras dos próprios autores, incluindo um prompt para gerar vídeo, uma indicação de câmera e três orientações sobre o processo de criação.
 
-## 📑 Índice
+> [!NOTE]
+> O vídeo mostra o resultado. Confira nas notas as outras ferramentas usadas, as edições e as diferenças entre os testes.
 
-| Categoria | Casos |
-|---|---|
-| [🛠️ Processos e referências](#category-workflow) | 5 |
-| [📦 Publicidade e histórias de produto](#category-ads) | 6 |
-| [🎬 Personagens e narrativa](#category-story) | 23 |
-| [⚔️ Ação e interação física](#category-action) | 17 |
-| [🎮 Conceitos de jogos e veículos](#category-game) | 11 |
-| [🎨 Animação e personagens estilizados](#category-animation) | 13 |
-| [🌍 Mundos e criaturas](#category-world) | 11 |
-| [🔬 Comparações e avaliação](#category-evaluation) | 7 |
+<a id="quick-start"></a>
+## ⚡ Início rápido
+
+1. [Veja uma baleia se erguer sobre uma cidade entre as nuvens](usecases/pt/201-a-whale-above-a-town-in-the-clouds.md) · Compare o tamanho dela com o dos telhados na animação e no mangá.
+2. [Leia o prompt da barraca de lámen](usecases/pt/046-a-cat-serves-ramen-in-the-rain.md) · Acompanhe o gesto do gato ao servir, do texto ao vídeo.
+3. [Compare os traços em duas resoluções](usecases/pt/273-rough-lines-at-two-resolutions.md) · Observe os contornos do cabelo e das orelhas em uma versão renderizada em 1080p e em um rascunho de 480p ampliado com o Topaz.
+
+[Consultar o índice de fontes](data/use-cases.md) · [Baixar o CSV](data/use-cases.csv)
+
+<a id="menu"></a>
+## 📑 Menu
+
+- [🛠️ Processos e referências](#category-workflow) (32)
+- [📦 Publicidade e histórias de produto](#category-ads) (13)
+- [🎬 Personagens e narrativa](#category-story) (46)
+- [⚔️ Ação e interação física](#category-action) (52)
+- [🎮 Conceitos de jogos e veículos](#category-game) (4)
+- [🎨 Animação e personagens estilizados](#category-animation) (88)
+- [🌍 Mundos e criaturas](#category-world) (36)
+- [🔬 Comparações e avaliação](#category-evaluation) (35)
+- [Repositórios relacionados](#related-repositories)
+- [Início rápido](#quick-start)
+- [Agradecimentos](#acknowledge)
 
 <a id="category-workflow"></a>
+
 ## 🛠️ Processos e referências
 
-<a id="case-1"></a>
-### Caso 1: [Referências de personagens e ambientes de ficção científica](https://x.com/_lexers/status/2111014728160235719) (por [@_lexers](https://x.com/_lexers))
-
-**Examine fichas separadas de personagem e ambiente ao lado de um briefing extenso de vídeo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/video-c7f71e602146.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D11/poster-c7f71e602146.jpg" alt="Referências de personagens e ambientes de ficção científica" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-2"></a>
-### Caso 2: [Do storyboard de um agente a uma sequência anime](https://x.com/z933TfmXkaISSVc/status/2111002792102158714) (por [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc))
-
-**Siga o processo de roteiro, storyboard e Prompt como padrão de planejamento de animação curta.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/video-a0d7f303f6cf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D15/poster-a0d7f303f6cf.jpg" alt="Do storyboard de um agente a uma sequência anime" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-3"></a>
-### Caso 3: [Fichas de referência para uma cena fantástica monumental](https://x.com/dylannknox/status/2110984061569421429) (por [@dylannknox](https://x.com/dylannknox))
-
-**Examine a relação entre personagem, ambiente e um briefing longo de cena.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/video-225fcfcd6ec2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D19/poster-225fcfcd6ec2.jpg" alt="Fichas de referência para uma cena fantástica monumental" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-4"></a>
-### Caso 4: [Um chat móvel acompanha uma tarefa de vídeo](https://x.com/agi_aibusi/status/2110941943006118201) (por [@agi_aibusi](https://x.com/agi_aibusi))
-
-**Explore um processo de chat móvel para criar e acompanhar tarefas de vídeo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/video-fbf3abad9feb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D28/poster-fbf3abad9feb.jpg" alt="Um chat móvel acompanha uma tarefa de vídeo" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-88"></a>
-### Caso 88: [De um storyboard animado no Remotion a uma sequência de skate](https://x.com/Naonekozamurai/status/2111645944651633120) (por [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**Compare um storyboard animado no Remotion com a sequência de skate gerada para estudar como orientar a câmera e o movimento.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/video-1aa8c4dd2bf1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111645944651633120/poster-1aa8c4dd2bf1.jpg" alt="De um storyboard animado no Remotion a uma sequência de skate" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-1"></a><a href="usecases/pt/001-a-masked-fight-above-its-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fad3d2bba1f8fbab0b37.gif" alt="Um lutador mascarado sobre os quadrinhos do mangá" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132317680632009024"><div><b>Um lutador mascarado sobre os quadrinhos do mangá</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/pt/001-a-masked-fight-above-its-manga-panels.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-2"></a><a href="usecases/pt/002-two-spiral-films-and-a-storyboard.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0b91da6ae5b8e565a120.gif" alt="Dois curtas com espirais e um storyboard" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132209683473784872"><div><b>Dois curtas com espirais e um storyboard</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/pt/002-two-spiral-films-and-a-storyboard.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-3"></a><a href="usecases/pt/003-a-dancer-fights-her-reflection.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6a3c2148b1591922164d.gif" alt="Uma dançarina luta contra o próprio reflexo" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132277503318462803"><div><b>Uma dançarina luta contra o próprio reflexo</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/pt/003-a-dancer-fights-her-reflection.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-4"></a><a href="usecases/pt/004-following-a-red-cape-across-a-field.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d29d0f3fbcdae386e634.gif" alt="Uma capa vermelha atravessa o campo" width="100%"></a><br><a href="https://x.com/akuai33/status/2132287774858555826"><div><b>Uma capa vermelha atravessa o campo</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/pt/004-following-a-red-cape-across-a-field.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-5"></a><a href="usecases/pt/005-a-store-window-shatters-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2838b6b3c6359af87e96.gif" alt="Uma vitrine se estilhaça na chuva" width="100%"></a><br><a href="https://x.com/neviannn/status/2132558285769150746"><div><b>Uma vitrine se estilhaça na chuva</b></div></a><a href="https://x.com/neviannn"><div><sub>@neviannn</sub></div></a><a href="usecases/pt/005-a-store-window-shatters-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-6"></a><a href="usecases/pt/006-water-magic-meets-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c1b58dde8b6bcbcb04c.gif" alt="Duelo entre a magia da água e a luz" width="100%"></a><br><a href="https://x.com/axultan/status/2132538020817711615"><div><b>Duelo entre a magia da água e a luz</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/pt/006-water-magic-meets-light.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-7"></a><a href="usecases/pt/007-three-cues-for-animating-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4bfdd3136c24110a4d8.gif" alt="Três orientações para animar um mangá" width="100%"></a><br><a href="https://x.com/sulfursz/status/2132538983020409120"><div><b>Três orientações para animar um mangá</b></div></a><a href="https://x.com/sulfursz"><div><sub>@sulfursz</sub></div></a><a href="usecases/pt/007-three-cues-for-animating-manga.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-8"></a><a href="usecases/pt/008-aerial-action-planned-with-gemini.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba1a7b9ec0c00427d6e7.gif" alt="Ação aérea planejada com o Gemini" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132279412309848560"><div><b>Ação aérea planejada com o Gemini</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/pt/008-aerial-action-planned-with-gemini.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-9"></a><a href="usecases/pt/009-optical-camouflage-from-text.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3b707d78b18f216fa9b1.gif" alt="Camuflagem óptica a partir de texto" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132265824295756112"><div><b>Camuflagem óptica a partir de texto</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/pt/009-optical-camouflage-from-text.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-10"></a><a href="usecases/pt/010-a-tree-through-the-seasons.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fb7a107d083f9bfd4bc1.gif" alt="Uma árvore ao longo das estações" width="100%"></a><br><a href="https://x.com/TapNow_AI/status/2132502138848780772"><div><b>Uma árvore ao longo das estações</b></div></a><a href="https://x.com/TapNow_AI"><div><sub>@TapNow_AI</sub></div></a><a href="usecases/pt/010-a-tree-through-the-seasons.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-11"></a><a href="usecases/pt/011-a-dancer-in-yellow-crosses-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2398aae7f934ad9039ab.gif" alt="Uma dançarina de amarelo atravessa a neve" width="100%"></a><br><a href="https://x.com/IntLab0000/status/2132512632410431659"><div><b>Uma dançarina de amarelo atravessa a neve</b></div></a><a href="https://x.com/IntLab0000"><div><sub>@IntLab0000</sub></div></a><a href="usecases/pt/011-a-dancer-in-yellow-crosses-the-snow.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-12"></a><a href="usecases/pt/012-a-forest-encounter-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/be40fd38f19e3cbe8dac.gif" alt="Um encontro na floresta a partir de uma imagem" width="100%"></a><br><a href="https://x.com/anglina0514/status/2132398739734356076"><div><b>Um encontro na floresta a partir de uma imagem</b></div></a><a href="https://x.com/anglina0514"><div><sub>@anglina0514</sub></div></a><a href="usecases/pt/012-a-forest-encounter-from-one-picture.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-13"></a><a href="usecases/pt/013-choosing-a-draft-in-magnific.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ddb552e174f43da4265.gif" alt="Como escolher um rascunho no Magnific" width="100%"></a><br><a href="https://x.com/magnific/status/2132491816297705787"><div><b>Como escolher um rascunho no Magnific</b></div></a><a href="https://x.com/magnific"><div><sub>@magnific</sub></div></a><a href="usecases/pt/013-choosing-a-draft-in-magnific.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-14"></a><a href="usecases/pt/014-a-forest-chase-with-niji.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c814f4ed172ef72c126b.gif" alt="Perseguição na floresta com o Niji" width="100%"></a><br><a href="https://x.com/roco_kn_roco/status/2132427881653408047"><div><b>Perseguição na floresta com o Niji</b></div></a><a href="https://x.com/roco_kn_roco"><div><sub>@roco_kn_roco</sub></div></a><a href="usecases/pt/014-a-forest-chase-with-niji.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-15"></a><a href="usecases/pt/015-a-rusted-robot-from-one-picture.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4e1883393d003c621385.gif" alt="Um robô enferrujado a partir de uma imagem" width="100%"></a><br><a href="https://x.com/0xOrionVega/status/2132512990993797475"><div><b>Um robô enferrujado a partir de uma imagem</b></div></a><a href="https://x.com/0xOrionVega"><div><sub>@0xOrionVega</sub></div></a><a href="usecases/pt/015-a-rusted-robot-from-one-picture.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-16"></a><a href="usecases/pt/016-fitting-a-longer-script-into-thirty-seconds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8d4658b3291e52430ce8.gif" alt="Como encaixar um roteiro longo em trinta segundos" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132474192562094302"><div><b>Como encaixar um roteiro longo em trinta segundos</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/pt/016-fitting-a-longer-script-into-thirty-seconds.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-17"></a><a href="usecases/pt/017-joining-two-takes-from-one-image.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d5b0072ca599dc335bd5.gif" alt="Duas tomadas unidas a partir da mesma imagem" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132492359388811564"><div><b>Duas tomadas unidas a partir da mesma imagem</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/pt/017-joining-two-takes-from-one-image.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-18"></a><a href="usecases/pt/018-a-line-up-becomes-a-concert.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5e1b42be310edbd36718.gif" alt="Da imagem do grupo ao show" width="100%"></a><br><a href="https://x.com/ai_nove/status/2132534393541697935"><div><b>Da imagem do grupo ao show</b></div></a><a href="https://x.com/ai_nove"><div><sub>@ai_nove</sub></div></a><a href="usecases/pt/018-a-line-up-becomes-a-concert.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-19"></a><a href="usecases/pt/019-nineteen-cuts-in-a-rainy-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/904b8b697e93c026584a.gif" alt="Dezenove cortes em um beco na chuva" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132407828711198944"><div><b>Dezenove cortes em um beco na chuva</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/pt/019-nineteen-cuts-in-a-rainy-alley.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-20"></a><a href="usecases/pt/020-from-a-vertical-manga-page-to-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/afb6b4f18534dcb3a44b.gif" alt="De uma página vertical de mangá a um duelo" width="100%"></a><br><a href="https://x.com/liambraus/status/2132549749832376572"><div><b>De uma página vertical de mangá a um duelo</b></div></a><a href="https://x.com/liambraus"><div><sub>@liambraus</sub></div></a><a href="usecases/pt/020-from-a-vertical-manga-page-to-a-duel.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-21"></a><a href="usecases/pt/021-two-stories-share-one-screen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc4a4bbbbb7e5b4cbfe7.gif" alt="Duas histórias dividem a tela" width="100%"></a><br><a href="https://x.com/ICO_AIvideo/status/2132500078338416964"><div><b>Duas histórias dividem a tela</b></div></a><a href="https://x.com/ICO_AIvideo"><div><sub>@ICO_AIvideo</sub></div></a><a href="usecases/pt/021-two-stories-share-one-screen.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-22"></a><a href="usecases/pt/022-five-camera-studies-from-one-post.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6ff11476d2abe7bfe362.gif" alt="Cinco estudos de câmera em uma publicação" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132495663686623509"><div><b>Cinco estudos de câmera em uma publicação</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/pt/022-five-camera-studies-from-one-post.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-23"></a><a href="usecases/pt/023-a-cast-between-two-keyframes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f6c17b7f8e13c82d601e.gif" alt="Um elenco entre dois quadros-chave" width="100%"></a><br><a href="https://x.com/ai_animer/status/2132337785923346558"><div><b>Um elenco entre dois quadros-chave</b></div></a><a href="https://x.com/ai_animer"><div><sub>@ai_animer</sub></div></a><a href="usecases/pt/023-a-cast-between-two-keyframes.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-24"></a><a href="usecases/pt/024-a-dark-portal-opens-above-the-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2ff96b79d48e2b95a8fe.gif" alt="Um portal escuro se abre sobre o gelo" width="100%"></a><br><a href="https://x.com/Feeblemindx/status/2132604783869751787"><div><b>Um portal escuro se abre sobre o gelo</b></div></a><a href="https://x.com/Feeblemindx"><div><sub>@Feeblemindx</sub></div></a><a href="usecases/pt/024-a-dark-portal-opens-above-the-ice.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-25"></a><a href="usecases/pt/025-high-speed-with-a-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/db3a1aadb1f9e3da5b1b.gif" alt="Alta velocidade com trilha sonora" width="100%"></a><br><a href="https://x.com/yzr_koba/status/2132611600582611400"><div><b>Alta velocidade com trilha sonora</b></div></a><a href="https://x.com/yzr_koba"><div><sub>@yzr_koba</sub></div></a><a href="usecases/pt/025-high-speed-with-a-score.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-26"></a><a href="usecases/pt/026-a-phone-diary-in-twenty-eight-cuts.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/08c2146137b0ee79d525.gif" alt="Um diário no celular em vinte e oito cortes" width="100%"></a><br><a href="https://x.com/kraqvoid/status/2132370002468544934"><div><b>Um diário no celular em vinte e oito cortes</b></div></a><a href="https://x.com/kraqvoid"><div><sub>@kraqvoid</sub></div></a><a href="usecases/pt/026-a-phone-diary-in-twenty-eight-cuts.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-27"></a><a href="usecases/pt/027-retiming-a-fight-by-dropping-frames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0a4126e88eb5f5cf5350.gif" alt="Como ajustar o ritmo da luta removendo quadros" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2132604046116630758"><div><b>Como ajustar o ritmo da luta removendo quadros</b></div></a><a href="https://x.com/MiraMusic_AI"><div><sub>@MiraMusic_AI</sub></div></a><a href="usecases/pt/027-retiming-a-fight-by-dropping-frames.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-28"></a><a href="usecases/pt/028-a-mech-dives-from-towers-into-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8519802d1f4c9e6ade7a.gif" alt="Um mecha mergulha das torres no mar" width="100%"></a><br><a href="https://x.com/poruru_ai/status/2132518498081657014"><div><b>Um mecha mergulha das torres no mar</b></div></a><a href="https://x.com/poruru_ai"><div><sub>@poruru_ai</sub></div></a><a href="usecases/pt/028-a-mech-dives-from-towers-into-the-sea.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-29"></a><a href="usecases/pt/029-adding-sound-with-seed-audio.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2805d25cab2b79dffb31.gif" alt="Como adicionar som com o Seed Audio" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132447785152917518"><div><b>Como adicionar som com o Seed Audio</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/pt/029-adding-sound-with-seed-audio.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-30"></a><a href="usecases/pt/030-music-for-a-noh-stage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a36a286143a442f8096.gif" alt="Música para um palco de teatro Noh" width="100%"></a><br><a href="https://x.com/liliacyber/status/2132587603056804345"><div><b>Música para um palco de teatro Noh</b></div></a><a href="https://x.com/liliacyber"><div><sub>@liliacyber</sub></div></a><a href="usecases/pt/030-music-for-a-noh-stage.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-31"></a><a href="usecases/pt/031-a-profile-picture-enters-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/14351c98c2e56e179316.gif" alt="Uma foto de perfil entra na perseguição" width="100%"></a><br><a href="https://x.com/starmexxx/status/2132573230858719489"><div><b>Uma foto de perfil entra na perseguição</b></div></a><a href="https://x.com/starmexxx"><div><sub>@starmexxx</sub></div></a><a href="usecases/pt/031-a-profile-picture-enters-a-chase.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-32"></a><a href="usecases/pt/032-an-underwater-twist-from-one-korean-instruction.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0ed197b4c82f319ed56.gif" alt="Reviravolta subaquática com uma instrução em coreano" width="100%"></a><br><a href="https://x.com/hmmmmmm1458/status/2132552222168990097"><div><b>Reviravolta subaquática com uma instrução em coreano</b></div></a><a href="https://x.com/hmmmmmm1458"><div><sub>@hmmmmmm1458</sub></div></a><a href="usecases/pt/032-an-underwater-twist-from-one-korean-instruction.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-ads"></a>
+
 ## 📦 Publicidade e histórias de produto
 
-<a id="case-5"></a>
-### Caso 5: [Comercial de um SUV Kia numa estrada florestal](https://x.com/Diplomeme/status/2110947179057811727) (por [@Diplomeme](https://x.com/Diplomeme))
-
-**Use o briefing de quinze planos para planejar continuidade veicular num anúncio de trinta segundos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/video-cf1e54b34518.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D26/poster-cf1e54b34518.jpg" alt="Comercial de um SUV Kia numa estrada florestal" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/Diplomeme/status/2110947179057811727)
-
-```
-High-octane, hyper-realistic automotive commercial for the Kia Seltos, shot with the visual intensity of a Christopher Nolan-style cinematic production using actual 70mm IMAX cameras. Fast-paced multi-shot editing with quick, cinematic cuts timed at exactly one shot every 2 seconds across a complete 30-second timeline. The champagne-gold Kia Seltos, matching the exact vehicle design in the provided reference images, charges through a dense forest road surrounded by towering trees and dappled sunlight. High-contrast Nolan-esque color grading with deep shadows, cold teals, warm champagne-gold reflections, and bright highlights. Sunlight pierces through the forest canopy, reflecting across the sculpted bodywork, signature vertical LED daytime running lights, black front grille, muscular wheel arches, and distinctive rear light bar. Rapid sequence of intense cuts:•Shot 1 (0-2s): Ground-level cinematic establishing shot of an empty winding forest road, towering trees casting deep shadows as sunlight breaks through the canopy. The distant engine note of the approaching Kia Seltos builds tension.•Shot 2 (2-4s): Low eye-level tracking shot of the champagne-gold Kia Seltos emerging between the trees, accelerating along the forest road and revealing its bold front grille, distinctive vertical LED lighting signature, and commanding SUV stance.•Shot 3 (4-6s): Tight, detailed close-up of the front fascia, Kia emblem, illuminated LED daytime running lights, glossy black grille elements, and champagne-gold paint reflecting the passing forest.•Shot 4 (6-8s): Dramatic low-angle tracking shot moving alongside the front wheel as the alloy spokes spin rapidly, tires maintain realistic contact with the asphalt, and the SUV’s sculpted bodywork catches streaks of sunlight.•Shot 5 (8-10s): Fast lateral tracking shot revealing the complete side profile, muscular wheel arches, black lower-body cladding, door contours, windows, roofline, and metallic champagne-gold finish as the Kia Seltos sweeps through the forest.•Shot 6 (10-12s): Low-angle handheld-style camera whip-pan from the road surface to the SUV’s front three-quarter profile as it exits a sweeping bend, with realistic suspension movement, controlled body roll, and natural background motion blur.•Shot 7 (12-14s): Extreme close-up of sunlight traveling across the sculpted hood, Kia emblem, sharp body creases, and vertical LED lights, emphasizing precise automotive design and premium paint reflections.•Shot 8 (14-16s): Rear three-quarter tracking shot following the Kia Seltos through the forest, showcasing the distinctive rear light bar, angular vertical taillights, rear spoiler, sculpted tailgate, and authentic model badging.•Shot 9 (16-18s): Dynamic wheel-height tracking shot as the SUV drives across alternating patches of sunlight and shadow, capturing realistic tire rotation, subtle road texture, reflections along the lower doors, and the movement of the suspension over natural road undulations.•Shot 10 (18-20s): High-angle wide shot of the Kia Seltos commanding a sweeping forest road, surrounded by towering trees and atmospheric shafts of sunlight, with the winding asphalt leading the eye toward the moving SUV.•Shot 11 (20-22s): Fast front-facing tracking shot of the Kia Seltos approaching the camera along a straight section of forest road, its LED lights illuminated and grille dominating the frame as the camera smoothly retreats ahead of the vehicle.•Shot 12 (22-24s): Rapid cinematic transition into a close rear tracking angle as the SUV accelerates away through the trees, the rear lighting signature glowing against the darker forest and the road markings sweeping beneath the frame.•Shot 13 (24-26s): Dramatic low-angle front three-quarter hero shot as the Kia Seltos exits the forest bend and enters a naturally illuminated clearing, revealing its full stance, champagne-gold bodywork, alloy wheels, and signature front lighting.•Shot 14 (26-28s): Controlled cinematic orbit around the stationary Kia Seltos at a scenic forest-road pull-off, transitioning from the front three-quarter view toward the side and rear profile while the surrounding trees and golden sunlight create a premium automotive campaign atmosphere.•Shot 15 (28-30s): Hard cut to black with a final sweep of light revealing the KIA emblem followed by the SELTOS model name and the campaign tagline: “OWN EVERY TURN.” End with a powerful, clean, premium automotive advertising finish.Raw automotive documentary-style camera textures, organic lens flares, lifelike vehicle physics, authentic wheel rotation and tire contact, realistic suspension movement, natural road reflections, physically accurate metallic paint reflections, cinematic motion blur, subtle engine vibration, and an immersive forest-road atmosphere. Preserve the exact Kia Seltos identity, champagne-gold exterior color, front grille design, LED lighting signatures, alloy wheels, body proportions, side profile, and rear design from the provided reference images throughout every shot. Maintain consistent vehicle geometry, wheel design, lighting signatures, paint color, and branding across all 15 shots. No vehicle redesign, no morphing, no inconsistent body panels, no incorrect logos, no artificial CGI appearance, no impossible driving maneuvers, no exaggerated visual effects, and no abrupt changes in road geography. Ultra-detailed, 4K resolution, premium global automotive advertising quality.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-6"></a>
-### Caso 6: [Montagem UGC de cosméticos com várias pessoas](https://x.com/ErnestoSOFTWARE/status/2110917624167108665) (por [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE))
-
-**Explore formatos de vídeo UGC de produto com várias pessoas.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/video-4ca47c0af310.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D37/poster-4ca47c0af310.jpg" alt="Montagem UGC de cosméticos com várias pessoas" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-7"></a>
-### Caso 7: [Um pequeno dragão carameliza uma sobremesa](https://x.com/magnific/status/2111200639707668507) (por [@magnific](https://x.com/magnific))
-
-**Estude narrativa de produto guiada por personagem e uma ação culinária concreta.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/video-6f401168b0fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D76/poster-6f401168b0fb.jpg" alt="Um pequeno dragão carameliza uma sobremesa" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-8"></a>
-### Caso 8: [Uma embalagem de suco de laranja vira anúncio](https://x.com/leilamakes/status/2111108005567582329) (por [@leilamakes](https://x.com/leilamakes))
-
-**Estude visibilidade da embalagem, imagens de frutas e transições em torno de um produto.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/video-af7aa6745461.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D85/poster-af7aa6745461.jpg" alt="Uma embalagem de suco de laranja vira anúncio" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-85"></a>
-### Caso 85: [Uma selfie no brunch com interrupções cronometradas](https://x.com/minchoi/status/2111471573395755295) (por [@minchoi](https://x.com/minchoi))
-
-**Monte uma cena casual de brunch com a chegada dos pratos, um celular que desliza e uma irmã que rouba uma mordida.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/video-04a5ea378b49.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111471573395755295/poster-04a5ea378b49.jpg" alt="Uma selfie no brunch com interrupções cronometradas" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/minchoi/status/2111471573395755295)
-
-```
-Raw vertical 9:16 video recorded on a phone's front camera (not on screen), one continuous 30-second take with no cuts. It looks like an ordinary unedited phone clip, not a film: slightly soft image, a little digital noise and compression, deep focus with the café behind her as sharp as her face, auto-exposure brightening and dimming as people pass the sunny window behind her, no colour grading. The phone sits close and a little low, looking slightly up at her; around 9 s a waiter's arm bumps the table, the phone slides and tilts, and she catches it and props it back up. Sadie, a young woman in her early 20s with long honey-blonde waves, light natural makeup, small gold hoop earrings and a cropped cream knit top, sits at a small marble table by a big sunny window in a busy brunch café. Her sister sits across from her, out of frame except for her arm and a hand with a silver ring. Behind Sadie: other tables of people talking, a counter with a glass pastry case, plants, staff moving about, chalkboards too far away to read. Around 9 s a waiter sets down two plates, a lemon ricotta pancakes and a plate of eggs on toast, plus two iced coffees in plain glasses. Around 15 s she turns the pancake plate toward the camera; around 20 s she cuts a bite, eats it and closes her eyes; around 26 s her sister's hand reaches in with a fork and steals a piece of pancake, and Sadie swats at it, laughing. [Sadie: casual young woman's voice, warm and a bit giggly, recorded on the phone's built-in mic from half a metre away]: "Okay, I promised I'd show you what we get. ... We get the same thing every single time. ... Oh, here it is! Thank you! ... Look at this. Lemon ricotta pancakes. ... Mmm. Okay. Yeah. Still the best. ... Hey! Get your own!" [Her sister, off camera: a young woman's voice, dry and amused]: "That's the tax." [Sadie, laughing]: "She does this every time." Audio as captured by the phone mic in a busy café, not studio clean: her voice close but with the room around it, the hiss and grind of an espresso machine, cups and cutlery clinking, overlapping chatter and laughter from other tables, a door bell jingling, a chair scraping, faint music in the background. No subtitles, no captions, no on-screen text.
-```
-
-<sub>2026-10-17</sub>
-
----
-
-<a id="case-92"></a>
-### Caso 92: [Ciclismo num percurso molhado](https://x.com/roco_kn_roco/status/2111422006726201675) (por [@roco_kn_roco](https://x.com/roco_kn_roco))
-
-**Monte uma sequência esportiva mantendo a continuidade do ciclista, da bicicleta e do cenário de pista molhada.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/video-8326fcf8f538.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111422006726201675/poster-8326fcf8f538.jpg" alt="Ciclismo num percurso molhado" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-33"></a><a href="usecases/pt/033-type-in-motion-for-shoes-boats-and-cars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81bc25c311670e0ae26f.gif" alt="Tipografia em movimento com sapatos, barcos e carros" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2132205597953233129"><div><b>Tipografia em movimento com sapatos, barcos e carros</b></div></a><a href="https://x.com/jerrod_lew"><div><sub>@jerrod_lew</sub></div></a><a href="usecases/pt/033-type-in-motion-for-shoes-boats-and-cars.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-34"></a><a href="usecases/pt/034-lettering-in-a-vertical-comic.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10485018d75d8080edba.gif" alt="Letras em uma história em quadrinhos vertical" width="100%"></a><br><a href="https://x.com/glitter_11924/status/2132409825774739785"><div><b>Letras em uma história em quadrinhos vertical</b></div></a><a href="https://x.com/glitter_11924"><div><sub>@glitter_11924</sub></div></a><a href="usecases/pt/034-lettering-in-a-vertical-comic.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-35"></a><a href="usecases/pt/035-from-tomatoes-to-a-plate-of-pasta.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/986760da35f57442287f.gif" alt="Dos tomates ao prato de massa" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132150511684182388"><div><b>Dos tomates ao prato de massa</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/pt/035-from-tomatoes-to-a-plate-of-pasta.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-36"></a><a href="usecases/pt/036-three-sword-fighters-and-their-title-cards.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d0480cbb91801b9e5a4e.gif" alt="Três espadachins e seus cartões de apresentação" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132486054884122638"><div><b>Três espadachins e seus cartões de apresentação</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/pt/036-three-sword-fighters-and-their-title-cards.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-37"></a><a href="usecases/pt/037-a-vertical-running-diary-on-the-waterfront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b43ca7ab2356a6ed7379.gif" alt="Diário vertical de corrida na orla" width="100%"></a><br><a href="https://x.com/simonecanciello/status/2132498928985850023"><div><b>Diário vertical de corrida na orla</b></div></a><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="usecases/pt/037-a-vertical-running-diary-on-the-waterfront.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-38"></a><a href="usecases/pt/038-a-painted-world-inside-a-drink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88ae45157e1d94b86fe7.gif" alt="Um mundo pintado dentro de uma bebida" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132501702020595965"><div><b>Um mundo pintado dentro de uma bebida</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/pt/038-a-painted-world-inside-a-drink.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-39"></a><a href="usecases/pt/039-a-clay-ghost-purifier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa9c4ac1e42fdee25633.gif" alt="Um purificador de fantasmas de massinha" width="100%"></a><br><a href="https://x.com/nbykos/status/2132384024283005093"><div><b>Um purificador de fantasmas de massinha</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/pt/039-a-clay-ghost-purifier.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-40"></a><a href="usecases/pt/040-two-city-scenes-with-contrasting-transitions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/de76b7724fe45357f937.gif" alt="Duas cenas urbanas com transições diferentes" width="100%"></a><br><a href="https://x.com/eva_morgan_ai/status/2132507222060229073"><div><b>Duas cenas urbanas com transições diferentes</b></div></a><a href="https://x.com/eva_morgan_ai"><div><sub>@eva_morgan_ai</sub></div></a><a href="usecases/pt/040-two-city-scenes-with-contrasting-transitions.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-41"></a><a href="usecases/pt/041-a-bottle-catches-the-fading-sun.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/801477c5fd15ccc8538c.gif" alt="Uma garrafa reflete os últimos raios de sol" width="100%"></a><br><a href="https://x.com/akuai33/status/2132503621220872685"><div><b>Uma garrafa reflete os últimos raios de sol</b></div></a><a href="https://x.com/akuai33"><div><sub>@akuai33</sub></div></a><a href="usecases/pt/041-a-bottle-catches-the-fading-sun.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-42"></a><a href="usecases/pt/042-sculpted-letters-in-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65a1937fb67151e77520.gif" alt="Letras esculpidas em cores" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132254758824206417"><div><b>Letras esculpidas em cores</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/pt/042-sculpted-letters-in-colour.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-43"></a><a href="usecases/pt/043-a-drink-on-a-seaside-run.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b469701d4ab979d4058a.gif" alt="Uma bebida na corrida à beira-mar" width="100%"></a><br><a href="https://x.com/forcemis/status/2132561898466058465"><div><b>Uma bebida na corrida à beira-mar</b></div></a><a href="https://x.com/forcemis"><div><sub>@forcemis</sub></div></a><a href="usecases/pt/043-a-drink-on-a-seaside-run.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-44"></a><a href="usecases/pt/044-three-robot-arms-make-a-latte.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80cbdf45509dab3c0389.gif" alt="Três braços robóticos preparam um latte" width="100%"></a><br><a href="https://x.com/mariwyul/status/2132560036224205291"><div><b>Três braços robóticos preparam um latte</b></div></a><a href="https://x.com/mariwyul"><div><sub>@mariwyul</sub></div></a><a href="usecases/pt/044-three-robot-arms-make-a-latte.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-45"></a><a href="usecases/pt/045-mechanical-type-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/62312024e862a9e88d24.gif" alt="Letras mecânicas saem da página" width="100%"></a><br><a href="https://x.com/hiromi_sound/status/2132445080174907503"><div><b>Letras mecânicas saem da página</b></div></a><a href="https://x.com/hiromi_sound"><div><sub>@hiromi_sound</sub></div></a><a href="usecases/pt/045-mechanical-type-leaves-the-page.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-story"></a>
+
 ## 🎬 Personagens e narrativa
 
-<a id="case-9"></a>
-### Caso 9: [Uma garota de fones num quarto em tons pastel](https://x.com/iam_mian7/status/2110826299417854081) (por [@iam_mian7](https://x.com/iam_mian7))
-
-**Observe a aparência da personagem entre primeiros planos, movimentos de corpo inteiro e cenário constante.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/video-3305b566e9a1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D03/poster-3305b566e9a1.jpg" alt="Uma garota de fones num quarto em tons pastel" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-10"></a>
-### Caso 10: [Um homem se aproxima de uma colunata clássica](https://x.com/lexx_aura/status/2111017349755043959) (por [@lexx_aura](https://x.com/lexx_aura))
-
-**Observe movimentos contidos e continuidade arquitetônica na sequência visível.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/video-e4099969039c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D09/poster-e4099969039c.jpg" alt="Um homem se aproxima de uma colunata clássica" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-11"></a>
-### Caso 11: [Primeiro plano emotivo de uma mulher de cabelo molhado](https://x.com/sophiaparkerr_/status/2110777323423400161) (por [@sophiaparkerr_](https://x.com/sophiaparkerr_))
-
-**Estude mudanças sutis no rosto e enquadramento numa interpretação centrada em diálogo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/video-bd91c5962388.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D14/poster-bd91c5962388.jpg" alt="Primeiro plano emotivo de uma mulher de cabelo molhado" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-12"></a>
-### Caso 12: [Mãe e filha compartilham um momento no cinema](https://x.com/liluocheng13/status/2110981671243874346) (por [@liluocheng13](https://x.com/liluocheng13))
-
-**Estude como uma cena emotiva curta se apoia numa história pessoal específica.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/video-59193966fd28.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D21/poster-59193966fd28.jpg" alt="Mãe e filha compartilham um momento no cinema" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-13"></a>
-### Caso 13: [Dois apresentadores conduzem um noticiário japonês](https://x.com/seisei_ai_1st/status/2110975778183942532) (por [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**Use o exemplo para planejar uma avaliação de diálogo, encenação em dupla e gráficos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/video-6d7a8b12e568.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D23/poster-6d7a8b12e568.jpg" alt="Dois apresentadores conduzem um noticiário japonês" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-14"></a>
-### Caso 14: [Um kart minúsculo atravessa um saguão de escritório](https://x.com/PromptSin/status/2110943847706775742) (por [@PromptSin](https://x.com/PromptSin))
-
-**Estude contraste cômico de escala colocando um veículo inesperado num espaço cotidiano.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/video-df7aadba33d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D27/poster-df7aadba33d7.jpg" alt="Um kart minúsculo atravessa um saguão de escritório" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-15"></a>
-### Caso 15: [Um passeio de verão pelo olhar do namorado](https://x.com/agi_aibusi/status/2110924173619138656) (por [@agi_aibusi](https://x.com/agi_aibusi))
-
-**Copie o briefing detalhado para planejar trinta segundos de gestos cotidianos compartilhados.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/video-8bef5187ff5c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D34/poster-8bef5187ff5c.jpg" alt="Um passeio de verão pelo olhar do namorado" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/agi_aibusi/status/2110924176890757483)
-
-```
-Create a 30-second video in 1920×1080, with the realism of an ordinary recording a boyfriend made of his girlfriend during a summer walk in Japan.
-
-The small story:
-They have no particular destination. She has just opened a can of fruit juice, and he starts recording without announcing it. Over the next half-minute, she gradually notices the camera, gets a little embarrassed, and begins including him in the moment. Their familiarity should come through in how she waits for him, looks at him, and closes the distance between them.
-
-The woman:
-A beautiful Japanese woman around 24 years old, with an approachable, individual face rather than a polished model appearance. Dark brown eyes, natural skin texture, light everyday makeup, and straight black hair loosely gathered in a low ponytail. A few short strands around her temples have escaped in the summer humidity.
-
-She wears a faded navy cotton T-shirt, loose ivory trousers, comfortable gray sneakers, and a small rust-colored crossbody bag. A plain elastic hair tie is around one wrist. Keep her facial features, hair, outfit, bag, and proportions consistent in every shot.
-
-Her expressions are understated and responsive. Sometimes she looks distracted or squints in the light. Her smile develops because of something between them, rather than appearing on cue.
-
-The place:
-A residential neighborhood in a regional Japanese city, near a narrow canal. Late afternoon in midsummer, with warm sunlight still reaching the upper parts of the houses.
-
-Use ordinary local details: patched asphalt, short concrete bridges over the canal, metal railings warm from the sun, compact houses with tiled roofs, frosted entrance windows, outdoor air-conditioning units, bicycles tucked beside gates, and plants growing in mismatched pots. Utility wires cross the sky. A striped fabric awning hangs outside a closed shop farther down the street.
-
-Avoid famous landmarks and postcard compositions. The location should feel like somewhere the couple already knows.
-
-How the camera behaves:
-The boyfriend holds a small consumer camera at his own eye or chest level. Most of the time he is beside her or only a step behind. The viewpoint should feel like her companion's attention, with no third-person shots of the couple.
-
-Let framing respond to their interaction. When she suddenly looks at him, he may take a fraction of a second to correct the composition. When he laughs, the camera moves slightly. When they walk, his footsteps create a gentle, uneven rhythm.
-
-Use ordinary consumer-camera rendering: restrained detail, modest dynamic range, occasional clipped highlights, a little shadow noise, and slight focus hesitation when she moves closer. Preserve natural skin color.
-
-Keep the camera's attention on her face, gestures, and shared surroundings. Avoid fashion poses, body-scanning shots, elaborate camera moves, slow motion, or a glossy advertising finish.
-
-Suggested edit — six short memories from the same walk:
-
-0:00–0:05
-She stands beside a low canal railing with a small, unbranded can of mandarin orange juice. The recording begins just as she finishes lifting the pull tab. She takes a sip, lowers the can, and notices that he is filming.
-
-She looks directly at him with a briefly puzzled expression, then gives a small, amused smile, as though silently asking, “Really, you're filming this?”
-
-Begin with a slightly loose frame that includes her hands and the canal, then let the boyfriend adjust it toward her face.
-
-0:05–0:10
-A cut to the two of them walking side by side along the narrow lane. She carries the can naturally in one hand.
-
-She gets half a step ahead, realizes he has slowed down while filming, and turns back. Instead of posing, she waits with a mildly impatient but affectionate look. Once he catches up, she resumes walking beside him.
-
-Her gaze should meet the person holding the camera, not an imaginary audience.
-
-0:10–0:15
-They pause near a house entrance where a small glass wind chime hangs beneath the eaves.
-
-A breeze makes it ring. She glances upward and listens for a moment. Loose strands of hair move against her cheek; she brushes them aside with her free hand.
-
-She notices him still watching her through the camera and suppresses a smile before looking back toward the wind chime.
-
-Keep this moment quiet and unhurried.
-
-0:15–0:20
-On a short concrete bridge, she stops to look down at the canal. The camera first catches the rippling water, then tilts back toward her after she has already turned around.
-
-She leans slightly toward him to see what he is recording. Her face briefly comes too close for the camera's focus, making her laugh softly and step back.
-
-The laugh should feel like a shared interruption, with a small answering movement from the camera.
-
-0:20–0:25
-They rest beside the bridge in the shade. She is closer to the camera now, relaxed enough to stop paying attention to being filmed.
-
-She takes another small sip of juice, then holds the can toward him as an offer. Leave the can clearly visible in the foreground, separate from her face.
-
-He does not take it during the shot. She gives a tiny questioning lift of her eyebrows, then draws it back with an affectionate smile.
-
-0:25–0:30
-She steps toward him and gently touches his free forearm, inviting him to keep walking. Only a small, natural part of his arm may enter the lower edge of the frame.
-
-As they start moving together, he lowers the camera. The view drifts from her smiling face to her bag, their moving shadows, and the sunlit pavement.
-
-Let the last second settle on the overlapping shadows of two people walking close together. End with an ordinary recording stop, without a dramatic transition or title.
-
-Sound:
-Use the sound that would actually reach the camera microphone: cicadas, the juice can opening, a few footsteps, a wind chime, faint canal water, distant tires on the road, and their quiet laughter.
-
-A single softly spoken Japanese remark such as “撮ってたの？” may occur when she first notices the camera, but speech is optional. Do not add explanatory dialogue.
-
-No music, voiceover, or added dramatic sound effects.
-
-Continuity and physical detail:
-There is one juice can, carried by her throughout the sequence. Its color, size, opening, and remaining shape stay consistent. The crossbody strap stays on the same shoulder. Her ponytail remains tied.
-
-Hands should hold objects with believable contact and weight. Walking speed, foot placement, shadows, and reflections must agree with the surroundings. Keep the canal, bridge, houses, sunlight direction, and summer weather coherent between cuts.
-
-Emotional direction:
-The viewer should feel that she knows and trusts the person behind the camera. Build that feeling through small changes in distance and attention: noticing him, waiting for him, leaning in, offering a drink, and asking him to walk beside her.
-
-Let ordinary pauses remain. Her beauty is something her boyfriend happens to notice during their time together.
-
-The finished video should feel like a personal memory he would keep because of the way she looked at him that afternoon.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-16"></a>
-### Caso 16: [Compilação de veículos, soldados e primeiros planos](https://x.com/jerrod_lew/status/2110911158156931427) (por [@jerrod_lew](https://x.com/jerrod_lew))
-
-**Explore veículos, cenas de batalha e primeiros planos numa compilação.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/video-7d5e3845dc71.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D39/poster-7d5e3845dc71.jpg" alt="Compilação de veículos, soldados e primeiros planos" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-17"></a>
-### Caso 17: [King Cards combina magia e voo pela cidade](https://x.com/tphuang/status/2110902762619933119) (por [@tphuang](https://x.com/tphuang))
-
-**Estude como um filme mais longo conecta magia de palco, veículos de papel e um pássaro vermelho recorrente.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/video-cd1175d34d80.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D42/poster-cd1175d34d80.jpg" alt="King Cards combina magia e voo pela cidade" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-18"></a>
-### Caso 18: [Uma mulher rural enfrenta a tempestade com um trator](https://x.com/Bic_Revelation/status/2110847934346489947) (por [@Bic_Revelation](https://x.com/Bic_Revelation))
-
-**Estude como personagem, máquina e clima comunicam uma premissa narrativa breve.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/video-6a9f1d8d21de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D47/poster-6a9f1d8d21de.jpg" alt="Uma mulher rural enfrenta a tempestade com um trator" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-19"></a>
-### Caso 19: [Aventura retrô de dinossauros com briefings reutilizáveis](https://x.com/techhalla/status/2110806819937378773) (por [@techhalla](https://x.com/techhalla))
-
-**Estude o filme junto aos briefings do autor de ação de sete segundos e direção de oito.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/video-9890fdc58895.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D50/poster-9890fdc58895.jpg" alt="Aventura retrô de dinossauros com briefings reutilizáveis" height="280"></a>
-</p>
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-0.jpg" alt="Aventura retrô de dinossauros com briefings reutilizáveis 1" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806822957273273-1.jpg" alt="Aventura retrô de dinossauros com briefings reutilizáveis 2" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-0.jpg" alt="Aventura retrô de dinossauros com briefings reutilizáveis 3" height="280"></a>
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/source-prompts/2110806826350412052-1.jpg" alt="Aventura retrô de dinossauros com briefings reutilizáveis 4" height="280"></a>
-</p>
-
-**Prompt 1** · [Fonte do Prompt público](https://x.com/techhalla/status/2110806822957273273)
-
-```
-OMNI REFERENCE · 16:9 · 7 s · 1080p · NATIVE AUDIO
-
-A 7-second live-action action sequence with several fast hard cuts, real time speed, no slow
-motion, energetic handheld camera. Location: the secret laboratory from Image1 with aquariums and
-1980s computers, red alarm lights flashing, then a steel side door and the dark jungle outside at
-night. Hannah is the woman in Image2, exactly as on her wardrobe sheet; use that image only for
-her face, hair and costume. The attackers are punk thugs like the man in Image3: mohawks, purple
-leather, studded wristbands. There is only ONE Hannah, never duplicated. 0-2s: tight close-up of
-Hannah's face in the red flashing light as two punks grab her arms from both sides; she grits her
-teeth. 2-3.5s: hard cut, medium shot: she stamps on one punk's foot, elbows the other in the face
-and twists free, both stagger back into a rack of glass jars. 3.5-5s: hard cut: she sprints down
-the lab between the aquariums, punks chasing behind her with flashlights. 5-6s: hard cut: she
-slams through a steel side door marked only by a red bulb, out into the night. 6-7s: hard cut,
-from the jungle looking back: she runs straight toward camera into the dark ferns and trees, the
-lit doorway behind her, flashlight beams sweeping after her. Audio: alarm wailing, grunts, glass
-smashing, footsteps, the door banging, jungle insects.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-**Prompt 2** · [Fonte do Prompt público](https://x.com/techhalla/status/2110806826350412052)
-
-```
-OMNI REFERENCE · 16:9 · 8 s · 1080p · NATIVE AUDIO
-
-An 8-second live-action sequence with a few hard cuts, real time speed, no slow motion, handheld
-camera. The whole scene is at dawn: low orange sun, pale pink-grey sky, never a blue daytime sky.
-Location: the smoking ruins of the laboratory compound from Image1, small fires still burning, a
-dirt track leading out through a broken gate. The car is the battered black 1953 Cadillac
-convertible from Image2, top down, parked in the smoke. Hannah is the woman in Image3, exactly as
-on her wardrobe sheet. Use the reference images only for her face, costume and the car, never for
-backgrounds. Hannah is completely alone: no other people, no animals, no dinosaurs anywhere in the
-scene. 0-2s: Hannah walks through the smoke to the Cadillac and vaults over the closed driver's
-door into the seat, the door stays shut. 2-4s: hard cut, close on Hannah: she turns the key, the
-engine coughs and roars, she puts on a pair of sunglasses without a word. 4-6s: hard cut, low
-angle by the rear wheel: the tire spins and kicks up dirt and gravel as the car lurches forward.
-6-8s: hard cut, wide from the broken gate: the Cadillac drives away down the dirt track out of the
-ruined compound into the dawn, dust and smoke trailing behind it. Audio: crackling fire, the
-engine starting and revving, tires on gravel.
-
-+ look: 1987 B-movie film stock, practical effects, film grain. No music, only SFX.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-20"></a>
-### Caso 20: [Um entregador abre um elevador para outros mundos](https://x.com/PromptSin/status/2110790343298023798) (por [@PromptSin](https://x.com/PromptSin))
-
-**Estude a reação de um protagonista recorrente quando uma porta familiar revela ambientes diferentes.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/video-c385592b815a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D53/poster-c385592b815a.jpg" alt="Um entregador abre um elevador para outros mundos" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-21"></a>
-### Caso 21: [Um encanador tartaruga entra numa comédia subterrânea](https://x.com/Starjupi/status/2110781205415104571) (por [@Starjupi](https://x.com/Starjupi))
-
-**Use as notas do criador para separar conceito, design, roteiro, diálogo e decisões de som.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/video-80ebae3e19ee.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D58/poster-80ebae3e19ee.jpg" alt="Um encanador tartaruga entra numa comédia subterrânea" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-22"></a>
-### Caso 22: [Uma perseguição de rua termina com surpresa veicular](https://x.com/_3912657840/status/2110778910019559744) (por [@_3912657840](https://x.com/_3912657840))
-
-**Estude ritmo cômico por movimento, enquadramento e mudanças na situação da rua.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/video-32460fac82cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D59/poster-32460fac82cb.jpg" alt="Uma perseguição de rua termina com surpresa veicular" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-23"></a>
-### Caso 23: [Uma jovem heroína descobre um dragão azul](https://x.com/nrqa__/status/2110764587113222208) (por [@nrqa__](https://x.com/nrqa__))
-
-**Estude a transformação de uma premissa fantástica pessoal numa montagem com personagens recorrentes.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/video-e7d8328e9da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D63/poster-e7d8328e9da0.jpg" alt="Uma jovem heroína descobre um dragão azul" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-24"></a>
-### Caso 24: [Uma viagem de papel chega a uma cidade de flores](https://x.com/Aiwithkami/status/2111121831528980566) (por [@Aiwithkami](https://x.com/Aiwithkami))
-
-**Examine mudanças de personagem, veículo e ambiente num trecho de King Cards.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/video-e0abfdd43b76.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D66/poster-e0abfdd43b76.jpg" alt="Uma viagem de papel chega a uma cidade de flores" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-25"></a>
-### Caso 25: [Passageiros de pedra viram pessoas numa carruagem](https://x.com/AlexM12jx/status/2111165921364504890) (por [@AlexM12jx](https://x.com/AlexM12jx))
-
-**Estude uma transformação curta mantendo posições dos personagens dentro de um veículo em movimento.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/video-00ccb9224112.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D69/poster-00ccb9224112.jpg" alt="Passageiros de pedra viram pessoas numa carruagem" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-26"></a>
-### Caso 26: [Um mágico enche um teatro circular de cartas](https://x.com/MelinaVale14/status/2111125493957505478) (por [@MelinaVale14](https://x.com/MelinaVale14))
-
-**Examine apresentação central, objetos móveis e público como uma cena única.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/video-b5d7e24dfed1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D70/poster-b5d7e24dfed1.jpg" alt="Um mágico enche um teatro circular de cartas" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-27"></a>
-### Caso 27: [Uma mulher aproveita um escalda-pés no pátio](https://x.com/Naonekozamurai/status/2111231708108575006) (por [@Naonekozamurai](https://x.com/Naonekozamurai))
-
-**Estude gestos cotidianos, roupas e um pátio tranquilo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/video-c60960ec9979.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D74/poster-c60960ec9979.jpg" alt="Uma mulher aproveita um escalda-pés no pátio" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-28"></a>
-### Caso 28: [Um falcão conecta um curta sobre denúncias sociais](https://x.com/fatoomdes/status/2111180507254042955) (por [@fatoomdes](https://x.com/fatoomdes))
-
-**Estude como um motivo visual de personagem liga planos de celular numa mensagem temática.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/video-c65afae88005.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D79/poster-c65afae88005.jpg" alt="Um falcão conecta um curta sobre denúncias sociais" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-29"></a>
-### Caso 29: [Um gato laranja espreita pela cozinha](https://x.com/magnific/status/2111139954440949990) (por [@magnific](https://x.com/magnific))
-
-**Estude pequenas ações e mudanças de distância de câmera num ambiente interno cotidiano.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/video-ff6f8d465033.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D82/poster-ff6f8d465033.jpg" alt="Um gato laranja espreita pela cozinha" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-30"></a>
-### Caso 30: [Dois homens se encontram e abraçam na rua](https://x.com/leilamakes/status/2111108104452706636) (por [@leilamakes](https://x.com/leilamakes))
-
-**Examine aproximação, contato físico e posições numa interação social breve.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/video-57f8a9708fd1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D83/poster-57f8a9708fd1.jpg" alt="Dois homens se encontram e abraçam na rua" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-86"></a>
-### Caso 86: [Uma confissão na cozinha em oito planos](https://x.com/MayorKingAI/status/2111427300533432812) (por [@MayorKingAI](https://x.com/MayorKingAI))
-
-**Planeje uma cena íntima entre duas pessoas com campo e contracampo, direções de olhar precisas e mudanças de emoção.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/video-72d0b5366d83.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111427300533432812/poster-72d0b5366d83.jpg" alt="Uma confissão na cozinha em oito planos" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/MayorKingAI/status/2111427314248774100)
-
-```
-SCENE CONTEXT
-EXACTLY 2 HUMAN CHARACTERS — NO DUPLICATES, NO EXTRAS. Interior, a small lived-in apartment kitchen, late at night. A husband confesses to his wife that he was fired in June and has been pretending to go to work every day. She did not know; her disbelief turns to hurt, then to unconditional support. Intimate two-person drama, real time. The emotion lives equally in their faces, their words and their voices.
-
-CHARACTERS
-DANIEL: lean man, short dark hair greying at the temples, two days of stubble, deep shadows under the eyes, a small healed nick on his chin. Pale blue cotton office shirt, top button undone, sleeves rolled to the forearm, a loosened dark navy tie, a faint coffee stain on the left cuff. Plain gold wedding ring on his left hand. 180 cm.
-LUCÍA: shoulder-length chestnut hair loosely tied, strands falling over her face, natural skin with faint freckles and slight redness around the nose, no makeup. Oversized oatmeal wool cardigan with a pulled thread at one cuff, over a grey cotton t-shirt. Plain gold wedding ring on her left hand. 165 cm.
-
-LOCATION MAP
-A small square kitchen table with a worn wooden top sits at the center. Daniel sits on the right side of the table (screen-right), facing left. The doorway to a dark hallway is screen-left. On the table: a half-full glass of water between Daniel's hands and a folded, unopened envelope. His laptop bag rests on the chair beside him. The window blind is fully closed. Behind Daniel: a kitchen counter and an old wall clock. The eyeline axis runs left–right across the table; the camera always stays on the same side of it.
-
-FORMAT
-One scene, 8 shots joined by clean hard cuts, classic shot–reverse-shot coverage. Cuts follow the dialogue and also land on the listener's reaction. No fades, no dissolves, no split screens.
-
-SHOTS
-Shot 1 — Wide shot, locked-off, from the corner behind the counter, 63° FOV. Daniel sits alone in the pool of lamplight, both hands around the glass, not drinking, staring at nothing. Lucía walks in through the dark doorway, relaxed and unaware, about to cross the kitchen.
-
-Shot 2 — Medium close-up on Daniel, 47° FOV, eye level, very slow push-in ending on his face. He lifts his eyes to her; his jaw tightens, his nostrils flare with one deep breath, his lips part twice before any sound comes out. Low, slow and hesitant, with a heavy pause before the last three words: "Lucía… I need to tell you something. I got fired. In June."
-
-Shot 3 — Reverse: medium shot of Lucía over Daniel's out-of-focus right shoulder, 47° FOV. She freezes mid-step. Her brow furrows, her mouth falls slightly open, a short incredulous breath escapes her. Quick and confused, almost a half-laugh of disbelief: "What? What do you mean, you got fired?" She walks to the table and grips the back of the chair opposite him, standing, looking down at him, knuckles whitening. Her voice rises with hurt, sharp but never shouting, stressing "hiding" and "nothing": "And you've been hiding it from me this whole time, like nothing happened?"
-
-Shot 4 — Close-up on Daniel, 29° FOV, slightly high angle matching her standing eyeline, handheld with an extremely subtle breath-like float. He looks up at her, then his eyes drop to the glass; his thumb rubs its rim; his eyes turn glassy. Quiet, ashamed, his voice thinning, with a long pause in the middle and a crack on the last word: "I wasn't trying to hide it. Every morning I pretended I was going to work… and I spent the whole day looking for a job."
-
-Shot 5 — Reverse close-up on Lucía, 29° FOV, slightly low angle. No words. Her grip on the chair loosens; her furrowed brow slowly relaxes; her lips press together and tremble; her eyes fill with water. The anger drains from her face and becomes pain. The clock ticks.
-
-Shot 6 — Medium shot of Lucía, 47° FOV. She pulls out the chair and sits down opposite him, now at his eye level, leaning slightly toward him. Softer and wounded, her voice breaking on "trust": "Why didn't you tell me? Don't you trust me?"
-
-Shot 7 — Close-up on Daniel, static, eye level. He opens his mouth to answer but no words come. His chin trembles, his eyes go red, a tear gathers on his lower lid, he swallows hard and gives one small shake of the head. Silence.
-
-Shot 8 — Two-shot in profile across the table, 47° FOV, slow lateral drift of less than half a meter to the right, ending with both faces and the table between them in frame. Lucía reaches across and places her hand over his. A single tear runs down her cheek; she does not wipe it. Quiet, warm and absolutely firm, each word deliberate, stressing "always": "I'm always going to be there for you." Daniel turns his hand over and holds hers tightly, closes his eyes, and lets out a long, shaking exhale. Hold on the two of them in silence.
-
-CHARACTER ACTING
-Restrained, naturalistic film acting; every emotion is visible on the face in close-up. Daniel: guilt and shame — avoids her eyes, then forces himself to hold them; jaw clenched, breath short through the nose, hands restless on the glass; relief only arrives in the final exhale. Lucía: disbelief (frozen, brow furrowed, mouth open) → hurt (knuckles white on the chair, voice rising) → softening (grip loosens, eyes fill) → steady support (still, firm gaze, gentle half-smile through tears in the final shot). Faces show living micro-expressions: trembling chins, glistening eyes, swallowing, natural irregular blinks.
-
-LIGHTING
-One warm 3200K pendant lamp hanging low over the table is the key source: light from above-front, fast falloff, deep shadows in the corners of the room, catchlights visible in both characters' eyes. A faint cold 5600K spill from the hallway behind Lucía outlines her hair. Light direction and color stay identical after every cut.
-
-AUDIO
-All dialogue in natural, clear English with a neutral American accent. Daniel: low, tired baritone, slow, hesitant, with long pauses and an audible tremor when emotion rises. Lucía: warm mid-range voice that moves from confused and fast, to sharp and hurt, to soft and breaking, to quiet and firm. Each has a distinct voice. Only one person speaks at a time, no interruptions or overlapping, about one second of silence between lines. Breaths, swallows and small catches in the voice are audible. Lip movements synchronized with the English dialogue. Ambience: wall clock ticking, refrigerator hum, chair legs scraping on floor tiles, glass touching wood, cardigan rustle. Ambience stays below the dialogue. No background music. No subtitles.
-
-STYLE
-Intimate auteur drama. 35mm film texture with organic grain, shallow depth of field, soft halation around the lamp, no digital sharpening. Palette: 60% warm amber and wood brown, 30% deep shadow, 10% cold blue spill from the hallway.
-
-POSITIVE CONSTRAINTS
-Exactly two people for the entire scene. Same faces, hair, clothing and wedding rings in every shot. Daniel always screen-right looking left; Lucía always screen-left looking right. Exactly 4 dialogue turns: 2 by Daniel, 2 by Lucía. Lucía stands in Shots 3–5 and sits from Shot 6 onward. Hands and fingers anatomically correct when they hold hands. Faces stable. The scene ends in silence with their hands joined on the table; they stay seated.
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-46"></a><a href="usecases/pt/046-a-cat-serves-ramen-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f1b4c38f35b2b12133c.gif" alt="Um gato serve lámen na chuva" width="100%"></a><br><a href="https://x.com/minchoi/status/2132517559983276157"><div><b>Um gato serve lámen na chuva</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/pt/046-a-cat-serves-ramen-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-47"></a><a href="usecases/pt/047-a-kitten-steals-a-croquette.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/18c6f8839d0303e261c1.gif" alt="Um gatinho rouba um croquete" width="100%"></a><br><a href="https://x.com/keshiAIart/status/2132484829795271035"><div><b>Um gatinho rouba um croquete</b></div></a><a href="https://x.com/keshiAIart"><div><sub>@keshiAIart</sub></div></a><a href="usecases/pt/047-a-kitten-steals-a-croquette.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-48"></a><a href="usecases/pt/048-a-body-swap-at-school.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8ba36ce22ebf1d41c826.gif" alt="Troca de corpos na escola" width="100%"></a><br><a href="https://x.com/BodySwapX/status/2132542727124394437"><div><b>Troca de corpos na escola</b></div></a><a href="https://x.com/BodySwapX"><div><sub>@BodySwapX</sub></div></a><a href="usecases/pt/048-a-body-swap-at-school.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-49"></a><a href="usecases/pt/049-a-portrait-beside-an-office-chair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621cd0e88d1e018012a6.gif" alt="Retrato ao lado de uma cadeira de escritório" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132163594691526762"><div><b>Retrato ao lado de uma cadeira de escritório</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/pt/049-a-portrait-beside-an-office-chair.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-50"></a><a href="usecases/pt/050-a-maths-teacher-bends-gravity.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6c1f8e4e7c1e4e909b33.gif" alt="Um professor de matemática controla a gravidade" width="100%"></a><br><a href="https://x.com/CharaspowerAI/status/2132585807454384402"><div><b>Um professor de matemática controla a gravidade</b></div></a><a href="https://x.com/CharaspowerAI"><div><sub>@CharaspowerAI</sub></div></a><a href="usecases/pt/050-a-maths-teacher-bends-gravity.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-51"></a><a href="usecases/pt/051-a-cottage-door-and-a-flooded-dining-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c05ebb9ca1ff5118458b.gif" alt="Uma casa de campo e uma sala inundada" width="100%"></a><br><a href="https://x.com/BrookeMillerIA/status/2132495665099858321"><div><b>Uma casa de campo e uma sala inundada</b></div></a><a href="https://x.com/BrookeMillerIA"><div><sub>@BrookeMillerIA</sub></div></a><a href="usecases/pt/051-a-cottage-door-and-a-flooded-dining-room.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-52"></a><a href="usecases/pt/052-a-transformation-on-a-lamplit-path.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/447e299c742d31ee2f77.gif" alt="Uma transformação no caminho iluminado por postes" width="100%"></a><br><a href="https://x.com/DTcoporation/status/2132329605268931019"><div><b>Uma transformação no caminho iluminado por postes</b></div></a><a href="https://x.com/DTcoporation"><div><sub>@DTcoporation</sub></div></a><a href="usecases/pt/052-a-transformation-on-a-lamplit-path.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-53"></a><a href="usecases/pt/053-a-cat-faces-the-nail-clippers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ce496394dbca2e7ff5a3.gif" alt="Um gato enfrenta o cortador de unhas" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132242661440655453"><div><b>Um gato enfrenta o cortador de unhas</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/pt/053-a-cat-faces-the-nail-clippers.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-54"></a><a href="usecases/pt/054-a-witch-carries-a-lantern.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/832940bdc9bec6cc8ca3.gif" alt="Uma bruxa carrega uma lanterna" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132617962951467028"><div><b>Uma bruxa carrega uma lanterna</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/pt/054-a-witch-carries-a-lantern.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-55"></a><a href="usecases/pt/055-a-frog-crosses-the-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/da47d6384cea4d0f832e.gif" alt="Uma rã atravessa a estrada" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132438345762361752"><div><b>Uma rã atravessa a estrada</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/pt/055-a-frog-crosses-the-road.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-56"></a><a href="usecases/pt/056-a-workout-ends-with-a-sandwich.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/04ad594a975575b3c0c7.gif" alt="Um treino termina com um sanduíche" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132194838653395217"><div><b>Um treino termina com um sanduíche</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/pt/056-a-workout-ends-with-a-sandwich.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-57"></a><a href="usecases/pt/057-putting-away-a-clay-ghost.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/864474e584d80d7ff3d7.gif" alt="Como guardar um fantasma de massinha" width="100%"></a><br><a href="https://x.com/nbykos/status/2132390922549973382"><div><b>Como guardar um fantasma de massinha</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/pt/057-putting-away-a-clay-ghost.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-58"></a><a href="usecases/pt/058-a-cat-stretches-in-midair.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2c412f8f8521655d0654.gif" alt="Um gato se espreguiça no ar" width="100%"></a><br><a href="https://x.com/pan_soramame_da/status/2132605552303706208"><div><b>Um gato se espreguiça no ar</b></div></a><a href="https://x.com/pan_soramame_da"><div><sub>@pan_soramame_da</sub></div></a><a href="usecases/pt/058-a-cat-stretches-in-midair.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-59"></a><a href="usecases/pt/059-from-morning-light-to-the-seafront.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ec025369c674de674fe.gif" alt="Da luz da manhã à orla" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132502638084133265"><div><b>Da luz da manhã à orla</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/pt/059-from-morning-light-to-the-seafront.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-60"></a><a href="usecases/pt/060-dialogue-in-a-monochrome-crowd.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/626ffd82d8a75098cb61.gif" alt="Diálogo em meio a uma multidão monocromática" width="100%"></a><br><a href="https://x.com/boke_ai/status/2132287912515662115"><div><b>Diálogo em meio a uma multidão monocromática</b></div></a><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="usecases/pt/060-dialogue-in-a-monochrome-crowd.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-61"></a><a href="usecases/pt/061-an-alien-visitor-faces-a-security-team.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d922f40663d600366d4f.gif" alt="Um visitante alienígena enfrenta a equipe de segurança" width="100%"></a><br><a href="https://x.com/MayorKingAI/status/2132224524632658042"><div><b>Um visitante alienígena enfrenta a equipe de segurança</b></div></a><a href="https://x.com/MayorKingAI"><div><sub>@MayorKingAI</sub></div></a><a href="usecases/pt/061-an-alien-visitor-faces-a-security-team.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-62"></a><a href="usecases/pt/062-hands-meet-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6cf8bec9a65c2bc5657f.gif" alt="Duas mãos se encontram sobre a cidade" width="100%"></a><br><a href="https://x.com/urdeaintech/status/2132523566398845429"><div><b>Duas mãos se encontram sobre a cidade</b></div></a><a href="https://x.com/urdeaintech"><div><sub>@urdeaintech</sub></div></a><a href="usecases/pt/062-hands-meet-above-the-city.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-63"></a><a href="usecases/pt/063-a-station-cat-stamps-a-ticket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9ea7daea8043d6477743.gif" alt="Um gato carimba um bilhete na estação" width="100%"></a><br><a href="https://x.com/tsukuyomi2021/status/2132634244094607503"><div><b>Um gato carimba um bilhete na estação</b></div></a><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="usecases/pt/063-a-station-cat-stamps-a-ticket.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-64"></a><a href="usecases/pt/064-a-plush-rabbit-under-red-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6cbbb39b166f86dc00.gif" alt="Um coelho de pelúcia sob lanternas vermelhas" width="100%"></a><br><a href="https://x.com/PocketScreenAI/status/2132491099260489867"><div><b>Um coelho de pelúcia sob lanternas vermelhas</b></div></a><a href="https://x.com/PocketScreenAI"><div><sub>@PocketScreenAI</sub></div></a><a href="usecases/pt/064-a-plush-rabbit-under-red-lanterns.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-65"></a><a href="usecases/pt/065-a-squirrel-in-a-winter-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2088f1bca2ddf4dfeaf0.gif" alt="Um esquilo na rua no inverno" width="100%"></a><br><a href="https://x.com/punkuma_ai/status/2132355167332769860"><div><b>Um esquilo na rua no inverno</b></div></a><a href="https://x.com/punkuma_ai"><div><sub>@punkuma_ai</sub></div></a><a href="usecases/pt/065-a-squirrel-in-a-winter-street.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-66"></a><a href="usecases/pt/066-a-dragon-afraid-of-flying.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d484c99d2631e39a1303.gif" alt="Um dragão com medo de voar" width="100%"></a><br><a href="https://x.com/zentalksai/status/2132535163833950619"><div><b>Um dragão com medo de voar</b></div></a><a href="https://x.com/zentalksai"><div><sub>@zentalksai</sub></div></a><a href="usecases/pt/066-a-dragon-afraid-of-flying.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-67"></a><a href="usecases/pt/067-a-winter-memory-becomes-a-gift.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/91a2d13a364f1e2a4a14.gif" alt="Uma lembrança de inverno vira presente" width="100%"></a><br><a href="https://x.com/benyuls/status/2132534451678892232"><div><b>Uma lembrança de inverno vira presente</b></div></a><a href="https://x.com/benyuls"><div><sub>@benyuls</sub></div></a><a href="usecases/pt/067-a-winter-memory-becomes-a-gift.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-68"></a><a href="usecases/pt/068-a-waiter-tries-to-catch-a-cake.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b1bdf7800515f4a60be1.gif" alt="Um garçom tenta pegar um bolo no ar" width="100%"></a><br><a href="https://x.com/0X_Vetra/status/2132629875835998520"><div><b>Um garçom tenta pegar um bolo no ar</b></div></a><a href="https://x.com/0X_Vetra"><div><sub>@0X_Vetra</sub></div></a><a href="usecases/pt/068-a-waiter-tries-to-catch-a-cake.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-69"></a><a href="usecases/pt/069-two-roommates-duel-over-pizza.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4f8d86eba21e4381a8f9.gif" alt="Dois colegas de quarto disputam uma pizza" width="100%"></a><br><a href="https://x.com/jadeferrara_/status/2132607194965356751"><div><b>Dois colegas de quarto disputam uma pizza</b></div></a><a href="https://x.com/jadeferrara_"><div><sub>@jadeferrara_</sub></div></a><a href="usecases/pt/069-two-roommates-duel-over-pizza.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-70"></a><a href="usecases/pt/070-a-violinist-on-the-platform.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d712335ab4705b1f6671.gif" alt="Um violinista na plataforma" width="100%"></a><br><a href="https://x.com/kaido_xr/status/2132569870948774330"><div><b>Um violinista na plataforma</b></div></a><a href="https://x.com/kaido_xr"><div><sub>@kaido_xr</sub></div></a><a href="usecases/pt/070-a-violinist-on-the-platform.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-71"></a><a href="usecases/pt/071-a-cat-takes-a-rocket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/277afc17db33bf14e4c7.gif" alt="Um gato vai de foguete à Lua" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132535479254073429"><div><b>Um gato vai de foguete à Lua</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/pt/071-a-cat-takes-a-rocket-to-the-moon.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-72"></a><a href="usecases/pt/072-two-friends-chase-a-kite.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e4ad82eb04c4d6d8f97a.gif" alt="Dois amigos correm atrás de uma pipa" width="100%"></a><br><a href="https://x.com/karlarboledas/status/2132532490371784715"><div><b>Dois amigos correm atrás de uma pipa</b></div></a><a href="https://x.com/karlarboledas"><div><sub>@karlarboledas</sub></div></a><a href="usecases/pt/072-two-friends-chase-a-kite.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-73"></a><a href="usecases/pt/073-a-student-and-a-tabby-asleep-at-a-desk.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9833d02d5d44dffae43e.gif" alt="Um estudante e um gato dormem na escrivaninha" width="100%"></a><br><a href="https://x.com/nereasolenne/status/2132545347519987904"><div><b>Um estudante e um gato dormem na escrivaninha</b></div></a><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="usecases/pt/073-a-student-and-a-tabby-asleep-at-a-desk.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-74"></a><a href="usecases/pt/074-from-planting-a-seedling-to-old-age.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f39c8751f7f8eb59dff2.gif" alt="Do plantio de uma muda à velhice" width="100%"></a><br><a href="https://x.com/bernirov/status/2132561293668466778"><div><b>Do plantio de uma muda à velhice</b></div></a><a href="https://x.com/bernirov"><div><sub>@bernirov</sub></div></a><a href="usecases/pt/074-from-planting-a-seedling-to-old-age.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-75"></a><a href="usecases/pt/075-a-drink-beside-a-rain-streaked-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e3819051602c0280b4d1.gif" alt="Uma bebida junto à janela molhada pela chuva" width="100%"></a><br><a href="https://x.com/awesome_visuals/status/2132591178751283606"><div><b>Uma bebida junto à janela molhada pela chuva</b></div></a><a href="https://x.com/awesome_visuals"><div><sub>@awesome_visuals</sub></div></a><a href="usecases/pt/075-a-drink-beside-a-rain-streaked-window.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-76"></a><a href="usecases/pt/076-a-green-suitcase-on-a-coastal-journey.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0dcc8142045e567fa41a.gif" alt="Uma mala verde em viagem pelo litoral" width="100%"></a><br><a href="https://x.com/cleosoleil/status/2132606992459911653"><div><b>Uma mala verde em viagem pelo litoral</b></div></a><a href="https://x.com/cleosoleil"><div><sub>@cleosoleil</sub></div></a><a href="usecases/pt/076-a-green-suitcase-on-a-coastal-journey.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-77"></a><a href="usecases/pt/077-a-child-and-a-copper-robot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d6902961f428e5d53e43.gif" alt="Uma menina e um robô de cobre" width="100%"></a><br><a href="https://x.com/fleyta88/status/2132561950492037557"><div><b>Uma menina e um robô de cobre</b></div></a><a href="https://x.com/fleyta88"><div><sub>@fleyta88</sub></div></a><a href="usecases/pt/077-a-child-and-a-copper-robot.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-78"></a><a href="usecases/pt/078-a-shadow-walks-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ff13898250e7809c86d7.gif" alt="Uma sombra vai embora" width="100%"></a><br><a href="https://x.com/alaiacode/status/2132592334982332615"><div><b>Uma sombra vai embora</b></div></a><a href="https://x.com/alaiacode"><div><sub>@alaiacode</sub></div></a><a href="usecases/pt/078-a-shadow-walks-away.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-79"></a><a href="usecases/pt/079-a-childhood-notebook-revisited.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8002dbc0641d4142d7ff.gif" alt="De volta ao caderno de infância" width="100%"></a><br><a href="https://x.com/bruceradley/status/2132536416991400018"><div><b>De volta ao caderno de infância</b></div></a><a href="https://x.com/bruceradley"><div><sub>@bruceradley</sub></div></a><a href="usecases/pt/079-a-childhood-notebook-revisited.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-80"></a><a href="usecases/pt/080-dialogue-at-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b36416358feea1578dcd.gif" alt="Diálogo à mesa do jantar" width="100%"></a><br><a href="https://x.com/LudovicCreator/status/2132188893336183266"><div><b>Diálogo à mesa do jantar</b></div></a><a href="https://x.com/LudovicCreator"><div><sub>@LudovicCreator</sub></div></a><a href="usecases/pt/080-dialogue-at-the-dinner-table.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-81"></a><a href="usecases/pt/081-two-hands-meet-before-the-figures-dissolve.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5a6c6abc7b6bc201fe89.gif" alt="Duas mãos se tocam antes que as figuras desapareçam" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132559551576543376"><div><b>Duas mãos se tocam antes que as figuras desapareçam</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/pt/081-two-hands-meet-before-the-figures-dissolve.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-82"></a><a href="usecases/pt/082-a-masked-companion-in-a-photo-booth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68bfc2449fead3d4b308.gif" alt="Um acompanhante mascarado na cabine de fotos" width="100%"></a><br><a href="https://x.com/neonnights11_11/status/2132619249026019351"><div><b>Um acompanhante mascarado na cabine de fotos</b></div></a><a href="https://x.com/neonnights11_11"><div><sub>@neonnights11_11</sub></div></a><a href="usecases/pt/082-a-masked-companion-in-a-photo-booth.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-83"></a><a href="usecases/pt/083-a-cat-steals-a-fish.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b5eb0e5bb83327d955d3.gif" alt="Um gato rouba um peixe" width="100%"></a><br><a href="https://x.com/nattcornelis/status/2132592414875689254"><div><b>Um gato rouba um peixe</b></div></a><a href="https://x.com/nattcornelis"><div><sub>@nattcornelis</sub></div></a><a href="usecases/pt/083-a-cat-steals-a-fish.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-84"></a><a href="usecases/pt/084-a-crane-folds-back-into-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f5b79401737a94707b2d.gif" alt="Um grou volta a ser papel" width="100%"></a><br><a href="https://x.com/yarakashiyama_/status/2132585168032407958"><div><b>Um grou volta a ser papel</b></div></a><a href="https://x.com/yarakashiyama_"><div><sub>@yarakashiyama_</sub></div></a><a href="usecases/pt/084-a-crane-folds-back-into-paper.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-85"></a><a href="usecases/pt/085-faces-across-a-dimly-lit-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17bae5ffb83edc724fa3.gif" alt="Dois rostos à mesa na penumbra" width="100%"></a><br><a href="https://x.com/HowThingsWork_/status/2132506248192893261"><div><b>Dois rostos à mesa na penumbra</b></div></a><a href="https://x.com/HowThingsWork_"><div><sub>@HowThingsWork_</sub></div></a><a href="usecases/pt/085-faces-across-a-dimly-lit-table.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-86"></a><a href="usecases/pt/086-a-cat-steals-a-fish-shaped-pastry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b51eade8c97192bcee27.gif" alt="Um gato rouba um bolinho em forma de peixe" width="100%"></a><br><a href="https://x.com/vert_ink/status/2132567483437793363"><div><b>Um gato rouba um bolinho em forma de peixe</b></div></a><a href="https://x.com/vert_ink"><div><sub>@vert_ink</sub></div></a><a href="usecases/pt/086-a-cat-steals-a-fish-shaped-pastry.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-87"></a><a href="usecases/pt/087-a-student-reveals-her-test-score.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/df908bf3eedb2edfcde0.gif" alt="Uma aluna revela a nota da prova" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2132267559143842075"><div><b>Uma aluna revela a nota da prova</b></div></a><a href="https://x.com/SSSS_CRYPTOMAN"><div><sub>@SSSS_CRYPTOMAN</sub></div></a><a href="usecases/pt/087-a-student-reveals-her-test-score.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-88"></a><a href="usecases/pt/088-a-handkerchief-under-a-shared-umbrella.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec705d047e06ddb5cbf9.gif" alt="Um lenço debaixo de um guarda-chuva compartilhado" width="100%"></a><br><a href="https://x.com/MadMax_Series/status/2132586378949238817"><div><b>Um lenço debaixo de um guarda-chuva compartilhado</b></div></a><a href="https://x.com/MadMax_Series"><div><sub>@MadMax_Series</sub></div></a><a href="usecases/pt/088-a-handkerchief-under-a-shared-umbrella.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-89"></a><a href="usecases/pt/089-two-friends-flee-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e2acfd835a3f5f437876.gif" alt="Dois amigos fogem na chuva" width="100%"></a><br><a href="https://x.com/Aygramm_/status/2132531508749746358"><div><b>Dois amigos fogem na chuva</b></div></a><a href="https://x.com/Aygramm_"><div><sub>@Aygramm_</sub></div></a><a href="usecases/pt/089-two-friends-flee-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-90"></a><a href="usecases/pt/090-a-cat-acting-like-a-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba41dbfe9a9ebed94e04.gif" alt="Um gato agindo como gato" width="100%"></a><br><a href="https://x.com/ailker/status/2132518481325117926"><div><b>Um gato agindo como gato</b></div></a><a href="https://x.com/ailker"><div><sub>@ailker</sub></div></a><a href="usecases/pt/090-a-cat-acting-like-a-cat.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-91"></a><a href="usecases/pt/091-rabbits-join-a-year-end-toast.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e36a901e6923bc692611.gif" alt="Coelhos no brinde de fim de ano" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132435704206798862"><div><b>Coelhos no brinde de fim de ano</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/pt/091-rabbits-join-a-year-end-toast.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-action"></a>
+
 ## ⚔️ Ação e interação física
 
-<a id="case-31"></a>
-### Caso 31: [Duelo de espadas sobre nuvens ao luar](https://x.com/AiwithAmeliaa/status/2110782285691965754) (por [@AiwithAmeliaa](https://x.com/AiwithAmeliaa))
-
-**Examine a ação entre personagens, a encenação aérea e a continuidade das silhuetas do figurino.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/video-c67c148695e9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D01/poster-c67c148695e9.jpg" alt="Duelo de espadas sobre nuvens ao luar" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-32"></a>
-### Caso 32: [Combate de taekwondo numa academia](https://x.com/Stevemnx3/status/2111039167090016566) (por [@Stevemnx3](https://x.com/Stevemnx3))
-
-**Compare contato corporal, mudanças de distância e posições da câmera durante o combate.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/video-1ef935905f1c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D02/poster-1ef935905f1c.jpg" alt="Combate de taekwondo numa academia" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-33"></a>
-### Caso 33: [Dois carros esportivos numa perseguição urbana](https://x.com/PromptSin/status/2111042013210825211) (por [@PromptSin](https://x.com/PromptSin))
-
-**Estude a identidade dos veículos e a direção do movimento entre mudanças rápidas de câmera.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/video-61e7dd165825.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D04/poster-61e7dd165825.jpg" alt="Dois carros esportivos numa perseguição urbana" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-34"></a>
-### Caso 34: [Trocas de golpes de boxe com câmera móvel](https://x.com/SirGlavan_/status/2110785627251704302) (por [@SirGlavan_](https://x.com/SirGlavan_))
-
-**Examine socos, movimentos defensivos e contato próximo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/video-0a6d9253b137.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D06/poster-0a6d9253b137.jpg" alt="Trocas de golpes de boxe com câmera móvel" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-35"></a>
-### Caso 35: [Uma heroína atravessa uma rua em explosão](https://x.com/Lisa__Rodin/status/2110771984024129887) (por [@Lisa__Rodin](https://x.com/Lisa__Rodin))
-
-**Estude uma personagem recorrente entre veículos, fumaça e grandes efeitos de fundo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/video-e910366e89fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D07/poster-e910366e89fb.jpg" alt="Uma heroína atravessa uma rua em explosão" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-36"></a>
-### Caso 36: [Uma jovem enfrenta uma criatura na cidade](https://x.com/torotoromoney/status/2111026942489329670) (por [@torotoromoney](https://x.com/torotoromoney))
-
-**Compare a escala humana e a da criatura durante um confronto urbano.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/video-699eced69da0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D08/poster-699eced69da0.jpg" alt="Uma jovem enfrenta uma criatura na cidade" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-37"></a>
-### Caso 37: [Um predador mecânico avança por uma selva alienígena](https://x.com/Alin_Reaper05/status/2110996672343917052) (por [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**Use o Prompt público para estudar aceleração, reação do ambiente e câmera de mão recuando.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/video-e28f30cd8013.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D18/poster-e28f30cd8013.jpg" alt="Um predador mecânico avança por uma selva alienígena" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/Alin_Reaper05/status/2110996674558530007)
-
-```
-A living mechanical predator with a glowing orange central eye moves through dense alien jungle vegetation, using long metallic limbs wrapped in pulsing flesh to pull itself between trees, organic tendrils grabbing branches while hydraulic joints extend and retract, the creature suddenly notices the camera and rapidly charges forward, handheld tracking camera retreats through foliage, branches break naturally, mud splashes, vines react realistically, intense acceleration, realistic weight and momentum, dark cinematic lighting, high-end creature VFX.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-38"></a>
-### Caso 38: [Cavaleiros trocam golpes de lança](https://x.com/alifcoder/status/2110980799264903190) (por [@alifcoder](https://x.com/alifcoder))
-
-**Examine interação entre cavaleiros, movimento dos cavalos e contato das armas num campo aberto.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/video-98d16e333c2b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D22/poster-98d16e333c2b.jpg" alt="Cavaleiros trocam golpes de lança" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-39"></a>
-### Caso 39: [Caratecas interagem com um piso acolchoado](https://x.com/WuxiaRocks/status/2110962012100653419) (por [@WuxiaRocks](https://x.com/WuxiaRocks))
-
-**Examine o contato entre lutadores e o piso acolchoado.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/video-0a576d72f135.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D24/poster-0a576d72f135.jpg" alt="Caratecas interagem com um piso acolchoado" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-40"></a>
-### Caso 40: [Um funcionário de loja enfrenta um lutador](https://x.com/seisei_ai_1st/status/2110853231316496547) (por [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**Examine contato próximo e continuidade num exemplo de ação com diálogo japonês.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/video-1b049353be78.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D46/poster-1b049353be78.jpg" alt="Um funcionário de loja enfrenta um lutador" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-41"></a>
-### Caso 41: [Guerreiros de armadura lutam numa plataforma de pedra](https://x.com/AIWarper/status/2110833050955526292) (por [@AIWarper](https://x.com/AIWarper))
-
-**Examine encenação de combate estilizado por poses guiadas por quadros-chave.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/video-b680150c5bc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D48/poster-b680150c5bc2.jpg" alt="Guerreiros de armadura lutam numa plataforma de pedra" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-42"></a>
-### Caso 42: [Um gato corre por uma cidade à noite](https://x.com/umesh_ai/status/2110797373584887907) (por [@umesh_ai](https://x.com/umesh_ai))
-
-**Copie o Prompt de plano contínuo para explorar movimento rápido entre espaços domésticos e externos conectados.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/video-074081e6557c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D51/poster-074081e6557c.jpg" alt="Um gato corre por uma cidade à noite" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/umesh_ai/status/2110797376827035806)
-
-```
-An amateur handheld recording in third-person perspective rapidly follows a cat through its nighttime adventures in one continuous shot, with no cuts, no stopping, and no pause. The sequence feels like fast-forward, showing all the curious, mischievous, funny, and chaotic things a cat might do while the town, house, garden, and everything around it are half-asleep.The cat races through about ten places a cat would naturally explore at night, each one flowing into the next in a single continuous chase: a quiet bedroom, a dim hallway, a kitchen, a living room, a backyard garden, a fence line, a garage, a rooftop, a tree, and a sleepy street or alley. The camera is shaky and imperfect, always struggling to keep up as it follows close behind. In every location, the cat causes some kind of chaos. In the bedroom it jumps onto furniture and disturbs sleeping people. In the hallway it sends small objects tumbling. In the kitchen it knocks items off the counter. In the living room it darts across shelves and tips things over. In the garden it rustles plants, digs, or startles birds. On the fence it rattles loose objects. In the garage it weaves through clutter and causes things to wobble or fall. On the rooftop it skids across surfaces and startles other animals. In the tree it shakes branches and scatters leaves. In the street or alley it darts through trash, shadows, and unexpected little messes, always leaving brief chaos behind before sprinting onward.The cat behaves like a restless, curious nighttime troublemaker: climbing, leaping, squeezing through gaps, chasing tiny movements, staring at strange things, swatting objects, knocking things over, and vanishing into corners before bursting back out again. Every scene should contain a clear action, reaction, or small disaster caused by the cat.Everything around it feels sleepy and still, with dark houses, quiet gardens, dim windows, silent rooftops, and empty streets. The contrast is that the cat is pure energy, moving so quickly that the world smears into motion blur and fragmented glimpses of chaos. The overall feeling is funny, lively, mischievous, and cinematic, like a whole secret night of cat behavior compressed into one rapid continuous chase.
-```
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-43"></a>
-### Caso 43: [Samurais duelam numa floresta chuvosa](https://x.com/AI__TSUBAKI/status/2110796958935978171) (por [@AI__TSUBAKI](https://x.com/AI__TSUBAKI))
-
-**Examine estabilidade do figurino e contato das armas numa luta sob chuva intensa.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/video-428a2ca3573f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D52/poster-428a2ca3573f.jpg" alt="Samurais duelam numa floresta chuvosa" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-44"></a>
-### Caso 44: [Uma mulher de preto luta na floresta](https://x.com/OxBairan/status/2110785228155560230) (por [@OxBairan](https://x.com/OxBairan))
-
-**Examine poses e câmera entre versões recodificadas da mesma sequência florestal.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/video-e86261e950fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D56/poster-e86261e950fa.jpg" alt="Uma mulher de preto luta na floresta" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-45"></a>
-### Caso 45: [Um pássaro vermelho de papel enfrenta um polvo roxo](https://x.com/AIwithkhan/status/2111128321262276695) (por [@AIwithkhan](https://x.com/AIwithkhan))
-
-**Estude a interação de um pequeno sujeito voador com uma grande criatura construída.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/video-d6f35850335e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D67/poster-d6f35850335e.jpg" alt="Um pássaro vermelho de papel enfrenta um polvo roxo" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-46"></a>
-### Caso 46: [Um jogador de basquete faz uma enterrada voadora](https://x.com/leilamakes/status/2111108072236060864) (por [@leilamakes](https://x.com/leilamakes))
-
-**Examine trajetória corporal, posição da bola e contato com o aro.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/video-d1fcc959cdd5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D84/poster-d1fcc959cdd5.jpg" alt="Um jogador de basquete faz uma enterrada voadora" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-84"></a>
-### Caso 84: [Luta telecinética num corredor com Kling 4.0 Flash](https://x.com/AiwithBloodline/status/2111701480545878026) (por [@AiwithBloodline](https://x.com/AiwithBloodline))
-
-**Organize uma luta num corredor com objetos suspensos, uma onda de choque radial e um personagem calmo no centro.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/video-3bfa8f39828b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111701480545878026/poster-3bfa8f39828b.jpg" alt="Luta telecinética num corredor com Kling 4.0 Flash" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/AiwithBloodline/status/2111701480545878026)
-
-```
-In a telekinetic action scene, a 17-year-old South Korean high school boy wearing a white short-sleeved school shirt, a loosely fitted dark tie, and gray school trousers stands calmly in the middle of a corridor. He is being attacked from both sides; some attackers, wearing brown school uniform jackets, wield short sticks, while others are dressed as black ninjas, creating a tense standoff in the corridor. As the enemies rush towards him, the boy unleashes a powerful telekinetic attack. Suddenly, everything around him enters a state of weightlessness and time freezes. Dozens of items—open textbooks, notebooks, a red soda can, and a wooden school chair—leave the ground, perfectly suspended in mid-air. The attackers, caught in their lunging movements, are frozen in mid-air by an invisible force. Paper pages, scraps of paper, and dust float and swirl around him weightlessly. The camera slowly zooms in on the boy, perfectly freezing the chaotic corridor in the telekinetic-induced state of stillness and suspension. In the extreme stillness of the slowly zooming-in, frozen image, the boy's calm eyes narrow slightly. Immediately afterward, he calmly raises his right hand, his fingers loosely clenched, and then makes a light yet decisive flick of his sleeve to either side of his body. In an instant, frozen time and gravity seem to explode with this subtle gesture. A low rumble echoes in the air, and dozens of objects that had been suspended in mid-air—a heavy wooden school chair, scattered textbooks, and even the red soda can—transform into a dense projection, carrying powerful air currents, and are precisely launched towards the enemies attacking from both sides. At the same time, an invisible circular psychic shockwave violently spreads out from the boy. The brown-uniformed attackers and black-clad ninjas, who had been frozen in mid-air, are instantly struck by this immense force, their bodies jolted violently, and they are sent flying backward like kites with broken strings to either end of the corridor. As gravity instantly returns, the wooden chairs shatter upon impact, textbooks scatter into a flurry of pages, and with the dull thud of heavy objects hitting the ground, the attackers collapse onto the corridor floor, incapacitated. Silence returns to the corridor, broken only by countless tattered papers and fine dust drifting slowly in the air. The aftershocks of the shockwave ruffle the boy's bangs and black hair. He remains composed, not even glancing at his fallen opponents. The boy slowly lowers his right hand, raises his slender left hand, and gracefully and calmly tucks a strand of black hair behind his ear, revealing his sharp, youthful, and serene profile. The camera freezes on this moment, with white papers falling around him like snowflakes, highlighting his still figure in a white short-sleeved school shirt, dark tie, and gray school trousers. Then, the image slowly fades out.
-```
-
-<sub>2026-10-18</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-92"></a><a href="usecases/pt/092-a-battle-in-red-and-black.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/555d4880ae37b700d05f.gif" alt="Uma batalha em vermelho e preto" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132211524928508017"><div><b>Uma batalha em vermelho e preto</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/pt/092-a-battle-in-red-and-black.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-93"></a><a href="usecases/pt/093-volleyball-at-the-net.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80c1c6b984239b28912b.gif" alt="Vôlei junto à rede" width="100%"></a><br><a href="https://x.com/YuchuanAiDir/status/2132440010838417442"><div><b>Vôlei junto à rede</b></div></a><a href="https://x.com/YuchuanAiDir"><div><sub>@YuchuanAiDir</sub></div></a><a href="usecases/pt/093-volleyball-at-the-net.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-94"></a><a href="usecases/pt/094-a-standoff-above-cracked-stone.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/84017b5ba7ffae7828a0.gif" alt="Um confronto sobre a pedra rachada" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132185229800730888"><div><b>Um confronto sobre a pedra rachada</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/pt/094-a-standoff-above-cracked-stone.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-95"></a><a href="usecases/pt/095-a-burst-of-light-over-a-white-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/268f73f99e78b149910d.gif" alt="Uma explosão de luz sobre a paisagem branca" width="100%"></a><br><a href="https://x.com/tumayouzi2776/status/2132545090480673003"><div><b>Uma explosão de luz sobre a paisagem branca</b></div></a><a href="https://x.com/tumayouzi2776"><div><sub>@tumayouzi2776</sub></div></a><a href="usecases/pt/095-a-burst-of-light-over-a-white-landscape.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-96"></a><a href="usecases/pt/096-a-dunk-from-below.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/558725454cd0c6869fc3.gif" alt="Uma enterrada vista de baixo" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132316492444377377"><div><b>Uma enterrada vista de baixo</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/pt/096-a-dunk-from-below.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-97"></a><a href="usecases/pt/097-a-clash-among-white-columns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/54ec74ddc6f6f9e432ca.gif" alt="Combate entre colunas brancas" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132440228300214604"><div><b>Combate entre colunas brancas</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/pt/097-a-clash-among-white-columns.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-98"></a><a href="usecases/pt/098-an-arm-cannon-against-a-tentacled-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/44ad1f0a709558c5310c.gif" alt="Um canhão no braço contra uma máquina com tentáculos" width="100%"></a><br><a href="https://x.com/suji_pop/status/2132317903064359040"><div><b>Um canhão no braço contra uma máquina com tentáculos</b></div></a><a href="https://x.com/suji_pop"><div><sub>@suji_pop</sub></div></a><a href="usecases/pt/098-an-arm-cannon-against-a-tentacled-machine.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-99"></a><a href="usecases/pt/099-a-red-scarf-in-a-dragons-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f9c1c348f105d56c0f8.gif" alt="Um cachecol vermelho no fogo do dragão" width="100%"></a><br><a href="https://x.com/shishirdotai/status/2132487522102247798"><div><b>Um cachecol vermelho no fogo do dragão</b></div></a><a href="https://x.com/shishirdotai"><div><sub>@shishirdotai</sub></div></a><a href="usecases/pt/099-a-red-scarf-in-a-dragons-fire.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-100"></a><a href="usecases/pt/100-a-fight-in-a-green-stairwell.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5d22f5e7a8145bbca61.gif" alt="Luta em uma escadaria verde" width="100%"></a><br><a href="https://x.com/lexx_aura/status/2132428294209286212"><div><b>Luta em uma escadaria verde</b></div></a><a href="https://x.com/lexx_aura"><div><sub>@lexx_aura</sub></div></a><a href="usecases/pt/100-a-fight-in-a-green-stairwell.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-101"></a><a href="usecases/pt/101-a-fight-over-cracked-ground.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6682c86cfcc264f6c99.gif" alt="Uma luta sobre o chão rachado" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132271957051916341"><div><b>Uma luta sobre o chão rachado</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/pt/101-a-fight-over-cracked-ground.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-102"></a><a href="usecases/pt/102-a-duel-at-a-waterfall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0689f7448598a9da304.gif" alt="Um duelo na cachoeira" width="100%"></a><br><a href="https://x.com/andy_429z/status/2132452255123329123"><div><b>Um duelo na cachoeira</b></div></a><a href="https://x.com/andy_429z"><div><sub>@andy_429z</sub></div></a><a href="usecases/pt/102-a-duel-at-a-waterfall.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-103"></a><a href="usecases/pt/103-a-long-robe-in-a-sword-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64bc680ebd517ef4c308.gif" alt="Uma túnica longa em uma luta de espadas" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132458362919157887"><div><b>Uma túnica longa em uma luta de espadas</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/pt/103-a-long-robe-in-a-sword-fight.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-104"></a><a href="usecases/pt/104-a-one-on-one-basketball-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dabd81c329f8681c9c11.gif" alt="Basquete um contra um" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132267015515890149"><div><b>Basquete um contra um</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/pt/104-a-one-on-one-basketball-game.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-105"></a><a href="usecases/pt/105-a-street-fight-moves-to-the-rooftops.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/68c9152778bfa6b984d5.gif" alt="Uma briga de rua chega aos telhados" width="100%"></a><br><a href="https://x.com/saizarkzs/status/2132514488046018661"><div><b>Uma briga de rua chega aos telhados</b></div></a><a href="https://x.com/saizarkzs"><div><sub>@saizarkzs</sub></div></a><a href="usecases/pt/105-a-street-fight-moves-to-the-rooftops.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-106"></a><a href="usecases/pt/106-a-street-crumbles-underfoot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c4d84384d59dca5bbd34.gif" alt="A rua desmorona sob os pés" width="100%"></a><br><a href="https://x.com/GrandVisionsAI/status/2132541579776741398"><div><b>A rua desmorona sob os pés</b></div></a><a href="https://x.com/GrandVisionsAI"><div><sub>@GrandVisionsAI</sub></div></a><a href="usecases/pt/106-a-street-crumbles-underfoot.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-107"></a><a href="usecases/pt/107-nezha-and-wukong-fight-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8a6f250f42992f4825b.gif" alt="Nezha e Wukong lutam acima das nuvens" width="100%"></a><br><a href="https://x.com/FonBorri/status/2132476285964419182"><div><b>Nezha e Wukong lutam acima das nuvens</b></div></a><a href="https://x.com/FonBorri"><div><sub>@FonBorri</sub></div></a><a href="usecases/pt/107-nezha-and-wukong-fight-above-the-clouds.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-108"></a><a href="usecases/pt/108-mechs-among-ruined-arches.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3bc78f646551dad971be.gif" alt="Mechas entre arcos em ruínas" width="100%"></a><br><a href="https://x.com/n__deborah/status/2132499637143732538"><div><b>Mechas entre arcos em ruínas</b></div></a><a href="https://x.com/n__deborah"><div><sub>@n__deborah</sub></div></a><a href="usecases/pt/108-mechs-among-ruined-arches.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-109"></a><a href="usecases/pt/109-a-dogfight-above-a-warship.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3c6bb16d17576f1b99e1.gif" alt="Combate aéreo sobre um navio de guerra" width="100%"></a><br><a href="https://x.com/nijokestu/status/2132526349344530564"><div><b>Combate aéreo sobre um navio de guerra</b></div></a><a href="https://x.com/nijokestu"><div><sub>@nijokestu</sub></div></a><a href="usecases/pt/109-a-dogfight-above-a-warship.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-110"></a><a href="usecases/pt/110-a-dunk-seen-through-the-rim.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7c6d8073379e4b881c20.gif" alt="Uma enterrada vista através do aro" width="100%"></a><br><a href="https://x.com/Ryuki_Yano/status/2132435655686869422"><div><b>Uma enterrada vista através do aro</b></div></a><a href="https://x.com/Ryuki_Yano"><div><sub>@Ryuki_Yano</sub></div></a><a href="usecases/pt/110-a-dunk-seen-through-the-rim.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-111"></a><a href="usecases/pt/111-a-duel-in-windblown-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9c6918a4a01439f6e4c1.gif" alt="Um duelo no capim ao vento" width="100%"></a><br><a href="https://x.com/kate_osita_/status/2132496974264111218"><div><b>Um duelo no capim ao vento</b></div></a><a href="https://x.com/kate_osita_"><div><sub>@kate_osita_</sub></div></a><a href="usecases/pt/111-a-duel-in-windblown-grass.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-112"></a><a href="usecases/pt/112-running-along-a-mechanical-dragon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3697dc83c8a16a24a297.gif" alt="Corrida sobre um dragão mecânico" width="100%"></a><br><a href="https://x.com/masukarasulove/status/2132322489770631409"><div><b>Corrida sobre um dragão mecânico</b></div></a><a href="https://x.com/masukarasulove"><div><sub>@masukarasulove</sub></div></a><a href="usecases/pt/112-running-along-a-mechanical-dragon.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-113"></a><a href="usecases/pt/113-a-fight-inside-a-whirlpool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98e133b44f20ac7be7ec.gif" alt="Uma luta dentro de um redemoinho" width="100%"></a><br><a href="https://x.com/lansenai/status/2132512155547361711"><div><b>Uma luta dentro de um redemoinho</b></div></a><a href="https://x.com/lansenai"><div><sub>@lansenai</sub></div></a><a href="usecases/pt/113-a-fight-inside-a-whirlpool.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-114"></a><a href="usecases/pt/114-a-fighter-enters-a-dim-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/546d3745065367785ae1.gif" alt="Um lutador entra na arena na penumbra" width="100%"></a><br><a href="https://x.com/00alpius/status/2132553596126515569"><div><b>Um lutador entra na arena na penumbra</b></div></a><a href="https://x.com/00alpius"><div><sub>@00alpius</sub></div></a><a href="usecases/pt/114-a-fighter-enters-a-dim-arena.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-115"></a><a href="usecases/pt/115-a-glowing-duel-in-a-dark-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bab8570a90bf6c8933e3.gif" alt="Duelo luminoso em um salão escuro" width="100%"></a><br><a href="https://x.com/kiuzyx/status/2132536879178534923"><div><b>Duelo luminoso em um salão escuro</b></div></a><a href="https://x.com/kiuzyx"><div><sub>@kiuzyx</sub></div></a><a href="usecases/pt/115-a-glowing-duel-in-a-dark-hall.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-116"></a><a href="usecases/pt/116-circling-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ae6209cbac68d47f038.gif" alt="A câmera contorna dois lutadores" width="100%"></a><br><a href="https://x.com/WuxiaRocks/status/2132318536609702377"><div><b>A câmera contorna dois lutadores</b></div></a><a href="https://x.com/WuxiaRocks"><div><sub>@WuxiaRocks</sub></div></a><a href="usecases/pt/116-circling-two-fighters.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-117"></a><a href="usecases/pt/117-a-chef-wields-a-flaming-wok.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/74050c1d949916209a4f.gif" alt="Um chef empunha uma wok em chamas" width="100%"></a><br><a href="https://x.com/TechieBySA/status/2132584999790735855"><div><b>Um chef empunha uma wok em chamas</b></div></a><a href="https://x.com/TechieBySA"><div><sub>@TechieBySA</sub></div></a><a href="usecases/pt/117-a-chef-wields-a-flaming-wok.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-118"></a><a href="usecases/pt/118-a-clock-staff-against-stone-fists.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/222cc00c0070faf6d1fa.gif" alt="Um cajado com relógio contra punhos de pedra" width="100%"></a><br><a href="https://x.com/RowanKloos/status/2132562104724946969"><div><b>Um cajado com relógio contra punhos de pedra</b></div></a><a href="https://x.com/RowanKloos"><div><sub>@RowanKloos</sub></div></a><a href="usecases/pt/118-a-clock-staff-against-stone-fists.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-119"></a><a href="usecases/pt/119-a-desert-fight-against-machines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22a30062184efd4d3049.gif" alt="Uma luta contra máquinas no deserto" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132604541275414867"><div><b>Uma luta contra máquinas no deserto</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/pt/119-a-desert-fight-against-machines.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-120"></a><a href="usecases/pt/120-a-fight-in-a-hotel-corridor.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6f95af970bbecc07bdd8.gif" alt="Briga no corredor de um hotel" width="100%"></a><br><a href="https://x.com/DataChaz/status/2132573568601133361"><div><b>Briga no corredor de um hotel</b></div></a><a href="https://x.com/DataChaz"><div><sub>@DataChaz</sub></div></a><a href="usecases/pt/120-a-fight-in-a-hotel-corridor.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-121"></a><a href="usecases/pt/121-a-wooden-floor-breaks-in-a-duel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/154ca50d98a7cc8bb743.gif" alt="O piso de madeira se rompe no duelo" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132371890203513311"><div><b>O piso de madeira se rompe no duelo</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/pt/121-a-wooden-floor-breaks-in-a-duel.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-122"></a><a href="usecases/pt/122-a-blast-cuts-from-ink-to-orbit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76f6a73ad57605554fe1.gif" alt="Uma explosão do papel ao espaço" width="100%"></a><br><a href="https://x.com/nanyuan0412/status/2132500804649271638"><div><b>Uma explosão do papel ao espaço</b></div></a><a href="https://x.com/nanyuan0412"><div><sub>@nanyuan0412</sub></div></a><a href="usecases/pt/122-a-blast-cuts-from-ink-to-orbit.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-123"></a><a href="usecases/pt/123-a-badminton-rally.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34d394ee04dae3b29d5f.gif" alt="Uma troca de golpes no badminton" width="100%"></a><br><a href="https://x.com/TechTalkNAVI/status/2132321309770256653"><div><b>Uma troca de golpes no badminton</b></div></a><a href="https://x.com/TechTalkNAVI"><div><sub>@TechTalkNAVI</sub></div></a><a href="usecases/pt/123-a-badminton-rally.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-124"></a><a href="usecases/pt/124-a-fight-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/505c817b803608ce5b05.gif" alt="Uma luta na chuva" width="100%"></a><br><a href="https://x.com/hazemoriartyy/status/2132583557944213704"><div><b>Uma luta na chuva</b></div></a><a href="https://x.com/hazemoriartyy"><div><sub>@hazemoriartyy</sub></div></a><a href="usecases/pt/124-a-fight-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-125"></a><a href="usecases/pt/125-a-continuous-take-in-a-boathouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbf439fd3615889e8f68.gif" alt="Um plano-sequência em um galpão de barcos" width="100%"></a><br><a href="https://x.com/HBCoop_/status/2132219829042258103"><div><b>Um plano-sequência em um galpão de barcos</b></div></a><a href="https://x.com/HBCoop_"><div><sub>@HBCoop_</sub></div></a><a href="usecases/pt/125-a-continuous-take-in-a-boathouse.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-126"></a><a href="usecases/pt/126-two-fights-in-drawn-and-rendered-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f3e4cfa45e814434d3fe.gif" alt="Duas lutas, uma desenhada e outra renderizada" width="100%"></a><br><a href="https://x.com/Ryan_blake_ai/status/2132507278687584681"><div><b>Duas lutas, uma desenhada e outra renderizada</b></div></a><a href="https://x.com/Ryan_blake_ai"><div><sub>@Ryan_blake_ai</sub></div></a><a href="usecases/pt/126-two-fights-in-drawn-and-rendered-styles.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-127"></a><a href="usecases/pt/127-a-ninja-runs-through-flames.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c8231922ef38b8aa34a5.gif" alt="Um ninja corre entre as chamas" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132309609742483939"><div><b>Um ninja corre entre as chamas</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/pt/127-a-ninja-runs-through-flames.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-128"></a><a href="usecases/pt/128-a-duel-on-a-flooded-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2a8f40ff930c70931e09.gif" alt="Um duelo em uma cobertura alagada" width="100%"></a><br><a href="https://x.com/minchoi/status/2132570813274771690"><div><b>Um duelo em uma cobertura alagada</b></div></a><a href="https://x.com/minchoi"><div><sub>@minchoi</sub></div></a><a href="usecases/pt/128-a-duel-on-a-flooded-rooftop.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-129"></a><a href="usecases/pt/129-chasing-a-ball-without-a-cut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f20fa763ea5e35cc8b33.gif" alt="Atrás de uma bola sem cortes" width="100%"></a><br><a href="https://x.com/whorange__/status/2132542835513864408"><div><b>Atrás de uma bola sem cortes</b></div></a><a href="https://x.com/whorange__"><div><sub>@whorange__</sub></div></a><a href="usecases/pt/129-chasing-a-ball-without-a-cut.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-130"></a><a href="usecases/pt/130-a-server-dodges-blows-with-a-bowl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01c1880bc9666013b7b6.gif" alt="Um garçom se esquiva com uma tigela na mão" width="100%"></a><br><a href="https://x.com/plusxbt/status/2132628169283010602"><div><b>Um garçom se esquiva com uma tigela na mão</b></div></a><a href="https://x.com/plusxbt"><div><sub>@plusxbt</sub></div></a><a href="usecases/pt/130-a-server-dodges-blows-with-a-bowl.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-131"></a><a href="usecases/pt/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0998bb8edfcaa81cd892.gif" alt="Espadachim de trança no telhado ao pôr do sol" width="100%"></a><br><a href="https://x.com/SteticIA/status/2132563187778068758"><div><b>Espadachim de trança no telhado ao pôr do sol</b></div></a><a href="https://x.com/SteticIA"><div><sub>@SteticIA</sub></div></a><a href="usecases/pt/131-a-braided-swordswoman-on-a-sunset-rooftop.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-132"></a><a href="usecases/pt/132-a-stone-shell-forms-around-a-boy.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/526bb0ad54b79689ca61.gif" alt="Uma casca de pedra envolve um menino" width="100%"></a><br><a href="https://x.com/dinggenius2202/status/2132525496625983970"><div><b>Uma casca de pedra envolve um menino</b></div></a><a href="https://x.com/dinggenius2202"><div><sub>@dinggenius2202</sub></div></a><a href="usecases/pt/132-a-stone-shell-forms-around-a-boy.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-133"></a><a href="usecases/pt/133-red-gloves-in-the-ring.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/47dde4a4b12e5dd9d151.gif" alt="Luvas vermelhas no ringue" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132629367369204014"><div><b>Luvas vermelhas no ringue</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/pt/133-red-gloves-in-the-ring.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-134"></a><a href="usecases/pt/134-a-witch-fights-a-giant-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/eaf46336ecd4694e433e.gif" alt="Uma bruxa luta contra um gigante na chuva" width="100%"></a><br><a href="https://x.com/Genzoh1/status/2132622044114395180"><div><b>Uma bruxa luta contra um gigante na chuva</b></div></a><a href="https://x.com/Genzoh1"><div><sub>@Genzoh1</sub></div></a><a href="usecases/pt/134-a-witch-fights-a-giant-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-135"></a><a href="usecases/pt/135-a-motorbike-squeezes-past-a-tram.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/51214e41698243504d84.gif" alt="Uma moto passa rente a um bonde" width="100%"></a><br><a href="https://x.com/soniacuts/status/2132595388356153442"><div><b>Uma moto passa rente a um bonde</b></div></a><a href="https://x.com/soniacuts"><div><sub>@soniacuts</sub></div></a><a href="usecases/pt/135-a-motorbike-squeezes-past-a-tram.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-136"></a><a href="usecases/pt/136-tracking-a-skater-downhill.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/aa25fe2342928853a976.gif" alt="A câmera acompanha um skatista ladeira abaixo" width="100%"></a><br><a href="https://x.com/Thiagorguez/status/2132560431034360000"><div><b>A câmera acompanha um skatista ladeira abaixo</b></div></a><a href="https://x.com/Thiagorguez"><div><sub>@Thiagorguez</sub></div></a><a href="usecases/pt/136-tracking-a-skater-downhill.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-137"></a><a href="usecases/pt/137-a-chase-through-a-noodle-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/6145e8ecee23d8dc5705.gif" alt="Perseguição em um restaurante de macarrão" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132494095604166842"><div><b>Perseguição em um restaurante de macarrão</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/pt/137-a-chase-through-a-noodle-shop.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-138"></a><a href="usecases/pt/138-a-forest-creature-faces-a-knife.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d56bb56a9a96053652cf.gif" alt="Uma criatura da floresta diante de uma faca" width="100%"></a><br><a href="https://x.com/wakawakkachan/status/2132444075131609189"><div><b>Uma criatura da floresta diante de uma faca</b></div></a><a href="https://x.com/wakawakkachan"><div><sub>@wakawakkachan</sub></div></a><a href="usecases/pt/138-a-forest-creature-faces-a-knife.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-139"></a><a href="usecases/pt/139-a-sword-arc-through-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ad9bf4df1227ba46b569.gif" alt="Uma espada traça um arco pela cidade destruída" width="100%"></a><br><a href="https://x.com/morpphhhaw/status/2132539905318305944"><div><b>Uma espada traça um arco pela cidade destruída</b></div></a><a href="https://x.com/morpphhhaw"><div><sub>@morpphhhaw</sub></div></a><a href="usecases/pt/139-a-sword-arc-through-a-ruined-city.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-140"></a><a href="usecases/pt/140-flaming-fists-against-black-claws.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/60b356e313d166088644.gif" alt="Punhos em chamas contra garras negras" width="100%"></a><br><a href="https://x.com/naoyuki_okada/status/2132385705469129187"><div><b>Punhos em chamas contra garras negras</b></div></a><a href="https://x.com/naoyuki_okada"><div><sub>@naoyuki_okada</sub></div></a><a href="usecases/pt/140-flaming-fists-against-black-claws.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-141"></a><a href="usecases/pt/141-a-rooftop-duel-from-manga-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34e5fb886b49331adc40.gif" alt="Dos quadrinhos ao duelo no telhado" width="100%"></a><br><a href="https://x.com/wandermist/status/2132584862657736997"><div><b>Dos quadrinhos ao duelo no telhado</b></div></a><a href="https://x.com/wandermist"><div><sub>@wandermist</sub></div></a><a href="usecases/pt/141-a-rooftop-duel-from-manga-panels.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-142"></a><a href="usecases/pt/142-a-white-creature-on-the-grass.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/10de8c4e38b61e06978c.gif" alt="Uma criatura branca na grama" width="100%"></a><br><a href="https://x.com/YapayZekaSerisi/status/2132564960748433773"><div><b>Uma criatura branca na grama</b></div></a><a href="https://x.com/YapayZekaSerisi"><div><sub>@YapayZekaSerisi</sub></div></a><a href="usecases/pt/142-a-white-creature-on-the-grass.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-143"></a><a href="usecases/pt/143-a-clash-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2cafe864d9d6eb0103f7.gif" alt="Confronto entre arranha-céus" width="100%"></a><br><a href="https://x.com/Artsvisiongb/status/2132559928028287035"><div><b>Confronto entre arranha-céus</b></div></a><a href="https://x.com/Artsvisiongb"><div><sub>@Artsvisiongb</sub></div></a><a href="usecases/pt/143-a-clash-between-high-rise-buildings.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-game"></a>
+
 ## 🎮 Conceitos de jogos e veículos
 
-<a id="case-47"></a>
-### Caso 47: [Conceito de jogo com uma caçadora de recompensas](https://x.com/NyaiiBubu/status/2111040233387200905) (por [@NyaiiBubu](https://x.com/NyaiiBubu))
-
-**Use o vídeo como referência de cena para um trailer que combine ação e diálogo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/video-96e6493c7d87.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D05/poster-96e6493c7d87.jpg" alt="Conceito de jogo com uma caçadora de recompensas" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-48"></a>
-### Caso 48: [Um carro voador sobe uma rampa noturna gigante](https://x.com/higgsfield_ai/status/2110937478492479783) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Estude o movimento do veículo e o enquadramento numa rampa gigante.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/video-9f0ea0939850.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D29/poster-9f0ea0939850.jpg" alt="Um carro voador sobe uma rampa noturna gigante" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-49"></a>
-### Caso 49: [Um carro esportivo corre pela estrada costeira](https://x.com/higgsfield_ai/status/2110928479734964409) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Examine câmera de perseguição, iluminação e sobreposições de painel num conceito de corrida.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/video-94729ec66a60.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D31/poster-94729ec66a60.jpg" alt="Um carro esportivo corre pela estrada costeira" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-50"></a>
-### Caso 50: [Um caça atravessa um ambiente de ilhas](https://x.com/higgsfield_ai/status/2110925937634410612) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Examine movimento de câmera de voo e composição de interface de jogo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/video-06b6b22e3e0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D33/poster-06b6b22e3e0e.jpg" alt="Um caça atravessa um ambiente de ilhas" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-51"></a>
-### Caso 51: [Um personagem plana entre ilhas flutuantes](https://x.com/higgsfield_ai/status/2110922885141606859) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Estude transições de espaços estreitos para vistas aéreas amplas num conceito em terceira pessoa.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/video-41fca9f81d16.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D35/poster-41fca9f81d16.jpg" alt="Um personagem plana entre ilhas flutuantes" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-52"></a>
-### Caso 52: [Um conceito de corrida de motos acompanha o piloto](https://x.com/higgsfield_ai/status/2110915957833248859) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Examine animação da moto, distância da câmera e iluminação da pista.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/video-6fbf86005055.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D38/poster-6fbf86005055.jpg" alt="Um conceito de corrida de motos acompanha o piloto" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-53"></a>
-### Caso 53: [Uma sequência de tiro no porto em primeira pessoa](https://x.com/higgsfield_ai/status/2110905436371370009) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Copie o briefing tático cronometrado para definir um alvo visual de quinze segundos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/video-d66668c4a4fe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D41/poster-d66668c4a4fe.jpg" alt="Uma sequência de tiro no porto em primeira pessoa" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/higgsfield_ai/status/2110906696851955916)
-
-```
-15-second horizontal 16:9 1080p first-person gameplay recording of a competitive 5v5 tactical shooter in team elimination mode, captured straight from a PC screen. Modern next-gen competitive shooter graphics: bright, clean, readable daylight, crisp PBR materials, high frame rate, sharp image. Pure first-person view: the player's hands in purple tactical gloves hold an original assault rifle with a flashy custom skin of hot-pink and teal graffiti patterns, positioned in the lower right of the frame. Clean screen with the HUD turned off: the only on-screen element is a small green crosshair in the center. There is no minimap, no kill feed, no health, ammo or money counters, no timer and no banners. Snappy competitive movement with quick peeks, crouching, strafing and precise flicks. The whole video is one continuous round with no cinematic cuts.
-
-Setting: a sunny Asian harbor market district at midday, an original competitive map. There are narrow alleys between stacked, faded red, blue and yellow shipping containers, sun-bleached concrete, stalls with colorful canvas tarps and hanging paper lanterns, food carts, wooden crates and fish barrels, metal stairs and catwalks, corrugated metal walls, an open harbor basin of deep blue-green water with moored wooden fishing boats and floating pontoons, cranes on the docks in the background, and colorful painted shop signs made of abstract shapes, not letters. Bright high sun, clear blue sky with a few clouds, hard crisp shadows, seagulls in the distance and sunlight glittering on the water.
-
-[00:00–00:02] The player strafes out from behind a shipping container, flicks onto an enemy soldier at the alley entrance and drops him with a short burst. The enemy ragdolls onto the concrete.
-[00:02–00:04] He sprints along the containers, wide-swings around a stack of crates and drops an enemy hiding behind them with a quick two-shot tap.
-[00:04–00:06] He jiggle-peeks the corner of a market stall and lands a clean headshot on an enemy on the catwalk.
-[00:06–00:08] He hops down from the pier onto a floating wooden pontoon at the edge of the harbor basin and casually reloads with a fast magazine swap while moving along the planks.
-[00:08–00:10] He advances along the pontoons between moored wooden fishing boats and taps an enemy standing on a boat deck. The body ragdolls off the deck and drops into the water with a splash.
-[00:10–00:11] He throws a smoke grenade ahead onto the dock. It bounces across the wooden planks, then pops, and thick grey smoke spreads over the pier in the sunlight.
-[00:11–00:13] Two enemies push out of the smoke along the dock. He sprays and taps them down; bullet impacts kick up wood splinters from the planks and small splashes in the water. Both enemies ragdoll onto the dock.
-[00:13–00:15] The round is won. Standing alone on the pontoon in the middle of the harbor, he glances down at the sunlit water lapping against the boards, then looks back up and inspects his rifle with a stylish flip animation.
-
-Style: authentic competitive esports gameplay footage that looks like a real ranked match caught on stream, with confident, clean play. Readable action, stable first-person camera with natural view bob and recoil, sharp, high detail, bright saturated daylight colors. No real-world text, no words, no brand logos, no watermark, no IP characters or maps.
-
-Audio: competitive shooter sound design, with punchy rifle bursts with echo off the containers, shell casings clinking on concrete and wood, footsteps on concrete and hollow wooden planks, bullet impacts on wood and metal with small water splashes, a smoke grenade hiss, a crisp magazine reload, seagulls, lapping water against the boats, distant harbor horns and a short round-win sting at the end. No dialogue.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-54"></a>
-### Caso 54: [Carros voadores cruzam uma cidade do futuro](https://x.com/YapayZekaSerisi/status/2111104253817155607) (por [@YapayZekaSerisi](https://x.com/YapayZekaSerisi))
-
-**Examine transições entre direção na rua, voo e pontos de referência urbanos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/video-78d337068f01.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D72/poster-78d337068f01.jpg" alt="Carros voadores cruzam uma cidade do futuro" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-55"></a>
-### Caso 55: [A polícia persegue um carro voador pela cidade](https://x.com/higgsfield_ai/status/2111235977406763103) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Examine como uma câmera de perseguição combina trânsito terrestre com movimento de voo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/video-d291f74977e7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D73/poster-d291f74977e7.jpg" alt="A polícia persegue um carro voador pela cidade" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-56"></a>
-### Caso 56: [Um conceito de direção costeira passa a voo de helicóptero](https://x.com/frameo_ai/status/2111097408633639000) (por [@frameo_ai](https://x.com/frameo_ai))
-
-**Examine transições entre veículo, personagem caminhando e sequência aérea.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/video-31d433ad4429.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D87/poster-31d433ad4429.jpg" alt="Um conceito de direção costeira passa a voo de helicóptero" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-91"></a>
-### Caso 91: [Uma cena de corrida de fórmula ao estilo LEGO](https://x.com/YaseenK7212/status/2111543022001279047) (por [@YaseenK7212](https://x.com/YaseenK7212))
-
-**Estude a cobertura de uma corrida com um piloto em minifigura, ângulos à beira da pista e planos próximos do carro.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/video-a4735e7348c9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111543022001279047/poster-a4735e7348c9.jpg" alt="Uma cena de corrida de fórmula ao estilo LEGO" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-144"></a><a href="usecases/pt/144-an-earthworm-in-a-helmet.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71fc6e17733424f893c7.gif" alt="Uma minhoca de capacete" width="100%"></a><br><a href="https://x.com/felixsanzm/status/2132172065528828033"><div><b>Uma minhoca de capacete</b></div></a><a href="https://x.com/felixsanzm"><div><sub>@felixsanzm</sub></div></a><a href="usecases/pt/144-an-earthworm-in-a-helmet.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-145"></a><a href="usecases/pt/145-movement-in-a-miniature-game-world.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7060a3fe07f855a24a0c.gif" alt="Movimento no mundo em miniatura de um jogo" width="100%"></a><br><a href="https://x.com/Kashiko_AIart/status/2132237124632215938"><div><b>Movimento no mundo em miniatura de um jogo</b></div></a><a href="https://x.com/Kashiko_AIart"><div><sub>@Kashiko_AIart</sub></div></a><a href="usecases/pt/145-movement-in-a-miniature-game-world.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-146"></a><a href="usecases/pt/146-dialogue-in-a-moonlit-forest-cutscene.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/80f360eb949654c1adac.gif" alt="Diálogo de jogo na floresta ao luar" width="100%"></a><br><a href="https://x.com/nova_bugapuga/status/2132305458228777437"><div><b>Diálogo de jogo na floresta ao luar</b></div></a><a href="https://x.com/nova_bugapuga"><div><sub>@nova_bugapuga</sub></div></a><a href="usecases/pt/146-dialogue-in-a-moonlit-forest-cutscene.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-147"></a><a href="usecases/pt/147-an-unarmoured-player-meets-the-boss.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/643b1926ef3010474af5.gif" alt="Um jogador sem armadura encontra o chefão" width="100%"></a><br><a href="https://x.com/yuliaisc/status/2132610037788934479"><div><b>Um jogador sem armadura encontra o chefão</b></div></a><a href="https://x.com/yuliaisc"><div><sub>@yuliaisc</sub></div></a><a href="usecases/pt/147-an-unarmoured-player-meets-the-boss.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-animation"></a>
+
 ## 🎨 Animação e personagens estilizados
 
-<a id="case-57"></a>
-### Caso 57: [Clipe ilustrado com trechos de imagem real](https://x.com/IntLab0000/status/2111016713869463957) (por [@IntLab0000](https://x.com/IntLab0000))
-
-**Estude como um videoclipe finalizado combina estilos e motivos emocionais recorrentes.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/video-32d9ded7f2d0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D10/poster-32d9ded7f2d0.jpg" alt="Clipe ilustrado com trechos de imagem real" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-58"></a>
-### Caso 58: [Uma avó encontra um pequeno dragão de massinha](https://x.com/higgsfield_ai/status/2110927330390790226) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Estude interação de personagens e materiais numa animação curta de cozinha.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/video-1098bee49c56.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D32/poster-1098bee49c56.jpg" alt="Uma avó encontra um pequeno dragão de massinha" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-59"></a>
-### Caso 59: [Um cozinheiro anime trabalha num mercado noturno](https://x.com/higgsfield_ai/status/2110922265340891255) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Examine ações das mãos, objetos e iluminação numa sequência culinária estilizada.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/video-a89dc333a50c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D36/poster-a89dc333a50c.jpg" alt="Um cozinheiro anime trabalha num mercado noturno" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-60"></a>
-### Caso 60: [Lutadores em miniatura numa batalha stop motion](https://x.com/higgsfield_ai/status/2110910617574121905) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Estude como a escala reduzida e o estilo stop motion moldam uma sequência de ação.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/video-0096a333b2d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D40/poster-0096a333b2d9.jpg" alt="Lutadores em miniatura numa batalha stop motion" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-61"></a>
-### Caso 61: [Uma garota dorme sobre uma lua crescente luminosa](https://x.com/minuitIA/status/2110823653336027226) (por [@minuitIA](https://x.com/minuitIA))
-
-**Examine um motivo decorativo de iluminação e movimento suave da personagem.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/video-cadca8a36e4a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D49/poster-cadca8a36e4a.jpg" alt="Uma garota dorme sobre uma lua crescente luminosa" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-62"></a>
-### Caso 62: [Pedestres participam de um flash mob num cruzamento](https://x.com/seisei_ai_1st/status/2110790316584562789) (por [@seisei_ai_1st](https://x.com/seisei_ai_1st))
-
-**Examine movimento coletivo, distribuição espacial e mudanças de perspectiva numa dança de rua.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/video-0f0e0bc769b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D54/poster-0f0e0bc769b1.jpg" alt="Pedestres participam de um flash mob num cruzamento" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-63"></a>
-### Caso 63: [Espadachins anime duelam sob nuvens de tempestade](https://x.com/Dani__oros/status/2110790297458544971) (por [@Dani__oros](https://x.com/Dani__oros))
-
-**Estude silhuetas claras e interação de lâminas numa luta estilizada.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/video-28acdf9e07a3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D55/poster-28acdf9e07a3.jpg" alt="Espadachins anime duelam sob nuvens de tempestade" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-64"></a>
-### Caso 64: [Um grupo dança num palco em preto e branco](https://x.com/MO_IAI/status/2110784427408105640) (por [@MO_IAI](https://x.com/MO_IAI))
-
-**Estude coreografia e iluminação com a cor removida da cena.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/video-0bf2843739e2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D57/poster-0bf2843739e2.jpg" alt="Um grupo dança num palco em preto e branco" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-65"></a>
-### Caso 65: [Um esquilo brinca com neve na floresta](https://x.com/fAIkout/status/2110768302851342454) (por [@fAIkout](https://x.com/fAIkout))
-
-**Estude movimento animal expressivo e um estilo animado suave consistente.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/video-c2c730ddad9a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D62/poster-c2c730ddad9a.jpg" alt="Um esquilo brinca com neve na floresta" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-66"></a>
-### Caso 66: [Uma figura de vermelho atravessa um mundo de doces](https://x.com/jji1jj/status/2111165487648301173) (por [@jji1jj](https://x.com/jji1jj))
-
-**Estude movimento estilizado de personagem diante de formas feitas de confeitaria.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/video-f533cc90221d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D71/poster-f533cc90221d.jpg" alt="Uma figura de vermelho atravessa um mundo de doces" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-67"></a>
-### Caso 67: [Um gato branco coroado come curry](https://x.com/craftcapitallab/status/2111200513924731150) (por [@craftcapitallab](https://x.com/craftcapitallab))
-
-**Estude como figurino, comida e expressão sustentam uma vinheta de personagem animal.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/video-0c65da3cad85.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D77/poster-0c65da3cad85.jpg" alt="Um gato branco coroado come curry" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-89"></a>
-### Caso 89: [Um guarda-chuva vermelho numa cena animada de chuva](https://x.com/mito_ai_la/status/2111725893022572806) (por [@mito_ai_la](https://x.com/mito_ai_la))
-
-**Acompanhe um personagem animado entre movimentos do guarda-chuva, poças e a revelação de um arco-íris.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/video-ad1e13af43ce.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111725893022572806/poster-ad1e13af43ce.jpg" alt="Um guarda-chuva vermelho numa cena animada de chuva" height="280"></a>
-</p>
-
-<sub>2026-10-18</sub>
-
----
-
-<a id="case-90"></a>
-### Caso 90: [Uma criança segura uma estrela numa noite pintada](https://x.com/soulful__ai/status/2111402558329880874) (por [@soulful__ai](https://x.com/soulful__ai))
-
-**Explore uma cena estilizada com um personagem, uma estrela brilhante e texturas em espiral no céu noturno.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/video-4d7f692d1753.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111402558329880874/poster-4d7f692d1753.jpg" alt="Uma criança segura uma estrela numa noite pintada" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-148"></a><a href="usecases/pt/148-a-romantic-comedy-from-manga.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd16da0aa70338f54167.gif" alt="Uma comédia romântica a partir de um mangá" width="100%"></a><br><a href="https://x.com/axultan/status/2132441935650672660"><div><b>Uma comédia romântica a partir de um mangá</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/pt/148-a-romantic-comedy-from-manga.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-149"></a><a href="usecases/pt/149-drawing-a-jump-with-motion-smears.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a2b233ef04ec60e4275f.gif" alt="Um salto desenhado com borrões de movimento" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132286174949695669"><div><b>Um salto desenhado com borrões de movimento</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/pt/149-drawing-a-jump-with-motion-smears.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-150"></a><a href="usecases/pt/150-a-schoolboy-lifts-off-his-own-head.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42403a57eb07a5afb250.gif" alt="Um estudante tira a própria cabeça" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132536691261120653"><div><b>Um estudante tira a própria cabeça</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/pt/150-a-schoolboy-lifts-off-his-own-head.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-151"></a><a href="usecases/pt/151-neon-headlights-after-dark.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d64b4f4d0616007146de.gif" alt="Faróis de neon à noite" width="100%"></a><br><a href="https://x.com/0xInk_/status/2132509583394656572"><div><b>Faróis de neon à noite</b></div></a><a href="https://x.com/0xInk_"><div><sub>@0xInk_</sub></div></a><a href="usecases/pt/151-neon-headlights-after-dark.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-152"></a><a href="usecases/pt/152-a-surreal-haircut.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87caf30cba73feb129c8.gif" alt="Um corte de cabelo surreal" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132568781553615057"><div><b>Um corte de cabelo surreal</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/pt/152-a-surreal-haircut.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-153"></a><a href="usecases/pt/153-a-punch-scatters-a-rocky-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cadeb7886d84ed8717ca.gif" alt="Um soco espalha pedaços de rocha" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132493513162182793"><div><b>Um soco espalha pedaços de rocha</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/pt/153-a-punch-scatters-a-rocky-landscape.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-154"></a><a href="usecases/pt/154-a-shield-against-a-horned-fighter.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/475bca499c47f4cb9fae.gif" alt="Um escudo contra um lutador com chifres" width="100%"></a><br><a href="https://x.com/SarcasticAnnabe/status/2132531434661585395"><div><b>Um escudo contra um lutador com chifres</b></div></a><a href="https://x.com/SarcasticAnnabe"><div><sub>@SarcasticAnnabe</sub></div></a><a href="usecases/pt/154-a-shield-against-a-horned-fighter.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-155"></a><a href="usecases/pt/155-a-paper-dragon-in-a-library.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cd7e94ef9ea70a6a1d1a.gif" alt="Um dragão de papel na biblioteca" width="100%"></a><br><a href="https://x.com/maarcoofdezz/status/2132527869117288738"><div><b>Um dragão de papel na biblioteca</b></div></a><a href="https://x.com/maarcoofdezz"><div><sub>@maarcoofdezz</sub></div></a><a href="usecases/pt/155-a-paper-dragon-in-a-library.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-156"></a><a href="usecases/pt/156-a-skateboard-flies-into-space.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e90d0c6c64de86c74625.gif" alt="Um skate voa para o espaço" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132508682747261372"><div><b>Um skate voa para o espaço</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/pt/156-a-skateboard-flies-into-space.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-157"></a><a href="usecases/pt/157-one-fight-in-four-art-styles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0aa2f62c854b5bb226d9.gif" alt="Uma luta em quatro estilos de arte" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132283942942490890"><div><b>Uma luta em quatro estilos de arte</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/pt/157-one-fight-in-four-art-styles.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-158"></a><a href="usecases/pt/158-a-sword-fight-against-a-round-window.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ee8927e2330cd595d448.gif" alt="Luta de espadas diante de uma janela redonda" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132493524759392746"><div><b>Luta de espadas diante de uma janela redonda</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/pt/158-a-sword-fight-against-a-round-window.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-159"></a><a href="usecases/pt/159-a-tennis-rally-in-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30cdced1d77b16fc12aa.gif" alt="Uma troca de bolas no tênis em quadrinhos" width="100%"></a><br><a href="https://x.com/NiphermeDave/status/2132540356860239877"><div><b>Uma troca de bolas no tênis em quadrinhos</b></div></a><a href="https://x.com/NiphermeDave"><div><sub>@NiphermeDave</sub></div></a><a href="usecases/pt/159-a-tennis-rally-in-panels.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-160"></a><a href="usecases/pt/160-a-girl-and-a-moss-covered-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/03589a9aa6e806c7d987.gif" alt="Uma menina e um gigante coberto de musgo" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132275829933748474"><div><b>Uma menina e um gigante coberto de musgo</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/pt/160-a-girl-and-a-moss-covered-giant.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-161"></a><a href="usecases/pt/161-a-cartoon-leap-through-spirals-of-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/010e214e8e49b3824125.gif" alt="Um salto animado entre espirais de cor" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2132524307993804834"><div><b>Um salto animado entre espirais de cor</b></div></a><a href="https://x.com/Agonyframe"><div><sub>@Agonyframe</sub></div></a><a href="usecases/pt/161-a-cartoon-leap-through-spirals-of-colour.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-162"></a><a href="usecases/pt/162-a-skater-delivers-a-present.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dbe154a16b0c34072610.gif" alt="Um skatista entrega um presente" width="100%"></a><br><a href="https://x.com/xmliisu/status/2132537708069503259"><div><b>Um skatista entrega um presente</b></div></a><a href="https://x.com/xmliisu"><div><sub>@xmliisu</sub></div></a><a href="usecases/pt/162-a-skater-delivers-a-present.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-163"></a><a href="usecases/pt/163-a-fight-in-a-swimming-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e19dd50bbcf70ebe866f.gif" alt="Uma luta na piscina" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132459490075164842"><div><b>Uma luta na piscina</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/pt/163-a-fight-in-a-swimming-pool.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-164"></a><a href="usecases/pt/164-a-sketch-meets-an-eraser.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1751a680dee31eca477.gif" alt="Um esboço encontra uma borracha" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132188550330474760"><div><b>Um esboço encontra uma borracha</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/pt/164-a-sketch-meets-an-eraser.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-165"></a><a href="usecases/pt/165-an-underwater-battle-set-to-music.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/17b3b2c56e71289bbdda.gif" alt="Batalha subaquática ao som da música" width="100%"></a><br><a href="https://x.com/Timeless_aiart/status/2132557376536625293"><div><b>Batalha subaquática ao som da música</b></div></a><a href="https://x.com/Timeless_aiart"><div><sub>@Timeless_aiart</sub></div></a><a href="usecases/pt/165-an-underwater-battle-set-to-music.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-166"></a><a href="usecases/pt/166-a-giant-creature-against-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b95784ed0ca1eaaacec1.gif" alt="Uma criatura gigante diante da Lua" width="100%"></a><br><a href="https://x.com/axultan/status/2132595875264487821"><div><b>Uma criatura gigante diante da Lua</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/pt/166-a-giant-creature-against-the-moon.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-167"></a><a href="usecases/pt/167-a-rock-band-in-red-light.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5f5e3c0e8e04f559d12.gif" alt="Uma banda de rock sob luz vermelha" width="100%"></a><br><a href="https://x.com/_3912657840/status/2132400205072875944"><div><b>Uma banda de rock sob luz vermelha</b></div></a><a href="https://x.com/_3912657840"><div><sub>@_3912657840</sub></div></a><a href="usecases/pt/167-a-rock-band-in-red-light.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-168"></a><a href="usecases/pt/168-a-chequered-arena-folds-into-a-spiral.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7a151f1fc894abbc1932.gif" alt="Uma arena quadriculada se dobra em espiral" width="100%"></a><br><a href="https://x.com/HAL2400_AI/status/2132376756342677575"><div><b>Uma arena quadriculada se dobra em espiral</b></div></a><a href="https://x.com/HAL2400_AI"><div><sub>@HAL2400_AI</sub></div></a><a href="usecases/pt/168-a-chequered-arena-folds-into-a-spiral.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-169"></a><a href="usecases/pt/169-from-a-supermarket-to-the-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d8f2b15ff3cf1cbb9c9c.gif" alt="Do supermercado à Lua" width="100%"></a><br><a href="https://x.com/madmadhere/status/2132616929206755554"><div><b>Do supermercado à Lua</b></div></a><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="usecases/pt/169-from-a-supermarket-to-the-moon.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-170"></a><a href="usecases/pt/170-a-cat-and-a-flying-plate-of-noodles.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/70eaf15dcc71d9e2447c.gif" alt="Um gato e um prato de macarrão voador" width="100%"></a><br><a href="https://x.com/GlitterPixely/status/2132308542375837805"><div><b>Um gato e um prato de macarrão voador</b></div></a><a href="https://x.com/GlitterPixely"><div><sub>@GlitterPixely</sub></div></a><a href="usecases/pt/170-a-cat-and-a-flying-plate-of-noodles.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-171"></a><a href="usecases/pt/171-a-yellow-jacket-in-a-dark-alley.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7207e483557f4ac1bcd.gif" alt="Uma jaqueta amarela em um beco escuro" width="100%"></a><br><a href="https://x.com/maxescu/status/2132501630784569854"><div><b>Uma jaqueta amarela em um beco escuro</b></div></a><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="usecases/pt/171-a-yellow-jacket-in-a-dark-alley.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-172"></a><a href="usecases/pt/172-a-floral-horror-portrait.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bbcc5df560c45d26476.gif" alt="Um retrato de terror com flores" width="100%"></a><br><a href="https://x.com/h_ashizawaJP/status/2132412001888657708"><div><b>Um retrato de terror com flores</b></div></a><a href="https://x.com/h_ashizawaJP"><div><sub>@h_ashizawaJP</sub></div></a><a href="usecases/pt/172-a-floral-horror-portrait.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-173"></a><a href="usecases/pt/173-a-paper-figure-discovers-depth.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/98620f6d70c7ac0d3757.gif" alt="Uma figura de papel descobre a profundidade" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132192164897796275"><div><b>Uma figura de papel descobre a profundidade</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/pt/173-a-paper-figure-discovers-depth.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-174"></a><a href="usecases/pt/174-a-race-to-catch-a-strawberry.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/170e006848eb36115115.gif" alt="Uma corrida para pegar um morango" width="100%"></a><br><a href="https://x.com/azed_ai/status/2132551195759951931"><div><b>Uma corrida para pegar um morango</b></div></a><a href="https://x.com/azed_ai"><div><sub>@azed_ai</sub></div></a><a href="usecases/pt/174-a-race-to-catch-a-strawberry.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-175"></a><a href="usecases/pt/175-a-cartoon-fight-on-a-coastal-road.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cc2aa178e38090cde7e1.gif" alt="Briga de desenho animado em uma estrada litorânea" width="100%"></a><br><a href="https://x.com/Qzoomer1/status/2132630438279573764"><div><b>Briga de desenho animado em uma estrada litorânea</b></div></a><a href="https://x.com/Qzoomer1"><div><sub>@Qzoomer1</sub></div></a><a href="usecases/pt/175-a-cartoon-fight-on-a-coastal-road.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-176"></a><a href="usecases/pt/176-a-landscape-painted-by-a-chase.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/23dcbacce888539c557d.gif" alt="Uma perseguição pinta a paisagem" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132607355749601280"><div><b>Uma perseguição pinta a paisagem</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/pt/176-a-landscape-painted-by-a-chase.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-177"></a><a href="usecases/pt/177-a-cherry-falls-past-the-city-lights.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/995218b9de0ccc8a564b.gif" alt="Uma cereja cai entre as luzes da cidade" width="100%"></a><br><a href="https://x.com/aoki_tosh/status/2132367872697795009"><div><b>Uma cereja cai entre as luzes da cidade</b></div></a><a href="https://x.com/aoki_tosh"><div><sub>@aoki_tosh</sub></div></a><a href="usecases/pt/177-a-cherry-falls-past-the-city-lights.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-178"></a><a href="usecases/pt/178-an-ink-dragon-leaves-the-drawing.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/65e7e88099976af8e8e4.gif" alt="Um dragão de tinta sai do desenho" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2132511152617775115"><div><b>Um dragão de tinta sai do desenho</b></div></a><a href="https://x.com/0xRhinoX"><div><sub>@0xRhinoX</sub></div></a><a href="usecases/pt/178-an-ink-dragon-leaves-the-drawing.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-179"></a><a href="usecases/pt/179-a-little-witch-and-a-black-cat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/48f14a7274e6198a35a4.gif" alt="Uma bruxinha e um gato preto" width="100%"></a><br><a href="https://x.com/vmontsur/status/2132535351151345714"><div><b>Uma bruxinha e um gato preto</b></div></a><a href="https://x.com/vmontsur"><div><sub>@vmontsur</sub></div></a><a href="usecases/pt/179-a-little-witch-and-a-black-cat.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-180"></a><a href="usecases/pt/180-a-dive-into-a-sunlit-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/905564562ffab17e98bd.gif" alt="Um mergulho na piscina ensolarada" width="100%"></a><br><a href="https://x.com/ponzponz15/status/2132335026973077788"><div><b>Um mergulho na piscina ensolarada</b></div></a><a href="https://x.com/ponzponz15"><div><sub>@ponzponz15</sub></div></a><a href="usecases/pt/180-a-dive-into-a-sunlit-pool.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-181"></a><a href="usecases/pt/181-a-robot-eye-lights-up-in-the-sand.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3810e7a33a260c1bb35b.gif" alt="Um olho robótico se acende na areia" width="100%"></a><br><a href="https://x.com/mattknowsai/status/2132596002020565474"><div><b>Um olho robótico se acende na areia</b></div></a><a href="https://x.com/mattknowsai"><div><sub>@mattknowsai</sub></div></a><a href="usecases/pt/181-a-robot-eye-lights-up-in-the-sand.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-182"></a><a href="usecases/pt/182-a-fox-on-a-watercolour-pier.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/20e8bbb48845232bdaa3.gif" alt="Uma raposa em um píer de aquarela" width="100%"></a><br><a href="https://x.com/TheKathAI/status/2132563678910374065"><div><b>Uma raposa em um píer de aquarela</b></div></a><a href="https://x.com/TheKathAI"><div><sub>@TheKathAI</sub></div></a><a href="usecases/pt/182-a-fox-on-a-watercolour-pier.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-183"></a><a href="usecases/pt/183-a-staff-cracks-the-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2470b7b05564b5ccf5bb.gif" alt="Um cajado racha o telhado" width="100%"></a><br><a href="https://x.com/gippp69/status/2132544114314842586"><div><b>Um cajado racha o telhado</b></div></a><a href="https://x.com/gippp69"><div><sub>@gippp69</sub></div></a><a href="usecases/pt/183-a-staff-cracks-the-rooftop.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-184"></a><a href="usecases/pt/184-a-swordsman-faces-a-boar-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/261346105a4788b4ece9.gif" alt="Um espadachim enfrenta um javali na neve" width="100%"></a><br><a href="https://x.com/NACHOS2D_/status/2132504297367548300"><div><b>Um espadachim enfrenta um javali na neve</b></div></a><a href="https://x.com/NACHOS2D_"><div><sub>@NACHOS2D_</sub></div></a><a href="usecases/pt/184-a-swordsman-faces-a-boar-in-the-snow.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-185"></a><a href="usecases/pt/185-a-rolling-sprint-on-the-track.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/88f60e1968dfb4e84e11.gif" alt="Uma arrancada com cambalhotas na pista" width="100%"></a><br><a href="https://x.com/dwlsdigital/status/2132590017495323097"><div><b>Uma arrancada com cambalhotas na pista</b></div></a><a href="https://x.com/dwlsdigital"><div><sub>@dwlsdigital</sub></div></a><a href="usecases/pt/185-a-rolling-sprint-on-the-track.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-186"></a><a href="usecases/pt/186-boxing-on-a-rooftop-court.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/af49d794725669b9b116.gif" alt="Boxe em uma quadra na cobertura" width="100%"></a><br><a href="https://x.com/opener_ai/status/2132319321284387221"><div><b>Boxe em uma quadra na cobertura</b></div></a><a href="https://x.com/opener_ai"><div><sub>@opener_ai</sub></div></a><a href="usecases/pt/186-boxing-on-a-rooftop-court.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-187"></a><a href="usecases/pt/187-a-dj-battle-at-the-turntable.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1437553d6ee1c0047d7.gif" alt="Batalha de DJs no toca-discos" width="100%"></a><br><a href="https://x.com/jboogx_creative/status/2132592613282959508"><div><b>Batalha de DJs no toca-discos</b></div></a><a href="https://x.com/jboogx_creative"><div><sub>@jboogx_creative</sub></div></a><a href="usecases/pt/187-a-dj-battle-at-the-turntable.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-188"></a><a href="usecases/pt/188-two-fighters-in-blocks-of-red-and-blue.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/259735d99776ff480a92.gif" alt="Dois lutadores em blocos de vermelho e azul" width="100%"></a><br><a href="https://x.com/luxaios/status/2132424594573390113"><div><b>Dois lutadores em blocos de vermelho e azul</b></div></a><a href="https://x.com/luxaios"><div><sub>@luxaios</sub></div></a><a href="usecases/pt/188-two-fighters-in-blocks-of-red-and-blue.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-189"></a><a href="usecases/pt/189-ramen-and-a-cat-under-lanterns.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/766522024102e4d4e026.gif" alt="Lámen e um gato sob as lanternas" width="100%"></a><br><a href="https://x.com/beamnxw/status/2132570109768081464"><div><b>Lámen e um gato sob as lanternas</b></div></a><a href="https://x.com/beamnxw"><div><sub>@beamnxw</sub></div></a><a href="usecases/pt/189-ramen-and-a-cat-under-lanterns.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-190"></a><a href="usecases/pt/190-from-sketched-combat-to-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93683797cce9c4aeefeb.gif" alt="Do esboço da luta à versão em cores" width="100%"></a><br><a href="https://x.com/N01ennn/status/2132539624979378490"><div><b>Do esboço da luta à versão em cores</b></div></a><a href="https://x.com/N01ennn"><div><sub>@N01ennn</sub></div></a><a href="usecases/pt/190-from-sketched-combat-to-colour.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-191"></a><a href="usecases/pt/191-red-against-flowing-ink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/287aa912dd363244787d.gif" alt="Vermelho em meio à tinta que escorre" width="100%"></a><br><a href="https://x.com/HiromasaRanku/status/2132528044418253251"><div><b>Vermelho em meio à tinta que escorre</b></div></a><a href="https://x.com/HiromasaRanku"><div><sub>@HiromasaRanku</sub></div></a><a href="usecases/pt/191-red-against-flowing-ink.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-192"></a><a href="usecases/pt/192-a-shrine-maiden-faces-a-snowman.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ae0a52f48bb5bd5c9ebf.gif" alt="Uma sacerdotisa enfrenta um boneco de neve" width="100%"></a><br><a href="https://x.com/xc5_/status/2132615740662620219"><div><b>Uma sacerdotisa enfrenta um boneco de neve</b></div></a><a href="https://x.com/xc5_"><div><sub>@xc5_</sub></div></a><a href="usecases/pt/192-a-shrine-maiden-faces-a-snowman.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-193"></a><a href="usecases/pt/193-the-alarm-clock-runs-away.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b029cb4ca88ea704ff00.gif" alt="O despertador foge" width="100%"></a><br><a href="https://x.com/aialecs/status/2132606679674220551"><div><b>O despertador foge</b></div></a><a href="https://x.com/aialecs"><div><sub>@aialecs</sub></div></a><a href="usecases/pt/193-the-alarm-clock-runs-away.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-194"></a><a href="usecases/pt/194-a-dragon-dives-through-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5933d0c6f3879780ad5c.gif" alt="Um dragão mergulha entre as nuvens" width="100%"></a><br><a href="https://x.com/999toba/status/2132524187700941053"><div><b>Um dragão mergulha entre as nuvens</b></div></a><a href="https://x.com/999toba"><div><sub>@999toba</sub></div></a><a href="usecases/pt/194-a-dragon-dives-through-the-clouds.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-195"></a><a href="usecases/pt/195-a-rooftop-drum-solo-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7f3ae76bd2b3348c53c8.gif" alt="Solo de bateria no terraço ao pôr do sol" width="100%"></a><br><a href="https://x.com/naldzyul/status/2132517041269875128"><div><b>Solo de bateria no terraço ao pôr do sol</b></div></a><a href="https://x.com/naldzyul"><div><sub>@naldzyul</sub></div></a><a href="usecases/pt/195-a-rooftop-drum-solo-at-sunset.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-196"></a><a href="usecases/pt/196-a-whip-draws-a-circle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01f4567031c5156a6ba6.gif" alt="Um chicote desenha um círculo" width="100%"></a><br><a href="https://x.com/RockzAiLab/status/2132199275396464848"><div><b>Um chicote desenha um círculo</b></div></a><a href="https://x.com/RockzAiLab"><div><sub>@RockzAiLab</sub></div></a><a href="usecases/pt/196-a-whip-draws-a-circle.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-197"></a><a href="usecases/pt/197-a-scarf-trails-through-a-toy-shop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/90e14ec84491af99932d.gif" alt="Um cachecol esvoaça pela loja de brinquedos" width="100%"></a><br><a href="https://x.com/birmeya/status/2132593736668569717"><div><b>Um cachecol esvoaça pela loja de brinquedos</b></div></a><a href="https://x.com/birmeya"><div><sub>@birmeya</sub></div></a><a href="usecases/pt/197-a-scarf-trails-through-a-toy-shop.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-198"></a><a href="usecases/pt/198-a-cosmic-battle-in-ink-and-colour.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4dc0c0a9ed36cff16fb4.gif" alt="Uma batalha cósmica a tinta e em cores" width="100%"></a><br><a href="https://x.com/alextalksai/status/2132566868363776301"><div><b>Uma batalha cósmica a tinta e em cores</b></div></a><a href="https://x.com/alextalksai"><div><sub>@alextalksai</sub></div></a><a href="usecases/pt/198-a-cosmic-battle-in-ink-and-colour.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-199"></a><a href="usecases/pt/199-a-rooftop-dance-battle-in-four-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/716deb7bb18c123ae338.gif" alt="Batalha de dança na laje em quatro quadrinhos" width="100%"></a><br><a href="https://x.com/bobaaa_ai/status/2132535373053956259"><div><b>Batalha de dança na laje em quatro quadrinhos</b></div></a><a href="https://x.com/bobaaa_ai"><div><sub>@bobaaa_ai</sub></div></a><a href="usecases/pt/199-a-rooftop-dance-battle-in-four-panels.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-200"></a><a href="usecases/pt/200-a-cook-serves-a-giant-boar.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ec21c943cba6c58a196b.gif" alt="Um cozinheiro serve um javali gigante" width="100%"></a><br><a href="https://x.com/deanwperkins/status/2132519964590678322"><div><b>Um cozinheiro serve um javali gigante</b></div></a><a href="https://x.com/deanwperkins"><div><sub>@deanwperkins</sub></div></a><a href="usecases/pt/200-a-cook-serves-a-giant-boar.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-201"></a><a href="usecases/pt/201-a-whale-above-a-town-in-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/53aa65fc34fc6ec857b0.gif" alt="Uma baleia sobre uma cidade entre as nuvens" width="100%"></a><br><a href="https://x.com/gusmoliner/status/2132563113568534800"><div><b>Uma baleia sobre uma cidade entre as nuvens</b></div></a><a href="https://x.com/gusmoliner"><div><sub>@gusmoliner</sub></div></a><a href="usecases/pt/201-a-whale-above-a-town-in-the-clouds.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-202"></a><a href="usecases/pt/202-a-white-cat-climbs-a-lighthouse.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/95957393977862cb7a06.gif" alt="Um gato branco sobe um farol" width="100%"></a><br><a href="https://x.com/charlenehtz/status/2132513931407065197"><div><b>Um gato branco sobe um farol</b></div></a><a href="https://x.com/charlenehtz"><div><sub>@charlenehtz</sub></div></a><a href="usecases/pt/202-a-white-cat-climbs-a-lighthouse.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-203"></a><a href="usecases/pt/203-a-driver-accelerates-into-the-night.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/757619ba1b2528c6c864.gif" alt="Um motorista acelera noite adentro" width="100%"></a><br><a href="https://x.com/chesny/status/2132560260673962161"><div><b>Um motorista acelera noite adentro</b></div></a><a href="https://x.com/chesny"><div><sub>@chesny</sub></div></a><a href="usecases/pt/203-a-driver-accelerates-into-the-night.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-204"></a><a href="usecases/pt/204-catching-bowls-with-chopsticks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/640f4dfa3e4007794df2.gif" alt="Como pegar tigelas com hashis" width="100%"></a><br><a href="https://x.com/0xAIlabs/status/2132570629794578767"><div><b>Como pegar tigelas com hashis</b></div></a><a href="https://x.com/0xAIlabs"><div><sub>@0xAIlabs</sub></div></a><a href="usecases/pt/204-catching-bowls-with-chopsticks.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-205"></a><a href="usecases/pt/205-a-gravity-defying-noodle-delivery.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3cf98e1c9b8c28680589.gif" alt="Uma entrega de macarrão que desafia a gravidade" width="100%"></a><br><a href="https://x.com/kicknost/status/2132533383389724775"><div><b>Uma entrega de macarrão que desafia a gravidade</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/pt/205-a-gravity-defying-noodle-delivery.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-206"></a><a href="usecases/pt/206-a-girl-beneath-a-flying-saucer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/13632e9154c5e592b13a.gif" alt="Uma menina debaixo de um disco voador" width="100%"></a><br><a href="https://x.com/seiiiiiiiiiiru/status/2132609767919210582"><div><b>Uma menina debaixo de um disco voador</b></div></a><a href="https://x.com/seiiiiiiiiiiru"><div><sub>@seiiiiiiiiiiru</sub></div></a><a href="usecases/pt/206-a-girl-beneath-a-flying-saucer.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-207"></a><a href="usecases/pt/207-a-shock-wave-parts-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/dccdebcd8a45cbd07cb6.gif" alt="Uma onda de choque afasta as gotas de chuva" width="100%"></a><br><a href="https://x.com/Cranefomo/status/2132564896222998646"><div><b>Uma onda de choque afasta as gotas de chuva</b></div></a><a href="https://x.com/Cranefomo"><div><sub>@Cranefomo</sub></div></a><a href="usecases/pt/207-a-shock-wave-parts-the-rain.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-208"></a><a href="usecases/pt/208-an-ink-bridge-in-the-rain.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1787692471596aa70279.gif" alt="Uma ponte a tinta na chuva" width="100%"></a><br><a href="https://x.com/sunra_ai/status/2132501655837188390"><div><b>Uma ponte a tinta na chuva</b></div></a><a href="https://x.com/sunra_ai"><div><sub>@sunra_ai</sub></div></a><a href="usecases/pt/208-an-ink-bridge-in-the-rain.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-209"></a><a href="usecases/pt/209-two-blades-meet-above-the-panels.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/71e086b1cb6c4f8a7ddf.gif" alt="Duas lâminas se encontram sobre os quadrinhos" width="100%"></a><br><a href="https://x.com/insomnia_vip/status/2132569187155652617"><div><b>Duas lâminas se encontram sobre os quadrinhos</b></div></a><a href="https://x.com/insomnia_vip"><div><sub>@insomnia_vip</sub></div></a><a href="usecases/pt/209-two-blades-meet-above-the-panels.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-210"></a><a href="usecases/pt/210-a-cartoon-band-in-pop-art-colours.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92d4beb3db475d1d04b0.gif" alt="Uma banda animada nas cores da pop art" width="100%"></a><br><a href="https://x.com/tebasaki3D/status/2132459296697069778"><div><b>Uma banda animada nas cores da pop art</b></div></a><a href="https://x.com/tebasaki3D"><div><sub>@tebasaki3D</sub></div></a><a href="usecases/pt/210-a-cartoon-band-in-pop-art-colours.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-211"></a><a href="usecases/pt/211-a-glowing-parcel-in-a-bicycle-basket.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8f2037400b50b37cb328.gif" alt="Um pacote luminoso na cesta da bicicleta" width="100%"></a><br><a href="https://x.com/aresotik/status/2132535768623276469"><div><b>Um pacote luminoso na cesta da bicicleta</b></div></a><a href="https://x.com/aresotik"><div><sub>@aresotik</sub></div></a><a href="usecases/pt/211-a-glowing-parcel-in-a-bicycle-basket.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-212"></a><a href="usecases/pt/212-an-armoured-duel-above-a-manga-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f661bd94d753eb250573.gif" alt="Duelo de armaduras sobre uma página de mangá" width="100%"></a><br><a href="https://x.com/itsshara_ai/status/2132648957352595919"><div><b>Duelo de armaduras sobre uma página de mangá</b></div></a><a href="https://x.com/itsshara_ai"><div><sub>@itsshara_ai</sub></div></a><a href="usecases/pt/212-an-armoured-duel-above-a-manga-page.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-213"></a><a href="usecases/pt/213-a-duel-in-black-and-white-silhouettes.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/697ba3d7b9f0689284dd.gif" alt="Um duelo de silhuetas em preto e branco" width="100%"></a><br><a href="https://x.com/Octoberry/status/2132629075940557137"><div><b>Um duelo de silhuetas em preto e branco</b></div></a><a href="https://x.com/Octoberry"><div><sub>@Octoberry</sub></div></a><a href="usecases/pt/213-a-duel-in-black-and-white-silhouettes.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-214"></a><a href="usecases/pt/214-a-fish-kite-carries-a-boy-out-to-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a04db26284d5a4465c19.gif" alt="Uma pipa leva um menino para alto-mar" width="100%"></a><br><a href="https://x.com/Ovrento/status/2132572496100569224"><div><b>Uma pipa leva um menino para alto-mar</b></div></a><a href="https://x.com/Ovrento"><div><sub>@Ovrento</sub></div></a><a href="usecases/pt/214-a-fish-kite-carries-a-boy-out-to-sea.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-215"></a><a href="usecases/pt/215-a-briefcase-in-a-retro-cartoon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d4fbe9d1f38c4e9a027f.gif" alt="Uma maleta em um desenho animado retrô" width="100%"></a><br><a href="https://x.com/steftranquillin/status/2132457444760498502"><div><b>Uma maleta em um desenho animado retrô</b></div></a><a href="https://x.com/steftranquillin"><div><sub>@steftranquillin</sub></div></a><a href="usecases/pt/215-a-briefcase-in-a-retro-cartoon.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-216"></a><a href="usecases/pt/216-brushstrokes-leave-the-paper.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cb2326a8c926c63cdd15.gif" alt="Pinceladas saem do papel" width="100%"></a><br><a href="https://x.com/Ryorugg/status/2132593493759709282"><div><b>Pinceladas saem do papel</b></div></a><a href="https://x.com/Ryorugg"><div><sub>@Ryorugg</sub></div></a><a href="usecases/pt/216-brushstrokes-leave-the-paper.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-217"></a><a href="usecases/pt/217-a-skateboarder-in-pink.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8e72f9adc4c7ee218f5b.gif" alt="Um skatista de rosa" width="100%"></a><br><a href="https://x.com/TrishaCode/status/2132525236247470535"><div><b>Um skatista de rosa</b></div></a><a href="https://x.com/TrishaCode"><div><sub>@TrishaCode</sub></div></a><a href="usecases/pt/217-a-skateboarder-in-pink.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-218"></a><a href="usecases/pt/218-a-black-cat-in-a-straw-hat.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/93df6d95cc9a66e075ee.gif" alt="Um gato preto de chapéu de palha" width="100%"></a><br><a href="https://x.com/gnzzalo_/status/2132519728002240706"><div><b>Um gato preto de chapéu de palha</b></div></a><a href="https://x.com/gnzzalo_"><div><sub>@gnzzalo_</sub></div></a><a href="usecases/pt/218-a-black-cat-in-a-straw-hat.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-219"></a><a href="usecases/pt/219-a-hand-reaches-out-of-a-storm.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/034292012ffd8e51151f.gif" alt="Uma mão emerge da tempestade" width="100%"></a><br><a href="https://x.com/angeldot_/status/2132567107967832373"><div><b>Uma mão emerge da tempestade</b></div></a><a href="https://x.com/angeldot_"><div><sub>@angeldot_</sub></div></a><a href="usecases/pt/219-a-hand-reaches-out-of-a-storm.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-220"></a><a href="usecases/pt/220-a-mechanical-beast-on-a-neon-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c1acfbeb35d05b93aba3.gif" alt="Uma fera mecânica em uma rua de neon" width="100%"></a><br><a href="https://x.com/heyfredds/status/2132549952282997138"><div><b>Uma fera mecânica em uma rua de neon</b></div></a><a href="https://x.com/heyfredds"><div><sub>@heyfredds</sub></div></a><a href="usecases/pt/220-a-mechanical-beast-on-a-neon-street.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-221"></a><a href="usecases/pt/221-turning-gears-inside-a-clock-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/456c820695a4593b420c.gif" alt="Engrenagens em movimento na torre do relógio" width="100%"></a><br><a href="https://x.com/growthjmz/status/2132522411799036290"><div><b>Engrenagens em movimento na torre do relógio</b></div></a><a href="https://x.com/growthjmz"><div><sub>@growthjmz</sub></div></a><a href="usecases/pt/221-turning-gears-inside-a-clock-tower.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-222"></a><a href="usecases/pt/222-a-transformation-among-ruins-at-sunset.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/86067efd5dc95b736498.gif" alt="Uma transformação entre ruínas ao pôr do sol" width="100%"></a><br><a href="https://x.com/dyfwsammy/status/2132520949283184941"><div><b>Uma transformação entre ruínas ao pôr do sol</b></div></a><a href="https://x.com/dyfwsammy"><div><sub>@dyfwsammy</sub></div></a><a href="usecases/pt/222-a-transformation-among-ruins-at-sunset.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-223"></a><a href="usecases/pt/223-a-late-shift-ends-at-a-laptop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/469cbd8ab74a0fcfe7da.gif" alt="O turno da noite termina diante do notebook" width="100%"></a><br><a href="https://x.com/zaynmcps/status/2132551745653854698"><div><b>O turno da noite termina diante do notebook</b></div></a><a href="https://x.com/zaynmcps"><div><sub>@zaynmcps</sub></div></a><a href="usecases/pt/223-a-late-shift-ends-at-a-laptop.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-224"></a><a href="usecases/pt/224-a-contest-across-the-dinner-table.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/76332c91fbb56c55ae36.gif" alt="Disputa à mesa do jantar" width="100%"></a><br><a href="https://x.com/jdmarten/status/2132538011812311253"><div><b>Disputa à mesa do jantar</b></div></a><a href="https://x.com/jdmarten"><div><sub>@jdmarten</sub></div></a><a href="usecases/pt/224-a-contest-across-the-dinner-table.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-225"></a><a href="usecases/pt/225-a-phone-releases-sparks-on-a-crowded-ride.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8585f29507d1c8419c6.gif" alt="Um celular solta faíscas entre os passageiros" width="100%"></a><br><a href="https://x.com/usercris11111/status/2132533697312080087"><div><b>Um celular solta faíscas entre os passageiros</b></div></a><a href="https://x.com/usercris11111"><div><sub>@usercris11111</sub></div></a><a href="usecases/pt/225-a-phone-releases-sparks-on-a-crowded-ride.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-226"></a><a href="usecases/pt/226-a-sprint-through-a-red-doorway.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5e9344544ca6d2b8403.gif" alt="Uma arrancada pela porta vermelha" width="100%"></a><br><a href="https://x.com/nagin2ko/status/2132575045960814941"><div><b>Uma arrancada pela porta vermelha</b></div></a><a href="https://x.com/nagin2ko"><div><sub>@nagin2ko</sub></div></a><a href="usecases/pt/226-a-sprint-through-a-red-doorway.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-227"></a><a href="usecases/pt/227-a-burnt-biscuit-comes-to-life.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cab9a26a4690568f76be.gif" alt="Um biscoito queimado ganha vida" width="100%"></a><br><a href="https://x.com/fAIkout/status/2132323186071224519"><div><b>Um biscoito queimado ganha vida</b></div></a><a href="https://x.com/fAIkout"><div><sub>@fAIkout</sub></div></a><a href="usecases/pt/227-a-burnt-biscuit-comes-to-life.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-228"></a><a href="usecases/pt/228-a-schoolboy-fights-his-shadow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e14b9ec2bfc55ff79d86.gif" alt="Um estudante luta contra a própria sombra" width="100%"></a><br><a href="https://x.com/alannnfx/status/2132644054857044417"><div><b>Um estudante luta contra a própria sombra</b></div></a><a href="https://x.com/alannnfx"><div><sub>@alannnfx</sub></div></a><a href="usecases/pt/228-a-schoolboy-fights-his-shadow.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-229"></a><a href="usecases/pt/229-a-phone-lights-up-a-dark-room.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/28fc0c3a9803ad293e00.gif" alt="Um celular ilumina um cômodo escuro" width="100%"></a><br><a href="https://x.com/viktorcarterr/status/2132531537937637642"><div><b>Um celular ilumina um cômodo escuro</b></div></a><a href="https://x.com/viktorcarterr"><div><sub>@viktorcarterr</sub></div></a><a href="usecases/pt/229-a-phone-lights-up-a-dark-room.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-230"></a><a href="usecases/pt/230-a-yellow-eyed-girl-in-a-sketchbook.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/459edc8ca1a381b4e65d.gif" alt="Uma menina de olhos amarelos no caderno de desenhos" width="100%"></a><br><a href="https://x.com/Ayu_AI_0912/status/2132336405632471425"><div><b>Uma menina de olhos amarelos no caderno de desenhos</b></div></a><a href="https://x.com/Ayu_AI_0912"><div><sub>@Ayu_AI_0912</sub></div></a><a href="usecases/pt/230-a-yellow-eyed-girl-in-a-sketchbook.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-231"></a><a href="usecases/pt/231-a-glowing-blade-on-a-wet-rooftop.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d0c3d370c0fe92902a3.gif" alt="Uma lâmina luminosa no telhado molhado" width="100%"></a><br><a href="https://x.com/zodchiii/status/2132518452141416514"><div><b>Uma lâmina luminosa no telhado molhado</b></div></a><a href="https://x.com/zodchiii"><div><sub>@zodchiii</sub></div></a><a href="usecases/pt/231-a-glowing-blade-on-a-wet-rooftop.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-232"></a><a href="usecases/pt/232-a-moustache-becomes-a-hairstyle.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b137c350b5a7b8db5e52.gif" alt="Um bigode vira penteado" width="100%"></a><br><a href="https://x.com/kicknost/status/2132575149077762265"><div><b>Um bigode vira penteado</b></div></a><a href="https://x.com/kicknost"><div><sub>@kicknost</sub></div></a><a href="usecases/pt/232-a-moustache-becomes-a-hairstyle.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-233"></a><a href="usecases/pt/233-a-runner-passes-through-sunflowers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/25624b1ab2817e4a11ca.gif" alt="Um menino corre entre girassóis" width="100%"></a><br><a href="https://x.com/0xWast3/status/2132560620306485382"><div><b>Um menino corre entre girassóis</b></div></a><a href="https://x.com/0xWast3"><div><sub>@0xWast3</sub></div></a><a href="usecases/pt/233-a-runner-passes-through-sunflowers.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-234"></a><a href="usecases/pt/234-a-smile-during-a-fight.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0d2916f2430625cf8f31.gif" alt="Um sorriso no meio da luta" width="100%"></a><br><a href="https://x.com/exploraX_/status/2132540981383774612"><div><b>Um sorriso no meio da luta</b></div></a><a href="https://x.com/exploraX_"><div><sub>@exploraX_</sub></div></a><a href="usecases/pt/234-a-smile-during-a-fight.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-235"></a><a href="usecases/pt/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5d4e6da736107cc069d6.gif" alt="Um rato assa pão na cozinha de massinha" width="100%"></a><br><a href="https://x.com/nbykos/status/2132585191768232394"><div><b>Um rato assa pão na cozinha de massinha</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/pt/235-a-mouse-bakes-bread-in-a-clay-kitchen.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
 
 <a id="category-world"></a>
+
 ## 🌍 Mundos e criaturas
 
-<a id="case-68"></a>
-### Caso 68: [Uma jornada na floresta se transforma em voo de dragão](https://x.com/Lianaalane/status/2110953699250151850) (por [@Lianaalane](https://x.com/Lianaalane))
-
-**Examine a progressão contínua de uma floresta fechada até uma ampla revelação aérea.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/video-ea2c6c571381.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D13/poster-ea2c6c571381.jpg" alt="Uma jornada na floresta se transforma em voo de dragão" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-69"></a>
-### Caso 69: [Figuras sem rosto numa montagem de terror](https://x.com/h_ashizawaJP/status/2110999675709034742) (por [@h_ashizawaJP](https://x.com/h_ashizawaJP))
-
-**Examine a consistência das criaturas e as transições entre motivos inquietantes.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/video-f97b54673926.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D16/poster-f97b54673926.jpg" alt="Figuras sem rosto numa montagem de terror" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-70"></a>
-### Caso 70: [Um povoado alienígena esférico ganha vida](https://x.com/Alin_Reaper05/status/2110997688682770563) (por [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**Copie o Prompt público para explorar movimentos ambientais coordenados numa cidade fictícia.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/video-0727879b80e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D17/poster-0727879b80e3.jpg" alt="Um povoado alienígena esférico ganha vida" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/Alin_Reaper05/status/2110997691274580344)
-
-```
-A colorful alien settlement filled with enormous spherical buildings and bizarre organic machines comes alive at sunrise, round red mechanical houses rotate their giant lens-like windows, pipes expand and contract like breathing organs, small robotic creatures run through shallow water, flying vehicles weave between towers, camera glides smoothly through the town at ground level before rising above the rooftops, puddles reflecting neon lights and clouds, natural vegetation moving in the wind, playful but believable extraterrestrial world, cinematic photorealism.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-71"></a>
-### Caso 71: [Animais alienígenas gigantes atravessam uma lagoa](https://x.com/Alin_Reaper05/status/2110982741491904596) (por [@Alin_Reaper05](https://x.com/Alin_Reaper05))
-
-**Copie o Prompt para explorar peso, deslocamento da água e subida gradual da câmera.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/video-51289a03af36.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D20/poster-51289a03af36.jpg" alt="Animais alienígenas gigantes atravessam uma lagoa" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/Alin_Reaper05/status/2110982744247353611)
-
-```
-Two enormous long-necked alien animals slowly walk through a shallow turquoise lagoon surrounded by bright red grass and exotic palm forests. Their massive bodies create realistic waves and splashes with every step while smaller creatures flee along the shoreline. The camera begins low near the water and smoothly cranes upward, revealing the gigantic animals against a glowing yellow-green sky and distant mountains. Realistic weight and inertia, detailed skin movement, volumetric mist, natural vegetation motion, cinematic alien wildlife documentary, smooth continuous camera movement, highly coherent anatomy.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-72"></a>
-### Caso 72: [Um grande mecha decola de um convés](https://x.com/PDyv9gdatT4132/status/2110948121295696380) (por [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132))
-
-**Estude articulação mecânica, escala e transição da posição apoiada para o voo.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/video-621b9b81c745.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D25/poster-621b9b81c745.jpg" alt="Um grande mecha decola de um convés" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-73"></a>
-### Caso 73: [Uma criatura gigante se aproxima de uma ponte lotada](https://x.com/jji1jj/status/2110775129043320994) (por [@jji1jj](https://x.com/jji1jj))
-
-**Examine a escala entre criatura, veículos e pessoas sob chuva forte.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/video-cdf43480c9f5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D60/poster-cdf43480c9f5.jpg" alt="Uma criatura gigante se aproxima de uma ponte lotada" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-74"></a>
-### Caso 74: [Veículos de jornal atravessam uma cidade de papel](https://x.com/Gemalpha_88/status/2111113629919854891) (por [@Gemalpha_88](https://x.com/Gemalpha_88))
-
-**Examine consistência dos materiais e câmera de acompanhamento numa cidade de origami.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/video-692aeb10394f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D68/poster-692aeb10394f.jpg" alt="Veículos de jornal atravessam uma cidade de papel" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-75"></a>
-### Caso 75: [Um mecha pesado caminha e dispara numa encosta](https://x.com/ojiji2025/status/2111218605069365688) (por [@ojiji2025](https://x.com/ojiji2025))
-
-**Examine a relação entre movimento mecânico, contato com o terreno e uma arma gigante.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/video-dd1ae88aa463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D75/poster-dd1ae88aa463.jpg" alt="Um mecha pesado caminha e dispara numa encosta" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-76"></a>
-### Caso 76: [Figuras góticas atravessam uma noite chuvosa](https://x.com/fabulatenebris/status/2111183079955951804) (por [@fabulatenebris](https://x.com/fabulatenebris))
-
-**Examine atmosfera, silhuetas e motivos visuais recorrentes.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/video-6a014db111fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D78/poster-6a014db111fa.jpg" alt="Figuras góticas atravessam uma noite chuvosa" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-77"></a>
-### Caso 77: [Uma carruagem de papel entra num túnel de cogumelos luminosos](https://x.com/Hope_Ai01/status/2111146114972058097) (por [@Hope_Ai01](https://x.com/Hope_Ai01))
-
-**Examine a transição de uma visão restrita do veículo para um ambiente luminoso.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/video-9d22c4d4055d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D81/poster-9d22c4d4055d.jpg" alt="Uma carruagem de papel entra num túnel de cogumelos luminosos" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-87"></a>
-### Caso 87: [Um portal da sala para mundos de fantasia](https://x.com/TheRogueA1/status/2111424869430648844) (por [@TheRogueA1](https://x.com/TheRogueA1))
-
-**Conecte uma conversa na sala à ação fantástica por meio de transformações e de um retorno à cena inicial.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/video-68d0474926fd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111424869430648844/poster-68d0474926fd.jpg" alt="Um portal da sala para mundos de fantasia" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/TheRogueA1/status/2111424984631460196)
-
-```
-26-second continuous cinematic sequence, photoreal, film grain, dynamic camera, seamless magical transitions between worlds. Dialogue in English, lip-synced.
-
-CHARACTERS: Eve @Image1, dark brown shoulder-length hair, mustard cable-knit jumper, blue jeans, brown Chelsea boots. Demon Eve @Image2, red-skinned demon with black curved horns, leathery wings folded behind her, spiked tail, black leather armour. Eve's voice: low, dry, deadpan female voice with a natural British accent. Demon Eve's voice: husky, gravelly, slightly resonant female voice, unimpressed.
-
-0-6s: LIVING ROOM @Image3, cosy late-afternoon lamplight, Halloween pumpkin glowing on the windowsill. Medium-wide shot facing the sofa. Eve sits on the left of the sofa with a silver MacBook Pro on her lap, typing. Demon Eve sits on the right, wings tucked, tail curled over the armrest, staring blankly ahead at a TV just off camera, its flicker on her face. Eve suddenly stops typing, gasps, eyes wide at the screen, and says: "Eve, Kling 4.0 just came out." Demon Eve slowly turns her head towards her, deadpan, and says: "Do it."
-
-6-8s: Close on Eve's hands typing fast and hitting enter. The laptop screen erupts with bright light, a swirling vortex pulls Eve forward, her hair whipping, and she is sucked headfirst into the screen. Camera pushes through the screen after her.
-
-8-13s: DARK FANTASY BATTLEFIELD, ash and embers, stormy sky. Eve is now the necromancer @Image4: black hooded cloak, dark plate armour with bone details and skulls, holding a staff topped with a skull with glowing blue eyes. Horned demon monsters charge in. She slams the staff into the ground, releasing a huge circular shockwave of blue spectral energy that blasts the demons off their feet. Beside her, her skeleton minion @Image5, bronze skeleton in a tattered coat and boots, swings a rusty sword and cuts down demons one after another. The last demon collapses into ash.
-
-13-18s: A beam of light yanks Eve straight up into the sky; mid-air she transforms in a burst of light into the caped hero suit from @Image6, long blonde hair, blue suit, red cape, red skirt, red boots. She flies fast above a modern high-rise city at golden hour, banking left and right between glass skyscrapers, cape snapping, camera chasing behind her. She pitches downward and dives towards the ground.
-
-18-22s: She slams down in a ruined war zone, dust and debris blasting outward, and in the impact flash transforms into the futuristic soldier @Image7: white-silver ponytail, dark tactical armour, cargo trousers, combat boots. She raises a futuristic rifle and fires bright bursts at armoured enemy soldiers advancing through smoke, dropping them one by one. Behind her, on a crumbling window ledge, a tiny potted cactus sits untouched in the chaos.
-
-22-23s: The last enemy falls. The light vortex grabs her again and pulls her up and away, blur of colour.
-
-23-26s: BACK IN THE LIVING ROOM @Image3. Eve @Image1, back in her mustard jumper, is shot out of the laptop screen and thumps back onto the sofa, hair messy, laptop on her lap. She stares straight ahead, completely stunned, eyes wide, mouth slightly open. Demon Eve looks at her with a raised eyebrow and says: "So?" Eve slowly turns her head to Demon Eve and says: "That was fucking awesome." Hold on the two of them.
-
-NEGATIVE: extra limbs, morphing faces, identity drift between characters, Demon Eve losing horns or wings, logos or text on screen, subtitles, watermark, blurry faces, duplicate characters, laptop disappearing, cartoon style
-```
-
-<sub>2026-10-17</sub>
-
----
-
+<table>
+<tr><td width="33%" valign="top"><a id="case-236"></a><a href="usecases/pt/236-a-ball-of-paint-restores-a-landscape.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d20d57330cb0ecadce1d.gif" alt="Uma bola de tinta devolve a cor à paisagem" width="100%"></a><br><a href="https://x.com/koldo2k/status/2132439989971460118"><div><b>Uma bola de tinta devolve a cor à paisagem</b></div></a><a href="https://x.com/koldo2k"><div><sub>@koldo2k</sub></div></a><a href="usecases/pt/236-a-ball-of-paint-restores-a-landscape.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-237"></a><a href="usecases/pt/237-a-space-battle-above-the-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/01316ff41c7e464c2833.gif" alt="Batalha espacial acima das nuvens" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132334738216296730"><div><b>Batalha espacial acima das nuvens</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/pt/237-a-space-battle-above-the-clouds.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-238"></a><a href="usecases/pt/238-a-journey-from-mountains-to-ice.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/9072b7af11da8eca9cb7.gif" alt="Uma viagem das montanhas ao gelo" width="100%"></a><br><a href="https://x.com/The_3spy_Studio/status/2132577110619463729"><div><b>Uma viagem das montanhas ao gelo</b></div></a><a href="https://x.com/The_3spy_Studio"><div><sub>@The_3spy_Studio</sub></div></a><a href="usecases/pt/238-a-journey-from-mountains-to-ice.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-239"></a><a href="usecases/pt/239-a-wave-closes-in-on-a-battlefield.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d58187846bab6670ed8f.gif" alt="Uma onda se aproxima do campo de batalha" width="100%"></a><br><a href="https://x.com/patrickassale/status/2132415891757236635"><div><b>Uma onda se aproxima do campo de batalha</b></div></a><a href="https://x.com/patrickassale"><div><sub>@patrickassale</sub></div></a><a href="usecases/pt/239-a-wave-closes-in-on-a-battlefield.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-240"></a><a href="usecases/pt/240-driving-under-a-violet-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/87ad629a433aaae2fa80.gif" alt="Ao volante sob uma lua violeta" width="100%"></a><br><a href="https://x.com/axultan/status/2132319416348197248"><div><b>Ao volante sob uma lua violeta</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/pt/240-driving-under-a-violet-moon.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-241"></a><a href="usecases/pt/241-mechs-tear-through-a-city-block.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/260f1a83b48d8f0c006d.gif" alt="Mechas atravessam um quarteirão em meio à destruição" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132243128476426499"><div><b>Mechas atravessam um quarteirão em meio à destruição</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/pt/241-mechs-tear-through-a-city-block.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-242"></a><a href="usecases/pt/242-faces-behind-a-visor-and-underwater.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c5db0a90f9d1c1e5e98c.gif" alt="Rostos atrás de uma viseira e debaixo d&#x27;água" width="100%"></a><br><a href="https://x.com/Diptish09/status/2132436277819740238"><div><b>Rostos atrás de uma viseira e debaixo d&#x27;água</b></div></a><a href="https://x.com/Diptish09"><div><sub>@Diptish09</sub></div></a><a href="usecases/pt/242-faces-behind-a-visor-and-underwater.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-243"></a><a href="usecases/pt/243-a-paper-plane-tours-a-town.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a3dcdf8967dabbc795b5.gif" alt="Um avião de papel passeia pela cidade" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2132511396319404219"><div><b>Um avião de papel passeia pela cidade</b></div></a><a href="https://x.com/YaseenK7212"><div><sub>@YaseenK7212</sub></div></a><a href="usecases/pt/243-a-paper-plane-tours-a-town.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-244"></a><a href="usecases/pt/244-a-spell-scatters-papers-across-a-hall.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/81b8d325a81a37edce1c.gif" alt="Um feitiço espalha papéis pelo salão" width="100%"></a><br><a href="https://x.com/ivnways/status/2132502651413938526"><div><b>Um feitiço espalha papéis pelo salão</b></div></a><a href="https://x.com/ivnways"><div><sub>@ivnways</sub></div></a><a href="usecases/pt/244-a-spell-scatters-papers-across-a-hall.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-245"></a><a href="usecases/pt/245-armoured-combat-inside-a-metal-tower.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ca7397a5217ed2c7aafa.gif" alt="Combate de armaduras dentro de uma torre metálica" width="100%"></a><br><a href="https://x.com/niulaibaola/status/2132298635987808754"><div><b>Combate de armaduras dentro de uma torre metálica</b></div></a><a href="https://x.com/niulaibaola"><div><sub>@niulaibaola</sub></div></a><a href="usecases/pt/245-armoured-combat-inside-a-metal-tower.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-246"></a><a href="usecases/pt/246-a-creature-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0510e47de23e15560d0.gif" alt="Uma criatura em close" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132402015917711494"><div><b>Uma criatura em close</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/pt/246-a-creature-in-close-up.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-247"></a><a href="usecases/pt/247-red-and-green-spells-spiral-together.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a35d9c29160c6d0ba97a.gif" alt="Feitiços vermelhos e verdes em espiral" width="100%"></a><br><a href="https://x.com/musisemot/status/2132504820057842157"><div><b>Feitiços vermelhos e verdes em espiral</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/pt/247-red-and-green-spells-spiral-together.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-248"></a><a href="usecases/pt/248-dancers-form-rings-in-a-stadium.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ece93f7649a20d60cd3e.gif" alt="Dançarinos formam anéis em um estádio" width="100%"></a><br><a href="https://x.com/musisemot/status/2132535397565739172"><div><b>Dançarinos formam anéis em um estádio</b></div></a><a href="https://x.com/musisemot"><div><sub>@musisemot</sub></div></a><a href="usecases/pt/248-dancers-form-rings-in-a-stadium.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-249"></a><a href="usecases/pt/249-two-mechs-duel-in-a-burning-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/d11f215d0a2bd9f20c2a.gif" alt="Dois mechas duelam em uma cidade em chamas" width="100%"></a><br><a href="https://x.com/dee_naliaks/status/2132498622650671365"><div><b>Dois mechas duelam em uma cidade em chamas</b></div></a><a href="https://x.com/dee_naliaks"><div><sub>@dee_naliaks</sub></div></a><a href="usecases/pt/249-two-mechs-duel-in-a-burning-city.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-250"></a><a href="usecases/pt/250-visitors-on-mars.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42491ea674d000f0e546.gif" alt="Visitantes em Marte" width="100%"></a><br><a href="https://x.com/ojiji2025/status/2132458613843345474"><div><b>Visitantes em Marte</b></div></a><a href="https://x.com/ojiji2025"><div><sub>@ojiji2025</sub></div></a><a href="usecases/pt/250-visitors-on-mars.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-251"></a><a href="usecases/pt/251-mechs-between-high-rise-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1e411a0bcdd035a94b8.gif" alt="Mechas entre arranha-céus" width="100%"></a><br><a href="https://x.com/FellMentKE/status/2132497216862663077"><div><b>Mechas entre arranha-céus</b></div></a><a href="https://x.com/FellMentKE"><div><sub>@FellMentKE</sub></div></a><a href="usecases/pt/251-mechs-between-high-rise-buildings.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-252"></a><a href="usecases/pt/252-a-fight-inside-a-green-train-carriage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3ebe7db2d3773093fd49.gif" alt="Luta em um vagão de trem verde" width="100%"></a><br><a href="https://x.com/Sofey_AI/status/2132449140449906998"><div><b>Luta em um vagão de trem verde</b></div></a><a href="https://x.com/Sofey_AI"><div><sub>@Sofey_AI</sub></div></a><a href="usecases/pt/252-a-fight-inside-a-green-train-carriage.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-253"></a><a href="usecases/pt/253-a-duel-beneath-a-red-moon.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4ed162371ecfc2e3b5e5.gif" alt="Um duelo sob a lua vermelha" width="100%"></a><br><a href="https://x.com/monokern/status/2132526034407030985"><div><b>Um duelo sob a lua vermelha</b></div></a><a href="https://x.com/monokern"><div><sub>@monokern</sub></div></a><a href="usecases/pt/253-a-duel-beneath-a-red-moon.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-254"></a><a href="usecases/pt/254-from-the-crowd-to-the-singer.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/187db41a92ae9ed9464c.gif" alt="Da multidão ao cantor" width="100%"></a><br><a href="https://x.com/marcusyul/status/2132497958528786626"><div><b>Da multidão ao cantor</b></div></a><a href="https://x.com/marcusyul"><div><sub>@marcusyul</sub></div></a><a href="usecases/pt/254-from-the-crowd-to-the-singer.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-255"></a><a href="usecases/pt/255-a-ring-of-storm-clouds.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/0ecd77723c6566b8544a.gif" alt="Um anel de nuvens de tempestade" width="100%"></a><br><a href="https://x.com/OchoaLabs/status/2132526434690244822"><div><b>Um anel de nuvens de tempestade</b></div></a><a href="https://x.com/OchoaLabs"><div><sub>@OchoaLabs</sub></div></a><a href="usecases/pt/255-a-ring-of-storm-clouds.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-256"></a><a href="usecases/pt/256-a-night-walk-through-rainy-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b8c59a86b55104c7ee76.gif" alt="Caminhada noturna por ruas na chuva" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2132441537543815294"><div><b>Caminhada noturna por ruas na chuva</b></div></a><a href="https://x.com/studio_oneroom"><div><sub>@studio_oneroom</sub></div></a><a href="usecases/pt/256-a-night-walk-through-rainy-streets.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-257"></a><a href="usecases/pt/257-a-monster-and-a-mech-in-one-tracking-shot.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1057ce5c7592b0d4019e.gif" alt="Um monstro e um mecha no mesmo travelling" width="100%"></a><br><a href="https://x.com/Kling_ai/status/2132628290359742484"><div><b>Um monstro e um mecha no mesmo travelling</b></div></a><a href="https://x.com/Kling_ai"><div><sub>@Kling_ai</sub></div></a><a href="usecases/pt/257-a-monster-and-a-mech-in-one-tracking-shot.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-258"></a><a href="usecases/pt/258-testing-the-parting-of-the-sea.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/adf6291158a9f807ecec.gif" alt="Um teste com a abertura do mar" width="100%"></a><br><a href="https://x.com/chrishardman/status/2132526060952826303"><div><b>Um teste com a abertura do mar</b></div></a><a href="https://x.com/chrishardman"><div><sub>@chrishardman</sub></div></a><a href="usecases/pt/258-testing-the-parting-of-the-sea.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-259"></a><a href="usecases/pt/259-a-dog-jumps-over-a-stream.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/991bc27d099b730dbcce.gif" alt="Um cachorro pula sobre um riacho" width="100%"></a><br><a href="https://x.com/jessicaonweb/status/2132563790793212287"><div><b>Um cachorro pula sobre um riacho</b></div></a><a href="https://x.com/jessicaonweb"><div><sub>@jessicaonweb</sub></div></a><a href="usecases/pt/259-a-dog-jumps-over-a-stream.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-260"></a><a href="usecases/pt/260-a-diver-meets-a-shark-on-a-reef.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f74a2627fd9a0278e1bb.gif" alt="Um mergulhador encontra um tubarão no recife" width="100%"></a><br><a href="https://x.com/DerwinPrieto/status/2132537714239299983"><div><b>Um mergulhador encontra um tubarão no recife</b></div></a><a href="https://x.com/DerwinPrieto"><div><sub>@DerwinPrieto</sub></div></a><a href="usecases/pt/260-a-diver-meets-a-shark-on-a-reef.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-261"></a><a href="usecases/pt/261-a-creature-in-an-underground-tunnel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e860b13c109c7bfd9a00.gif" alt="Uma criatura em um túnel subterrâneo" width="100%"></a><br><a href="https://x.com/ozansihay/status/2132551658794074185"><div><b>Uma criatura em um túnel subterrâneo</b></div></a><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="usecases/pt/261-a-creature-in-an-underground-tunnel.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-262"></a><a href="usecases/pt/262-a-flying-whale-dwarfs-a-girl.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f7dd189273b6ba01ccf4.gif" alt="Uma menina minúscula diante de uma baleia voadora" width="100%"></a><br><a href="https://x.com/averix_official/status/2132570032685322498"><div><b>Uma menina minúscula diante de uma baleia voadora</b></div></a><a href="https://x.com/averix_official"><div><sub>@averix_official</sub></div></a><a href="usecases/pt/262-a-flying-whale-dwarfs-a-girl.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-263"></a><a href="usecases/pt/263-waking-the-core-of-a-citadel.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bd2cd1527e664e762132.gif" alt="O despertar do núcleo de uma cidadela" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132230329825914972"><div><b>O despertar do núcleo de uma cidadela</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/pt/263-waking-the-core-of-a-citadel.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-264"></a><a href="usecases/pt/264-a-piano-falls-during-a-skydive.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3f737c7e8e74f76103c7.gif" alt="Um piano cai durante um salto de paraquedas" width="100%"></a><br><a href="https://x.com/gelorria/status/2132579379473723537"><div><b>Um piano cai durante um salto de paraquedas</b></div></a><a href="https://x.com/gelorria"><div><sub>@gelorria</sub></div></a><a href="usecases/pt/264-a-piano-falls-during-a-skydive.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-265"></a><a href="usecases/pt/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/621c09f710454583705a.gif" alt="Um visitante de branco a bordo de uma nave" width="100%"></a><br><a href="https://x.com/cosmicpaletteai/status/2132567201316270143"><div><b>Um visitante de branco a bordo de uma nave</b></div></a><a href="https://x.com/cosmicpaletteai"><div><sub>@cosmicpaletteai</sub></div></a><a href="usecases/pt/265-a-visitor-in-a-white-suit-aboard-a-spacecraft.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-266"></a><a href="usecases/pt/266-from-an-eye-to-a-galaxy-and-back.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/2da5f13fafbf98e7783b.gif" alt="De um olho a uma galáxia e de volta" width="100%"></a><br><a href="https://x.com/maddieworks/status/2132593377946353749"><div><b>De um olho a uma galáxia e de volta</b></div></a><a href="https://x.com/maddieworks"><div><sub>@maddieworks</sub></div></a><a href="usecases/pt/266-from-an-eye-to-a-galaxy-and-back.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-267"></a><a href="usecases/pt/267-water-and-fire-against-a-stone-giant.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e20f5f27d3794d37c410.gif" alt="Água e fogo contra um gigante de pedra" width="100%"></a><br><a href="https://x.com/Cia0_exe/status/2132535527861813690"><div><b>Água e fogo contra um gigante de pedra</b></div></a><a href="https://x.com/Cia0_exe"><div><sub>@Cia0_exe</sub></div></a><a href="usecases/pt/267-water-and-fire-against-a-stone-giant.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-268"></a><a href="usecases/pt/268-faces-on-screens-surround-a-man.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/c3ade93c0f79f5f8fd3e.gif" alt="Rostos em telas cercam um homem" width="100%"></a><br><a href="https://x.com/AIFrontliner/status/2132523547650109881"><div><b>Rostos em telas cercam um homem</b></div></a><a href="https://x.com/AIFrontliner"><div><sub>@AIFrontliner</sub></div></a><a href="usecases/pt/268-faces-on-screens-surround-a-man.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-269"></a><a href="usecases/pt/269-a-girl-runs-alongside-white-horses.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/3413a32eafbf15f5f8db.gif" alt="Uma menina corre ao lado de cavalos brancos" width="100%"></a><br><a href="https://x.com/techhalla/status/2132623978258923588"><div><b>Uma menina corre ao lado de cavalos brancos</b></div></a><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="usecases/pt/269-a-girl-runs-alongside-white-horses.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-270"></a><a href="usecases/pt/270-a-frost-giant-wakes-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7df0864a7d95df5c894d.gif" alt="Um gigante de gelo desperta" width="100%"></a><br><a href="https://x.com/os_orabi/status/2132513449150173410"><div><b>Um gigante de gelo desperta</b></div></a><a href="https://x.com/os_orabi"><div><sub>@os_orabi</sub></div></a><a href="usecases/pt/270-a-frost-giant-wakes-up.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-271"></a><a href="usecases/pt/271-two-battles-among-ruined-buildings.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/959d0a832a16087b1c89.gif" alt="Duas batalhas entre prédios em ruínas" width="100%"></a><br><a href="https://x.com/AIBuzzNews/status/2132492190572061176"><div><b>Duas batalhas entre prédios em ruínas</b></div></a><a href="https://x.com/AIBuzzNews"><div><sub>@AIBuzzNews</sub></div></a><a href="usecases/pt/271-two-battles-among-ruined-buildings.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+</table>
 
 <a id="category-evaluation"></a>
+
 ## 🔬 Comparações e avaliação
 
-<a id="case-78"></a>
-### Caso 78: [Kling e Seedance compartilham um Prompt de luta florestal](https://x.com/AibeginnerR8/status/2110935157503041672) (por [@AibeginnerR8](https://x.com/AibeginnerR8))
+<table>
+<tr><td width="33%" valign="top"><a id="case-272"></a><a href="usecases/pt/272-sharing-a-bun-in-the-snow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e9c7cdcb76a8a855b770.gif" alt="Um pãozinho dividido na neve" width="100%"></a><br><a href="https://x.com/wtry1102/status/2132395163838541876"><div><b>Um pãozinho dividido na neve</b></div></a><a href="https://x.com/wtry1102"><div><sub>@wtry1102</sub></div></a><a href="usecases/pt/272-sharing-a-bun-in-the-snow.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-273"></a><a href="usecases/pt/273-rough-lines-at-two-resolutions.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e1d598fb920ae79f85a9.gif" alt="Traços de esboço em duas resoluções" width="100%"></a><br><a href="https://x.com/nbykos/status/2132388725539893539"><div><b>Traços de esboço em duas resoluções</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/pt/273-rough-lines-at-two-resolutions.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-274"></a><a href="usecases/pt/274-a-snowy-duel-between-two-fighters.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/130df819c476172f638f.gif" alt="Duelo entre dois lutadores na neve" width="100%"></a><br><a href="https://x.com/Dani__oros/status/2132570693879672922"><div><b>Duelo entre dois lutadores na neve</b></div></a><a href="https://x.com/Dani__oros"><div><sub>@Dani__oros</sub></div></a><a href="usecases/pt/274-a-snowy-duel-between-two-fighters.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-275"></a><a href="usecases/pt/275-a-fight-in-an-open-arena.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b4d933caef3c51b2ba75.gif" alt="Uma luta em uma arena aberta" width="100%"></a><br><a href="https://x.com/maxjean__/status/2132513363091476708"><div><b>Uma luta em uma arena aberta</b></div></a><a href="https://x.com/maxjean__"><div><sub>@maxjean__</sub></div></a><a href="usecases/pt/275-a-fight-in-an-open-arena.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-276"></a><a href="usecases/pt/276-a-conversation-on-the-move.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/4d41139a1660c08ff69c.gif" alt="Uma conversa em movimento" width="100%"></a><br><a href="https://x.com/seisei_ai_1st/status/2132296850141007900"><div><b>Uma conversa em movimento</b></div></a><a href="https://x.com/seisei_ai_1st"><div><sub>@seisei_ai_1st</sub></div></a><a href="usecases/pt/276-a-conversation-on-the-move.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-277"></a><a href="usecases/pt/277-a-diner-moves-against-time.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a901726acaafec737a07.gif" alt="Um cliente na contramão do tempo" width="100%"></a><br><a href="https://x.com/plasm0/status/2132448231963664885"><div><b>Um cliente na contramão do tempo</b></div></a><a href="https://x.com/plasm0"><div><sub>@plasm0</sub></div></a><a href="usecases/pt/277-a-diner-moves-against-time.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-278"></a><a href="usecases/pt/278-a-face-among-leaves.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7bc6c300844ee1427d54.gif" alt="Um rosto entre folhas" width="100%"></a><br><a href="https://x.com/nbykos/status/2132295216824721850"><div><b>Um rosto entre folhas</b></div></a><a href="https://x.com/nbykos"><div><sub>@nbykos</sub></div></a><a href="usecases/pt/278-a-face-among-leaves.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-279"></a><a href="usecases/pt/279-a-duel-on-a-dam.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/461f86036e9892a31bc8.gif" alt="Um duelo na barragem" width="100%"></a><br><a href="https://x.com/qavhel/status/2132540001959501993"><div><b>Um duelo na barragem</b></div></a><a href="https://x.com/qavhel"><div><sub>@qavhel</sub></div></a><a href="usecases/pt/279-a-duel-on-a-dam.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-280"></a><a href="usecases/pt/280-an-ice-fist-hits-a-giant-machine.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/7145ea9057e2f7a6a8ef.gif" alt="Um punho de gelo atinge uma máquina gigante" width="100%"></a><br><a href="https://x.com/AngryTomtweets/status/2132525281907036310"><div><b>Um punho de gelo atinge uma máquina gigante</b></div></a><a href="https://x.com/AngryTomtweets"><div><sub>@AngryTomtweets</sub></div></a><a href="usecases/pt/280-an-ice-fist-hits-a-giant-machine.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-281"></a><a href="usecases/pt/281-a-motorcycle-race-through-neon-streets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/30def59e8de16223c28a.gif" alt="Corrida de motos por ruas de neon" width="100%"></a><br><a href="https://x.com/axultan/status/2132499438736470358"><div><b>Corrida de motos por ruas de neon</b></div></a><a href="https://x.com/axultan"><div><sub>@axultan</sub></div></a><a href="usecases/pt/281-a-motorcycle-race-through-neon-streets.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-282"></a><a href="usecases/pt/282-reading-a-boxing-exchange.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/ba2e2680e47bdc465290.gif" alt="Análise de uma troca de golpes no boxe" width="100%"></a><br><a href="https://x.com/AIWarper/status/2132277919460495847"><div><b>Análise de uma troca de golpes no boxe</b></div></a><a href="https://x.com/AIWarper"><div><sub>@AIWarper</sub></div></a><a href="usecases/pt/282-reading-a-boxing-exchange.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-283"></a><a href="usecases/pt/283-two-ways-to-tell-a-sushi-chefs-story.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5010161c498181a666f1.gif" alt="Duas formas de contar a história de um sushiman" width="100%"></a><br><a href="https://x.com/thewahkeen/status/2132502253424554180"><div><b>Duas formas de contar a história de um sushiman</b></div></a><a href="https://x.com/thewahkeen"><div><sub>@thewahkeen</sub></div></a><a href="usecases/pt/283-two-ways-to-tell-a-sushi-chefs-story.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-284"></a><a href="usecases/pt/284-a-shadow-punch-in-a-tiled-passage.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/bc8d67f14aa683ef254a.gif" alt="A sombra de um soco no corredor azulejado" width="100%"></a><br><a href="https://x.com/nrqa__/status/2132518032576758163"><div><b>A sombra de um soco no corredor azulejado</b></div></a><a href="https://x.com/nrqa__"><div><sub>@nrqa__</sub></div></a><a href="usecases/pt/284-a-shadow-punch-in-a-tiled-passage.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-285"></a><a href="usecases/pt/285-a-spell-lights-up-the-railway-tracks.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a0e3533b12b3e86ec426.gif" alt="Um feitiço ilumina os trilhos do trem" width="100%"></a><br><a href="https://x.com/xIrissy/status/2132540988963062106"><div><b>Um feitiço ilumina os trilhos do trem</b></div></a><a href="https://x.com/xIrissy"><div><sub>@xIrissy</sub></div></a><a href="usecases/pt/285-a-spell-lights-up-the-railway-tracks.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-286"></a><a href="usecases/pt/286-a-circular-arena-cracks-under-a-blow.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/22cc12ec2ae4ba1750a9.gif" alt="Um golpe racha o piso de uma arena circular" width="100%"></a><br><a href="https://x.com/wiliam_web3/status/2132525743003353496"><div><b>Um golpe racha o piso de uma arena circular</b></div></a><a href="https://x.com/wiliam_web3"><div><sub>@wiliam_web3</sub></div></a><a href="usecases/pt/286-a-circular-arena-cracks-under-a-blow.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-287"></a><a href="usecases/pt/287-a-fight-in-a-lift-from-two-models.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b6c9d352e579c88c74df.gif" alt="Dois modelos mostram uma luta no elevador" width="100%"></a><br><a href="https://x.com/aytyen/status/2132507886777676095"><div><b>Dois modelos mostram uma luta no elevador</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/pt/287-a-fight-in-a-lift-from-two-models.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-288"></a><a href="usecases/pt/288-fire-and-ice-in-an-empty-pool.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f1979a16e5dbb36b672f.gif" alt="Fogo e gelo em uma piscina vazia" width="100%"></a><br><a href="https://x.com/bozurik/status/2132545757114699901"><div><b>Fogo e gelo em uma piscina vazia</b></div></a><a href="https://x.com/bozurik"><div><sub>@bozurik</sub></div></a><a href="usecases/pt/288-fire-and-ice-in-an-empty-pool.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-289"></a><a href="usecases/pt/289-a-motorcycle-chase-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/42aa7323e579d5742e4e.gif" alt="Perseguição de moto em tons monocromáticos" width="100%"></a><br><a href="https://x.com/Omaofweb3/status/2132585580663919057"><div><b>Perseguição de moto em tons monocromáticos</b></div></a><a href="https://x.com/Omaofweb3"><div><sub>@Omaofweb3</sub></div></a><a href="usecases/pt/289-a-motorcycle-chase-in-monochrome.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-290"></a><a href="usecases/pt/290-waves-of-ice-and-fire.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b879104c0ccc57c48021.gif" alt="Ondas de gelo e fogo" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2132550822080942153"><div><b>Ondas de gelo e fogo</b></div></a><a href="https://x.com/adilinthewild"><div><sub>@adilinthewild</sub></div></a><a href="usecases/pt/290-waves-of-ice-and-fire.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-291"></a><a href="usecases/pt/291-manhole-covers-fly-above-the-street.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/1a37c810003c36b56761.gif" alt="Tampas de bueiro voam sobre a rua" width="100%"></a><br><a href="https://x.com/Xmbluee/status/2132543561639899528"><div><b>Tampas de bueiro voam sobre a rua</b></div></a><a href="https://x.com/Xmbluee"><div><sub>@Xmbluee</sub></div></a><a href="usecases/pt/291-manhole-covers-fly-above-the-street.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-292"></a><a href="usecases/pt/292-a-space-battle-seen-from-the-cockpit.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cf43b3e4cc416c33b268.gif" alt="Uma batalha espacial vista da cabine" width="100%"></a><br><a href="https://x.com/aytyen/status/2132543836908130619"><div><b>Uma batalha espacial vista da cabine</b></div></a><a href="https://x.com/aytyen"><div><sub>@aytyen</sub></div></a><a href="usecases/pt/292-a-space-battle-seen-from-the-cockpit.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-293"></a><a href="usecases/pt/293-a-station-platform-turns-red-and-white.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/fc2093aa11cd0ed3b638.gif" alt="A plataforma da estação fica vermelha e branca" width="100%"></a><br><a href="https://x.com/tessmoro/status/2132543978134196431"><div><b>A plataforma da estação fica vermelha e branca</b></div></a><a href="https://x.com/tessmoro"><div><sub>@tessmoro</sub></div></a><a href="usecases/pt/293-a-station-platform-turns-red-and-white.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-294"></a><a href="usecases/pt/294-two-versions-of-a-table-football-match.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/34ae22c91e441c6db8a1.gif" alt="Duas versões de uma partida de pebolim" width="100%"></a><br><a href="https://x.com/maxxmalist/status/2132527129053008337"><div><b>Duas versões de uma partida de pebolim</b></div></a><a href="https://x.com/maxxmalist"><div><sub>@maxxmalist</sub></div></a><a href="usecases/pt/294-two-versions-of-a-table-football-match.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-295"></a><a href="usecases/pt/295-a-hammer-and-a-bear-in-monochrome.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/e53298379b7720aee6a1.gif" alt="Um martelo e um urso em tons monocromáticos" width="100%"></a><br><a href="https://x.com/finnardley/status/2132533889423814730"><div><b>Um martelo e um urso em tons monocromáticos</b></div></a><a href="https://x.com/finnardley"><div><sub>@finnardley</sub></div></a><a href="usecases/pt/295-a-hammer-and-a-bear-in-monochrome.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-296"></a><a href="usecases/pt/296-a-rooftop-run-in-loose-pencil-lines.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/b93e2517e765ebd3a183.gif" alt="Corrida pelos telhados em traços soltos de lápis" width="100%"></a><br><a href="https://x.com/CuiMao/status/2132569283519742094"><div><b>Corrida pelos telhados em traços soltos de lápis</b></div></a><a href="https://x.com/CuiMao"><div><sub>@CuiMao</sub></div></a><a href="usecases/pt/296-a-rooftop-run-in-loose-pencil-lines.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-297"></a><a href="usecases/pt/297-a-fighter-traverses-a-ruined-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/a1b373a66cff64ecd497.gif" alt="Um lutador cruza uma cidade em ruínas" width="100%"></a><br><a href="https://x.com/mi7_crypto/status/2132248313370230797"><div><b>Um lutador cruza uma cidade em ruínas</b></div></a><a href="https://x.com/mi7_crypto"><div><sub>@mi7_crypto</sub></div></a><a href="usecases/pt/297-a-fighter-traverses-a-ruined-city.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-298"></a><a href="usecases/pt/298-wolves-chase-a-masked-snowboarder.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/64b3865fd9593d07507b.gif" alt="Lobos perseguem um praticante de snowboard mascarado" width="100%"></a><br><a href="https://x.com/0xbisc/status/2132522675558113306"><div><b>Lobos perseguem um praticante de snowboard mascarado</b></div></a><a href="https://x.com/0xbisc"><div><sub>@0xbisc</sub></div></a><a href="usecases/pt/298-wolves-chase-a-masked-snowboarder.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-299"></a><a href="usecases/pt/299-a-schoolboy-races-home.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/793e3eb3cf31b3763977.gif" alt="Um estudante corre para casa" width="100%"></a><br><a href="https://x.com/yuuuki_ai/status/2132449544701186158"><div><b>Um estudante corre para casa</b></div></a><a href="https://x.com/yuuuki_ai"><div><sub>@yuuuki_ai</sub></div></a><a href="usecases/pt/299-a-schoolboy-races-home.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-300"></a><a href="usecases/pt/300-three-trials-across-animation-and-acting.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cabdc3d6928aad3838bf.gif" alt="Três testes de animação e atuação" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><div><b>Três testes de animação e atuação</b></div></a><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="usecases/pt/300-three-trials-across-animation-and-acting.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-301"></a><a href="usecases/pt/301-a-match-lights-a-face-in-close-up.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/8764fd6650fb1bb24a53.gif" alt="Um fósforo ilumina um rosto em close" width="100%"></a><br><a href="https://x.com/onofumi_AI/status/2132608461305467182"><div><b>Um fósforo ilumina um rosto em close</b></div></a><a href="https://x.com/onofumi_AI"><div><sub>@onofumi_AI</sub></div></a><a href="usecases/pt/301-a-match-lights-a-face-in-close-up.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-302"></a><a href="usecases/pt/302-a-red-scooter-leaves-the-page.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/92face5b1af3a6080901.gif" alt="Uma scooter vermelha sai da página" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2132569826673766787"><div><b>Uma scooter vermelha sai da página</b></div></a><a href="https://x.com/Saccc_c"><div><sub>@Saccc_c</sub></div></a><a href="usecases/pt/302-a-red-scooter-leaves-the-page.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-303"></a><a href="usecases/pt/303-a-painted-sky-in-violet-and-gold.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f79e13dbe70fa26188ac.gif" alt="Um céu pintado de violeta e dourado" width="100%"></a><br><a href="https://x.com/yachimat_manga/status/2132609768653033921"><div><b>Um céu pintado de violeta e dourado</b></div></a><a href="https://x.com/yachimat_manga"><div><sub>@yachimat_manga</sub></div></a><a href="usecases/pt/303-a-painted-sky-in-violet-and-gold.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-304"></a><a href="usecases/pt/304-two-rooftop-pursuits-above-the-city.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/5dc81a448ad51d3c225e.gif" alt="Duas perseguições pelos telhados da cidade" width="100%"></a><br><a href="https://x.com/Arminn_Ai/status/2132546549733306523"><div><b>Duas perseguições pelos telhados da cidade</b></div></a><a href="https://x.com/Arminn_Ai"><div><sub>@Arminn_Ai</sub></div></a><a href="usecases/pt/304-two-rooftop-pursuits-above-the-city.md"><div><sub>Caso de uso</sub></div></a></td></tr>
+<tr><td width="33%" valign="top"><a id="case-305"></a><a href="usecases/pt/305-fire-and-petals-from-the-same-prompt.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/f0edb2e7edc5fd0112ae.gif" alt="Fogo e pétalas com o mesmo prompt" width="100%"></a><br><a href="https://x.com/HeyGenMCP/status/2132586343855452554"><div><b>Fogo e pétalas com o mesmo prompt</b></div></a><a href="https://x.com/HeyGenMCP"><div><sub>@HeyGenMCP</sub></div></a><a href="usecases/pt/305-fire-and-petals-from-the-same-prompt.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"><a id="case-306"></a><a href="usecases/pt/306-a-rooftop-run-in-retro-anime-style.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/41af8d5e0eb59a6e6035.gif" alt="Corrida pelos telhados em estilo de anime retrô" width="100%"></a><br><a href="https://x.com/knightama/status/2132550589968220514"><div><b>Corrida pelos telhados em estilo de anime retrô</b></div></a><a href="https://x.com/knightama"><div><sub>@knightama</sub></div></a><a href="usecases/pt/306-a-rooftop-run-in-retro-anime-style.md"><div><sub>Caso de uso</sub></div></a></td><td width="33%" valign="top"></td></tr>
+</table>
 
-**Compare a coreografia da luta florestal e os cortes de câmera entre dois modelos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/video-a0590043e48c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D30/poster-a0590043e48c.jpg" alt="Kling e Seedance compartilham um Prompt de luta florestal" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/AibeginnerR8/status/2110935160434610592)
-
-```
-参照素材
-参照画像1 ：兜なしのドワーフA。顔、体格、髭、髪、衣服の基準。
-参照画像2 ：角兜のドワーフB。顔、体格、髭、髪、衣服、兜の基準。
-参照画像3 ：森の景観、植生、色、光、雰囲気の基準。
-人物写真は同一性と衣装に使う。最初から森にいるAのアップで始め、写真の白背景や直立ポーズは引き継がない。
-
-実写映画調、30秒、全8ショット。2人の重く頑丈なドワーフが、速い拳と脚の攻防を連続させる。4秒以降は、攻撃を受け流す動きが反撃になり、蹴りを外す踏み替えが次の接近になる。打った側もかわした側も足を動かし続け、相手の反応を次の攻撃へつなぐ。顔だけの反応カットや、腕を触れ合わせて待つ時間を挟まず、手足と相手の応答が読める距離から撮る。短い踏ん張りの間にも、拳、肩、足運びのいずれかが次の攻防へ動き続ける。通常速度。
-
-薄暗い針葉樹の森。高い幹、深緑のシダ、苔むした根、落ち葉の地面。戦う通路の脇に太い幹と露出した根がある。前半と後半で同じ根を使う。自然な皮膚、革と布、重い髭の揺れ、柔らかな森の光。
-開始時はAが画面左、Bが画面右で向かい合い、それぞれ相手を見る。カメラは2人を結ぶ軸の同じ側を保つ。以後の手足の左右は、その人物自身の身体を基準にする。
-
-SHOT 1｜0〜2秒：Aの挑発
-顔と右手が入る胸上のアップ。AはBを見て、掌を上に向け、指を小さく2回曲げて招く。口元に薄い笑み。手招きしながら、かすれた軽い声で「グラ・ドゥン！」と短く言う。発声は約0.6〜1.4秒。2秒でBのアップへ切り替える。
-
-SHOT 2｜2〜4秒：Bの返答と加速
-角兜と顔が入るBの胸上のアップ。Aを見て、口の片側を上げてにやりと笑う。低く太い声で「バル・ガッ！」。発声は約2.5〜3.3秒。語尾に肩を前へ倒して地面を蹴り、Aへ踏み出す。その加速の途中で4秒の全身アクションへ切る。
-
-SHOT 3｜4〜8秒：拳のラリーから低い蹴り
-Aの肩越しに、Bが同じ突進の続きで奥から急接近。カメラが両者の足まで入る画へ広がる。
-Bの左の短い拳をAが右手で外へ払い、続くBの右ストレートをAが左前腕で逸らす。Aは空いた右拳をBの胴へ返し、Bが左肘を締めて受ける。Bの右フックをAが低くくぐり、抜ける勢いでAが右の低い蹴りを出す。Bは狙われた前足を引いて外し、蹴りの通過とともに踏み直して再接近。拳、低い回避、蹴り、踏み直しを一続きに見せる。
-
-SHOT 4｜8〜12秒：押されながらも打ち返す
-斜め横からの全身追従。8〜10秒、Bが左の拳から右の胴打ちへつなぎ、Aが左右の前腕で処理しながら下がる。Aは受けた直後に左拳をBの脇腹へ返し、Bが肘を下げて遮る。
-10〜12秒、Bが低い蹴りを出す。Aは狙われた足を引いて外すが、Bは蹴った足の着地から肩を押し込む。Aは一歩滑り、後ろ足の踵を露出した根に当てて支える。足が止まる短い瞬間にも、AはBの押す腕を外へずらし、反撃を始める。Aの眉と口元が力み、Bは息を吐いて圧力をかける。接触点、双方の足、根を同じ画面に入れる。
-
-SHOT 5｜12〜17秒：攻防しながら幹の脇へ移動
-斜め前から下がりながら捉える。Aは根を蹴り、左前腕でBの右腕を外へ押し、右拳で胴へ反撃。Bは左腕で受け、右肘を返す。Aは左前腕で遮りながら頭を攻撃線の外へ移す。Aが続けて左の前蹴りを出すと、Bは胴を引いて半歩下がる。Aが蹴り脚を下ろすのに合わせ、Bが右拳で追い、Aはその外を抜けて幹の脇へ進む。Bも追い、左手をAの右前腕へ伸ばす。
-カメラはこの移動中に緩やかに腰の高さへ下がり、2人の全身を保つ。
-17秒前後、既にある手前の太い幹のすぐ脇をカメラが滑らかに通過する。樹皮が画面左から右へ素早く流れ、画面全体を約0.1秒だけ覆う。全体の通過は約0.3秒。全面が樹皮に覆われた中で、1回だけマスクカットする。遮蔽前後でカメラの高さ、人物の大きさ、幹の流れる方向と速度をそろえる。2人は移動を続け、Bの手はまだAをつかまない。
-
-SHOT 6｜17〜22秒：つかみをほどき、立ったまま反撃
-同じ方向へ流れる幹の縁が抜け、同じ軸側、同じ高さの低い斜め前の全身画へつながる。Aが先、Bが追う位置、身体の向き、歩幅、勢いを継続。画面が開くと同時に攻防が続き、見せ直しの静止を挟まない。
-17〜19秒、Bの左手がAの右前腕をつかむ。Aは踏み込みながら右肘を返してつかみを外し、空いている左拳をBの胴へ返す。Bが右前腕で遮り、すぐ右の短いアッパーを返す。Aは後ろ足で支えて上体を外し、その戻る勢いで左膝をBの腹へ突き上げる。Bは腰を引いて外す。
-19〜22秒、Aが左脚を下ろした瞬間、Bがその前足へ低い足払い。Aは前足を引いて空振りさせ、反対の足で身体を支える。引いた足を斜め前へ踏み直し、Aが右拳を返す。Bは左前腕で受け、さらに踏み込む。Aは立ったまま相手を見て後退し、同じ根の位置へ誘う。両者の手は相手への打撃、防御、短いつかみに使う。この区間は脚を引く回避と踏み替えでつなぎ、地面を叩く動作を入れない。
-
-SHOT 7｜22〜27秒：連打の圧力を投げへ変える
-斜め横の全身ショット。Bが左右の短い拳で押し込み、Aは受け流しながら一歩ずつ根へ下がる。Aが身体を少し開くと、Bが肩から再突進。
-Aは後ろ足で根を押し、左手でBの右前腕を取り、右腕でBの上体を制御する。根に当てた踵から支持を移し、Bの進路へ腰を入れて回る。Bの前進が横方向の投げへ変わり、落ち葉の上へ落下する。Aは着地に合わせて腕を解放し、そのまま足を運んで追う。踏ん張り、支持の移動、腰の回転、Bの落下と着地を同じショットで見せ切る。
-
-SHOT 8｜27〜30秒：倒れたBから即座に反撃
-Bの低い後方斜めからAを見る。Bは着地の勢いで転がり、片手と片膝で身体を起こしながら、詰めてきたAへ低い足払いを返す。Aは小さく跳び越え、脚の軌道の外へ着地。着地からAが右拳を出し、Bが立ち上がりながら左前腕で受ける。Bの目に警戒と闘志。カメラはBとともに上がり、互いが次の一歩を踏み込むところで終了。
-
-音声・BGM
-セリフは意味を定めない短いドワーフ語風の創作音。AとBの声を区別し、発声する本人の口と合わせる。セリフは冒頭の各ひと言だけ。
-約144 BPMの荒々しいファンタジー戦闘のインストゥルメンタル。低いフレームドラム、乾いた木製打楽器、短く刻む低弦。0〜4秒は薄く敷いて声を前に出し、4秒の突進から速い刻みを立ち上げる。12〜22秒は低弦の反復を重ね、マスクカットでも拍を途切れさせない。投げで打楽器を厚くし、Bの着地に低いアクセント。最後まで進行中のリズムを保って30秒で切る。歌声なし。
-重い足音、衣服と革の軋み、息、前腕で受ける音、打撃、シダと落ち葉、投げの着地音。SHOT 2→3と幹の遮蔽前後で足音と呼吸を連続させる。BGMは声と動作音より下。
-
-連続性
-2人の顔、体格、髭、衣服、Bの角兜を維持。髭と衣服は加速に遅れて揺れる。攻撃線から外れた回避、接触による反動、足の支持と蹴りの回収を見せる。マスクカットはSHOT 5→6の1回、それ以外は通常のカット。字幕や画面内文字なし。
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-79"></a>
-### Caso 79: [Duas mulheres conversam num plano fixo de cafeteria](https://x.com/tanabe_fragm/status/2110887676832543125) (por [@tanabe_fragm](https://x.com/tanabe_fragm))
-
-**Use o Prompt exato de diálogo para testar alternância de falas e sincronização labial de perfil.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/video-293ead53e5df.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D44/poster-293ead53e5df.jpg" alt="Duas mulheres conversam num plano fixo de cafeteria" height="280"></a>
-</p>
-
-**Prompt** · [Fonte do Prompt público](https://x.com/tanabe_fragm/status/2110887676832543125)
-
-```
-A fixed, locked-off medium two-shot in a bright café at midday, horizontal 16:9 cinematic framing. Two young Japanese women in their early twenties sit facing each other across a small wooden table. The camera is at table height beside the table, so both women are seen in three-quarter view from the waist up — Misaki on the left of frame, Yui on the right — with their faces large and clearly lit. A large window runs along the background; soft natural daylight falls on their faces from the side, not from behind. Two iced lattes sit on the table between them. Photorealistic, natural skin texture, gentle background blur.
-
-Misaki (left): 22, cheerful and talkative, black chin-length bob, white knit sweater, expressive hand gestures.
-Yui (right): 23, gentle and easygoing, long brown hair, beige cardigan, laughs easily.
-
-The camera does not move or cut. Exactly four lines of dialogue, in natural Tokyo-standard Japanese, in this order. While one speaks, the other listens with her mouth closed, reacting only with nods and smiles.
-
-0–4s: Misaki leans forward toward Yui, eyes bright, excited:「ねえ聞いて！ 昨日ね、駅前のパン屋さん、やっと行けたの」
-4–7s: Yui's eyes widen, surprised, quick:「え、まって、あの毎朝並んでるとこ？」
-7–11s: Misaki nods hard, hands miming something crispy, delighted:「そうそう！ メロンパン、ぱりっぱりで…もう最高だった」
-11–15s: Yui bursts out laughing and speaks through the laugh, playfully envious:「ずるい！ 今度ぜったい一緒に行こうね」
-
-Precise lip sync: lips fully close on ま, ぱ, め, ば sounds; mouth shapes follow each vowel. No extra lines, no ad-libs, no narration. Audio is only the two voices and soft café ambience — no background music. No subtitles, no on-screen text. Single continuous horizontal shot, same framing from start to end.
-```
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-80"></a>
-### Caso 80: [Standard e Flash encenam diálogo com cinco pessoas](https://x.com/onofumi_AI/status/2110866433198702728) (por [@onofumi_AI](https://x.com/onofumi_AI))
-
-**Compare posições dos personagens e composição das duas saídas apresentadas.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/video-1007d8f82463.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D45/poster-1007d8f82463.jpg" alt="Standard e Flash encenam diálogo com cinco pessoas" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-81"></a>
-### Caso 81: [Um lutador com cabeça de tigre testa contato próximo](https://x.com/ozansihay/status/2110763522099474800) (por [@ozansihay](https://x.com/ozansihay))
-
-**Examine ação com contato corporal e uso de referências de personagem na luta do criador.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/video-e99a824137b0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D64/poster-e99a824137b0.jpg" alt="Um lutador com cabeça de tigre testa contato próximo" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-82"></a>
-### Caso 82: [Um apresentador muda durante um teste de desvio de áudio](https://x.com/plasm0/status/2110763509307064539) (por [@plasm0](https://x.com/plasm0))
-
-**Estude a continuidade enquanto a aparência do apresentador muda.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/video-285b037dd41e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D65/poster-285b037dd41e.jpg" alt="Um apresentador muda durante um teste de desvio de áudio" height="280"></a>
-</p>
-
-<sub>2026-10-15</sub>
-
----
-
-<a id="case-83"></a>
-### Caso 83: [Kling e Seedance geram o mesmo conceito de carro voador](https://x.com/itsPolloAI/status/2111097887656726915) (por [@itsPolloAI](https://x.com/itsPolloAI))
-
-**Compare Kling e Seedance na mesma cena de carro voador.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/video-f8698ad3f5cb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/D86/poster-f8698ad3f5cb.jpg" alt="Kling e Seedance geram o mesmo conceito de carro voador" height="280"></a>
-</p>
-
-<sub>2026-10-16</sub>
-
----
-
-<a id="case-93"></a>
-### Caso 93: [Referências de personagens no Kling 4.0 e no Flash](https://x.com/HBCoop_/status/2111547077050372466) (por [@HBCoop_](https://x.com/HBCoop_))
-
-**Compare as duas variantes com os mesmos elementos de personagem, uma referência do ambiente e uma sequência de vários planos com tempos definidos.**
-
-<p align="center">
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/video-0aeb1ce77732.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-usecases/assets/cases/20261018/2111547077050372466/poster-0aeb1ce77732.jpg" alt="Referências de personagens no Kling 4.0 e no Flash" height="280"></a>
-</p>
-
-<sub>2026-10-17</sub>
-
----
-
+<a id="related-repositories"></a>
 ## Repositórios relacionados
 
-- [guia de Seedance 2.5](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide)
+- [Exemplos de vídeos com MAGI-2](https://github.com/cheercheung/awesome-magi-2-usecases)
+- [Guias do Seedance 2.6](https://github.com/Evolink-AI/awesome-seedance-2.6-guides)
 
 <a id="acknowledge"></a>
 ## 🙏 Agradecimentos
 
-Agradecemos às contas que publicaram o material representado nesta coleção:
+Estas contas compartilharam os exemplos da coleção.
 
-[@_3912657840](https://x.com/_3912657840), [@_lexers](https://x.com/_lexers), [@agi_aibusi](https://x.com/agi_aibusi), [@AI__TSUBAKI](https://x.com/AI__TSUBAKI), [@AibeginnerR8](https://x.com/AibeginnerR8), [@AIWarper](https://x.com/AIWarper), [@AiwithAmeliaa](https://x.com/AiwithAmeliaa), [@AiwithBloodline](https://x.com/AiwithBloodline), [@Aiwithkami](https://x.com/Aiwithkami), [@AIwithkhan](https://x.com/AIwithkhan), [@AlexM12jx](https://x.com/AlexM12jx), [@alifcoder](https://x.com/alifcoder), [@Alin_Reaper05](https://x.com/Alin_Reaper05), [@Bic_Revelation](https://x.com/Bic_Revelation), [@craftcapitallab](https://x.com/craftcapitallab), [@Dani__oros](https://x.com/Dani__oros), [@Diplomeme](https://x.com/Diplomeme), [@dylannknox](https://x.com/dylannknox), [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE), [@fabulatenebris](https://x.com/fabulatenebris), [@fAIkout](https://x.com/fAIkout), [@fatoomdes](https://x.com/fatoomdes), [@frameo_ai](https://x.com/frameo_ai), [@Gemalpha_88](https://x.com/Gemalpha_88), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@HBCoop_](https://x.com/HBCoop_), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Hope_Ai01](https://x.com/Hope_Ai01), [@iam_mian7](https://x.com/iam_mian7), [@IntLab0000](https://x.com/IntLab0000), [@itsPolloAI](https://x.com/itsPolloAI), [@jerrod_lew](https://x.com/jerrod_lew), [@jji1jj](https://x.com/jji1jj), [@leilamakes](https://x.com/leilamakes), [@lexx_aura](https://x.com/lexx_aura), [@Lianaalane](https://x.com/Lianaalane), [@liluocheng13](https://x.com/liluocheng13), [@Lisa__Rodin](https://x.com/Lisa__Rodin), [@magnific](https://x.com/magnific), [@MayorKingAI](https://x.com/MayorKingAI), [@MelinaVale14](https://x.com/MelinaVale14), [@minchoi](https://x.com/minchoi), [@minuitIA](https://x.com/minuitIA), [@mito_ai_la](https://x.com/mito_ai_la), [@MO_IAI](https://x.com/MO_IAI), [@Naonekozamurai](https://x.com/Naonekozamurai), [@nrqa__](https://x.com/nrqa__), [@NyaiiBubu](https://x.com/NyaiiBubu), [@ojiji2025](https://x.com/ojiji2025), [@onofumi_AI](https://x.com/onofumi_AI), [@OxBairan](https://x.com/OxBairan), [@ozansihay](https://x.com/ozansihay), [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132), [@plasm0](https://x.com/plasm0), [@PromptSin](https://x.com/PromptSin), [@roco_kn_roco](https://x.com/roco_kn_roco), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@SirGlavan_](https://x.com/SirGlavan_), [@sophiaparkerr_](https://x.com/sophiaparkerr_), [@soulful__ai](https://x.com/soulful__ai), [@Starjupi](https://x.com/Starjupi), [@Stevemnx3](https://x.com/Stevemnx3), [@tanabe_fragm](https://x.com/tanabe_fragm), [@techhalla](https://x.com/techhalla), [@TheRogueA1](https://x.com/TheRogueA1), [@torotoromoney](https://x.com/torotoromoney), [@tphuang](https://x.com/tphuang), [@umesh_ai](https://x.com/umesh_ai), [@WuxiaRocks](https://x.com/WuxiaRocks), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@YaseenK7212](https://x.com/YaseenK7212), [@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc)
+[@adilinthewild](https://x.com/adilinthewild), [@IntLab0000](https://x.com/IntLab0000), [@madmadhere](https://x.com/madmadhere), [@akuai33](https://x.com/akuai33), [@neviannn](https://x.com/neviannn), [@axultan](https://x.com/axultan), [@sulfursz](https://x.com/sulfursz), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@studio_oneroom](https://x.com/studio_oneroom), [@TapNow_AI](https://x.com/TapNow_AI), [@anglina0514](https://x.com/anglina0514), [@magnific](https://x.com/magnific), [@roco_kn_roco](https://x.com/roco_kn_roco), [@0xOrionVega](https://x.com/0xOrionVega), [@hiromi_sound](https://x.com/hiromi_sound), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@ai_nove](https://x.com/ai_nove), [@LudovicCreator](https://x.com/LudovicCreator), [@liambraus](https://x.com/liambraus), [@ICO_AIvideo](https://x.com/ICO_AIvideo), [@AngryTomtweets](https://x.com/AngryTomtweets), [@ai_animer](https://x.com/ai_animer), [@Feeblemindx](https://x.com/Feeblemindx), [@yzr_koba](https://x.com/yzr_koba), [@kraqvoid](https://x.com/kraqvoid), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@poruru_ai](https://x.com/poruru_ai), [@boke_ai](https://x.com/boke_ai), [@liliacyber](https://x.com/liliacyber), [@starmexxx](https://x.com/starmexxx), [@hmmmmmm1458](https://x.com/hmmmmmm1458), [@jerrod_lew](https://x.com/jerrod_lew), [@glitter_11924](https://x.com/glitter_11924), [@azed_ai](https://x.com/azed_ai), [@GlitterPixely](https://x.com/GlitterPixely), [@simonecanciello](https://x.com/simonecanciello), [@aoki_tosh](https://x.com/aoki_tosh), [@nbykos](https://x.com/nbykos), [@eva_morgan_ai](https://x.com/eva_morgan_ai), [@forcemis](https://x.com/forcemis), [@mariwyul](https://x.com/mariwyul), [@minchoi](https://x.com/minchoi), [@keshiAIart](https://x.com/keshiAIart), [@BodySwapX](https://x.com/BodySwapX), [@h_ashizawaJP](https://x.com/h_ashizawaJP), [@CharaspowerAI](https://x.com/CharaspowerAI), [@BrookeMillerIA](https://x.com/BrookeMillerIA), [@DTcoporation](https://x.com/DTcoporation), [@pan_soramame_da](https://x.com/pan_soramame_da), [@felixsanzm](https://x.com/felixsanzm), [@zentalksai](https://x.com/zentalksai), [@MayorKingAI](https://x.com/MayorKingAI), [@urdeaintech](https://x.com/urdeaintech), [@tsukuyomi2021](https://x.com/tsukuyomi2021), [@PocketScreenAI](https://x.com/PocketScreenAI), [@punkuma_ai](https://x.com/punkuma_ai), [@benyuls](https://x.com/benyuls), [@0X_Vetra](https://x.com/0X_Vetra), [@jadeferrara_](https://x.com/jadeferrara_), [@kaido_xr](https://x.com/kaido_xr), [@marcusyul](https://x.com/marcusyul), [@karlarboledas](https://x.com/karlarboledas), [@nereasolenne](https://x.com/nereasolenne), [@bernirov](https://x.com/bernirov), [@awesome_visuals](https://x.com/awesome_visuals), [@cleosoleil](https://x.com/cleosoleil), [@fleyta88](https://x.com/fleyta88), [@alaiacode](https://x.com/alaiacode), [@bruceradley](https://x.com/bruceradley), [@NACHOS2D_](https://x.com/NACHOS2D_), [@neonnights11_11](https://x.com/neonnights11_11), [@nattcornelis](https://x.com/nattcornelis), [@yarakashiyama_](https://x.com/yarakashiyama_), [@HowThingsWork_](https://x.com/HowThingsWork_), [@vert_ink](https://x.com/vert_ink), [@MadMax_Series](https://x.com/MadMax_Series), [@Aygramm_](https://x.com/Aygramm_), [@ailker](https://x.com/ailker), [@masukarasulove](https://x.com/masukarasulove), [@Dani__oros](https://x.com/Dani__oros), [@YuchuanAiDir](https://x.com/YuchuanAiDir), [@Artsvisiongb](https://x.com/Artsvisiongb), [@tumayouzi2776](https://x.com/tumayouzi2776), [@0xInk_](https://x.com/0xInk_), [@YaseenK7212](https://x.com/YaseenK7212), [@suji_pop](https://x.com/suji_pop), [@shishirdotai](https://x.com/shishirdotai), [@lexx_aura](https://x.com/lexx_aura), [@andy_429z](https://x.com/andy_429z), [@Ryuki_Yano](https://x.com/Ryuki_Yano), [@saizarkzs](https://x.com/saizarkzs), [@GrandVisionsAI](https://x.com/GrandVisionsAI), [@FonBorri](https://x.com/FonBorri), [@n__deborah](https://x.com/n__deborah), [@nijokestu](https://x.com/nijokestu), [@kate_osita_](https://x.com/kate_osita_), [@lansenai](https://x.com/lansenai), [@00alpius](https://x.com/00alpius), [@kiuzyx](https://x.com/kiuzyx), [@WuxiaRocks](https://x.com/WuxiaRocks), [@TechieBySA](https://x.com/TechieBySA), [@RowanKloos](https://x.com/RowanKloos), [@ojiji2025](https://x.com/ojiji2025), [@DataChaz](https://x.com/DataChaz), [@nanyuan0412](https://x.com/nanyuan0412), [@TechTalkNAVI](https://x.com/TechTalkNAVI), [@hazemoriartyy](https://x.com/hazemoriartyy), [@HBCoop_](https://x.com/HBCoop_), [@Ryan_blake_ai](https://x.com/Ryan_blake_ai), [@_3912657840](https://x.com/_3912657840), [@whorange__](https://x.com/whorange__), [@plusxbt](https://x.com/plusxbt), [@SteticIA](https://x.com/SteticIA), [@dinggenius2202](https://x.com/dinggenius2202), [@AIWarper](https://x.com/AIWarper), [@Genzoh1](https://x.com/Genzoh1), [@soniacuts](https://x.com/soniacuts), [@Thiagorguez](https://x.com/Thiagorguez), [@wakawakkachan](https://x.com/wakawakkachan), [@morpphhhaw](https://x.com/morpphhhaw), [@naoyuki_okada](https://x.com/naoyuki_okada), [@wandermist](https://x.com/wandermist), [@YapayZekaSerisi](https://x.com/YapayZekaSerisi), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@nova_bugapuga](https://x.com/nova_bugapuga), [@yuliaisc](https://x.com/yuliaisc), [@Agonyframe](https://x.com/Agonyframe), [@SarcasticAnnabe](https://x.com/SarcasticAnnabe), [@maarcoofdezz](https://x.com/maarcoofdezz), [@tessmoro](https://x.com/tessmoro), [@NiphermeDave](https://x.com/NiphermeDave), [@xmliisu](https://x.com/xmliisu), [@opener_ai](https://x.com/opener_ai), [@koldo2k](https://x.com/koldo2k), [@Timeless_aiart](https://x.com/Timeless_aiart), [@HAL2400_AI](https://x.com/HAL2400_AI), [@maxescu](https://x.com/maxescu), [@ozansihay](https://x.com/ozansihay), [@Qzoomer1](https://x.com/Qzoomer1), [@0xRhinoX](https://x.com/0xRhinoX), [@vmontsur](https://x.com/vmontsur), [@ponzponz15](https://x.com/ponzponz15), [@mattknowsai](https://x.com/mattknowsai), [@TheKathAI](https://x.com/TheKathAI), [@gippp69](https://x.com/gippp69), [@dwlsdigital](https://x.com/dwlsdigital), [@jboogx_creative](https://x.com/jboogx_creative), [@luxaios](https://x.com/luxaios), [@beamnxw](https://x.com/beamnxw), [@N01ennn](https://x.com/N01ennn), [@HiromasaRanku](https://x.com/HiromasaRanku), [@xc5_](https://x.com/xc5_), [@aialecs](https://x.com/aialecs), [@999toba](https://x.com/999toba), [@naldzyul](https://x.com/naldzyul), [@RockzAiLab](https://x.com/RockzAiLab), [@birmeya](https://x.com/birmeya), [@alextalksai](https://x.com/alextalksai), [@bobaaa_ai](https://x.com/bobaaa_ai), [@deanwperkins](https://x.com/deanwperkins), [@gusmoliner](https://x.com/gusmoliner), [@charlenehtz](https://x.com/charlenehtz), [@chesny](https://x.com/chesny), [@0xAIlabs](https://x.com/0xAIlabs), [@kicknost](https://x.com/kicknost), [@Cranefomo](https://x.com/Cranefomo), [@sunra_ai](https://x.com/sunra_ai), [@insomnia_vip](https://x.com/insomnia_vip), [@tebasaki3D](https://x.com/tebasaki3D), [@aresotik](https://x.com/aresotik), [@itsshara_ai](https://x.com/itsshara_ai), [@Octoberry](https://x.com/Octoberry), [@Ovrento](https://x.com/Ovrento), [@steftranquillin](https://x.com/steftranquillin), [@Ryorugg](https://x.com/Ryorugg), [@TrishaCode](https://x.com/TrishaCode), [@gnzzalo_](https://x.com/gnzzalo_), [@angeldot_](https://x.com/angeldot_), [@heyfredds](https://x.com/heyfredds), [@growthjmz](https://x.com/growthjmz), [@dyfwsammy](https://x.com/dyfwsammy), [@zaynmcps](https://x.com/zaynmcps), [@jdmarten](https://x.com/jdmarten), [@usercris11111](https://x.com/usercris11111), [@nagin2ko](https://x.com/nagin2ko), [@fAIkout](https://x.com/fAIkout), [@alannnfx](https://x.com/alannnfx), [@viktorcarterr](https://x.com/viktorcarterr), [@Ayu_AI_0912](https://x.com/Ayu_AI_0912), [@zodchiii](https://x.com/zodchiii), [@0xWast3](https://x.com/0xWast3), [@exploraX_](https://x.com/exploraX_), [@niulaibaola](https://x.com/niulaibaola), [@The_3spy_Studio](https://x.com/The_3spy_Studio), [@patrickassale](https://x.com/patrickassale), [@Diptish09](https://x.com/Diptish09), [@ivnways](https://x.com/ivnways), [@musisemot](https://x.com/musisemot), [@dee_naliaks](https://x.com/dee_naliaks), [@FellMentKE](https://x.com/FellMentKE), [@Sofey_AI](https://x.com/Sofey_AI), [@monokern](https://x.com/monokern), [@OchoaLabs](https://x.com/OchoaLabs), [@Kling_ai](https://x.com/Kling_ai), [@chrishardman](https://x.com/chrishardman), [@jessicaonweb](https://x.com/jessicaonweb), [@DerwinPrieto](https://x.com/DerwinPrieto), [@averix_official](https://x.com/averix_official), [@os_orabi](https://x.com/os_orabi), [@gelorria](https://x.com/gelorria), [@cosmicpaletteai](https://x.com/cosmicpaletteai), [@maddieworks](https://x.com/maddieworks), [@Cia0_exe](https://x.com/Cia0_exe), [@AIFrontliner](https://x.com/AIFrontliner), [@techhalla](https://x.com/techhalla), [@AIBuzzNews](https://x.com/AIBuzzNews), [@wtry1102](https://x.com/wtry1102), [@maxjean__](https://x.com/maxjean__), [@seisei_ai_1st](https://x.com/seisei_ai_1st), [@plasm0](https://x.com/plasm0), [@qavhel](https://x.com/qavhel), [@thewahkeen](https://x.com/thewahkeen), [@nrqa__](https://x.com/nrqa__), [@xIrissy](https://x.com/xIrissy), [@wiliam_web3](https://x.com/wiliam_web3), [@aytyen](https://x.com/aytyen), [@bozurik](https://x.com/bozurik), [@Omaofweb3](https://x.com/Omaofweb3), [@Xmbluee](https://x.com/Xmbluee), [@maxxmalist](https://x.com/maxxmalist), [@finnardley](https://x.com/finnardley), [@CuiMao](https://x.com/CuiMao), [@mi7_crypto](https://x.com/mi7_crypto), [@0xbisc](https://x.com/0xbisc), [@yuuuki_ai](https://x.com/yuuuki_ai), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@onofumi_AI](https://x.com/onofumi_AI), [@Saccc_c](https://x.com/Saccc_c), [@yachimat_manga](https://x.com/yachimat_manga), [@Arminn_Ai](https://x.com/Arminn_Ai), [@HeyGenMCP](https://x.com/HeyGenMCP), [@knightama](https://x.com/knightama)
 
-Vídeos, imagens e Prompts de terceiros mantêm seus respectivos direitos. Texto editorial e estrutura usam [CC BY 4.0](LICENSE); isso não altera a licença de materiais de terceiros. Para corrigir atribuição, propriedade ou reprodução, [abra uma issue](https://github.com/cheercheung/awesome-kling-4-usecases/issues). Veja a [política de mídia](docs/media-policy.md) e as [orientações de contribuição](CONTRIBUTING.md).
+*Quem compartilhou o vídeo pode não ser seu criador original. Avise se encontrar algum erro nos créditos.*
+
+Os direitos sobre vídeos, imagens e prompts de terceiros permanecem com seus respectivos titulares. O texto editorial é publicado sob a licença [CC BY 4.0](LICENSE).
+
+[Sugerir um caso ou solicitar uma correção](CONTRIBUTING.md)
