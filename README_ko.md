@@ -4,7 +4,7 @@
 
 <a href="https://evolink.ai/kling-4-5-preview?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png" alt="Kling 4.5 활용 사례 · 해안 열차 위로 떠오른 고래" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![브라우저에서 보기](https://img.shields.io/badge/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C_%EB%B3%B4%EA%B8%B0-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![브라우저에서 보기](https://img.shields.io/badge/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C_%EB%B3%B4%EA%B8%B0-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground) · [**스킬 설치**](#install-skill)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
@@ -31,6 +31,31 @@
 3. [두 해상도에서 선 표현 비교하기](usecases/ko/273-rough-lines-at-two-resolutions.md) · 1080p로 렌더링한 영상과 480p 시안을 Topaz로 확대한 영상에서 머리카락과 귀 주변의 선을 비교해 보세요.
 
 [출처 목록 보기](data/use-cases.md) · [CSV 다운로드](data/use-cases.csv)
+
+<a id="install-skill"></a>
+## 🎬 Kling 4.5로 대본을 영상으로 만들기
+
+[`script-to-video-prompt`](skills/script-to-video-prompt/SKILL.md)은 대본을 시간대별로 나눈 촬영 지시문을 만듭니다. 프롬프트만 작성할 때는 MCP 연결이 필요 없습니다. 영상 생성은 EvoLink MCP로 예상 비용을 확인하고 사용자가 승인한 뒤에 시작합니다.
+
+**[↗ Cursor에서 설치 요청 열기](https://cursor.com/link/prompt?text=Install%20only%20this%20user-level%20skill%20with%20the%20following%20command.%20If%20a%20skill%20with%20the%20same%20name%20exists%2C%20ask%20before%20replacing%20it.%20Do%20not%20create%20a%20video.%0Anpx%20-y%20skills%401.11.0%20add%20cheercheung%2Fawesome-kling-4-5-usecases%20--skill%20script-to-video-prompt%20-a%20cursor%20-g%20-y)** · [EvoLink MCP](skills/script-to-video-prompt/references/evolink-mcp.md)
+
+**Codex에 설치하려면 터미널에서 한 번 실행하세요**
+
+~~~sh
+npx -y skills@1.11.0 add cheercheung/awesome-kling-4-5-usecases --skill script-to-video-prompt -a codex -g -y
+~~~
+
+<details>
+<summary>Codex에 EvoLink MCP 처음 연결하기</summary>
+
+~~~sh
+codex mcp add evolink --url https://mcp.evolink.ai/mcp
+codex mcp login evolink
+~~~
+
+</details>
+
+> `$script-to-video-prompt` 종이배가 다리 밑을 지나가는 모습을 5초짜리 원테이크로 구성해 줘. 480p 초안 비용을 알려 주고 내 승인을 기다려 줘.
 
 <a id="menu"></a>
 ## 📑 목차

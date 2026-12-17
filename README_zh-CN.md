@@ -4,7 +4,7 @@
 
 <a href="https://evolink.ai/kling-4-5-preview?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=awesome-kling-4-5-usecases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-kling-4-5-usecases/v1/cover-fa16ff69e62c5a407a9c.png" alt="Kling 4.5 案例集 · 鲸鱼跃过海边的列车" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![在线试用](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%94%A8-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![在线试用](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%94%A8-EvoLink-1665d8)](https://evolink.ai/kling-4-5-preview?utm_source=github&utm_medium=badge&utm_campaign=awesome-kling-4-5-usecases&utm_content=model_try#playground) · [**安装 Skill**](#install-skill)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
@@ -31,6 +31,31 @@
 3. [对比两种分辨率下的线稿](usecases/zh-CN/273-rough-lines-at-two-resolutions.md) · 一版直接输出 1080p，另一版用 Topaz 放大 480p 草稿。对照耳朵和头发的轮廓看线条差异。
 
 [浏览来源索引](data/use-cases.md) · [下载 CSV](data/use-cases.csv)
+
+<a id="install-skill"></a>
+## 🎬 用 Kling 4.5 把剧本拍成视频
+
+[`script-to-video-prompt`](skills/script-to-video-prompt/SKILL.md) 能把剧本写成带时间轴的分镜。只写提示词无需连接 MCP。要生成视频时，Skill 会通过 EvoLink MCP 先报价，等你确认后再提交。
+
+**[↗ 在 Cursor 中打开安装请求](https://cursor.com/link/prompt?text=Install%20only%20this%20user-level%20skill%20with%20the%20following%20command.%20If%20a%20skill%20with%20the%20same%20name%20exists%2C%20ask%20before%20replacing%20it.%20Do%20not%20create%20a%20video.%0Anpx%20-y%20skills%401.11.0%20add%20cheercheung%2Fawesome-kling-4-5-usecases%20--skill%20script-to-video-prompt%20-a%20cursor%20-g%20-y)** · [EvoLink MCP](skills/script-to-video-prompt/references/evolink-mcp.md)
+
+**在终端运行一次即可为 Codex 安装**
+
+~~~sh
+npx -y skills@1.11.0 add cheercheung/awesome-kling-4-5-usecases --skill script-to-video-prompt -a codex -g -y
+~~~
+
+<details>
+<summary>首次在 Codex 中连接 EvoLink MCP</summary>
+
+~~~sh
+codex mcp add evolink --url https://mcp.evolink.ai/mcp
+codex mcp login evolink
+~~~
+
+</details>
+
+> `$script-to-video-prompt` 把纸船漂过桥洞写成 5 秒长镜头。先报 480p 草稿的费用，等我确认。
 
 <a id="menu"></a>
 ## 📑 目录
